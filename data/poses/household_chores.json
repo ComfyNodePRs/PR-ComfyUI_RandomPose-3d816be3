@@ -1,0 +1,270 @@
+{
+  "id": "household_chores",
+  "name": "Household chores",
+  "group": "everyday",
+  "poses": [
+    {
+      "id": "chore_vacuum",
+      "name": "Vacuuming push stroke",
+      "framing": "full_body",
+      "props": [
+        "vacuum cleaner"
+      ],
+      "orientation": "Stepping forward side-on to the viewer with a vacuum cleaner.",
+      "torso": "Spine neutral in a slight forward hip hinge.",
+      "head": "Head follows the inclined spine, eyes toward the floor ahead.",
+      "arms_hands": "Right hand wraps the vacuum cleaner handle, four fingers closed and thumb opposed, wrist straight; left arm hangs with open hand.",
+      "legs_feet": "Left foot plants ahead with knee bent about forty degrees; right foot behind with heel raised and knee soft.",
+      "balance": "Weight bears mainly on left foot; right forefoot steadies the push."
+    },
+    {
+      "id": "chore_mop",
+      "name": "Mopping figure-eight sweep",
+      "framing": "full_body",
+      "props": [
+        "mop"
+      ],
+      "orientation": "Standing three-quarter to the viewer, sweeping a mop leftward.",
+      "torso": "Spine neutral with shoulders rotating left over steady hips.",
+      "head": "Head turns with upper spine, gaze toward the mop head.",
+      "arms_hands": "Right hand wraps the mop shaft near chest height, left hand a forearm-length lower, fingers closed and thumbs opposed, wrists straight; elbows bend through the sweep.",
+      "legs_feet": "Feet wider than hips, knees bent about twenty degrees, both soles flat.",
+      "balance": "Weight shifts from right foot toward left foot."
+    },
+    {
+      "id": "chore_sweep",
+      "name": "Sweeping with a broom",
+      "framing": "full_body",
+      "props": [
+        "broom"
+      ],
+      "orientation": "Standing side-on while drawing a broom toward the body.",
+      "torso": "Spine neutral with a small forward hip hinge.",
+      "head": "Head follows the hinged spine, gaze toward the broom head.",
+      "arms_hands": "Right hand wraps broom shaft at chest height, left hand a forearm-length lower, thumbs opposed and wrists neutral; elbows bend as shaft angles down ahead.",
+      "legs_feet": "Feet shoulder-width and staggered, knees soft, both soles flat.",
+      "balance": "Weight shared by both feet, slightly more on rear foot."
+    },
+    {
+      "id": "chore_dustpan",
+      "name": "Dustpan crouch",
+      "framing": "full_body",
+      "props": [
+        "dustpan",
+        "hand brush"
+      ],
+      "orientation": "Crouched low, facing a dustpan and hand brush.",
+      "torso": "Spine neutral in a deep hip hinge, pelvis between heels.",
+      "head": "Crown points forward toward the dustpan; face turns down toward the dustpan, three-quarter to the viewer; chin slightly tucked; neck continues the deep hip hinge.",
+      "arms_hands": "Left thumb pins the dustpan handle against curled fingers, wrist straight, pan lip flat; right fingers wrap the hand brush handle, thumb opposed, wrist angled slightly down for a short sweep.",
+      "legs_feet": "Feet wider than hips and flat, knees bent about one hundred degrees.",
+      "balance": "Weight bears through both feet; forearms rest lightly against knees."
+    },
+    {
+      "id": "chore_wipe_counter",
+      "name": "Wiping a counter",
+      "framing": "upper_body",
+      "props": [
+        "cloth",
+        "counter"
+      ],
+      "orientation": "Upper body angled toward a horizontal wiping motion.",
+      "torso": "Spine neutral in a shallow forward hip hinge.",
+      "head": "Head follows inclined spine, gaze toward the right hand.",
+      "arms_hands": "Right palm presses a folded cloth with fingers spread and wrist straight, elbow softly bent as the hand circles; left palm rests flat beyond the wiping path, fingers spread.",
+      "legs_feet": "",
+      "balance": "Shoulders remain level; left arm lightly braces the forward lean."
+    },
+    {
+      "id": "chore_scrub_floor",
+      "name": "Scrubbing the floor on hands and knees",
+      "framing": "full_body",
+      "props": [
+        "scrub brush"
+      ],
+      "orientation": "On hands and knees, body three-quarter to the viewer.",
+      "torso": "Spine neutral in a forward lean, shoulders above hands.",
+      "head": "Crown points forward toward the brush; face turns down toward the brush, three-quarter to the viewer; chin slightly tucked; neck continues the forward-leaning spine.",
+      "arms_hands": "Right hand wraps the scrub brush handle with fingers and opposed thumb, wrist straight; left palm posts flat with fingers spread and elbow soft.",
+      "legs_feet": "Both knees under hips, bent about ninety degrees; shins and toes contact the floor.",
+      "balance": "Weight bears through both knees, shins and left palm; right arm drives the brush."
+    },
+    {
+      "id": "chore_dishes",
+      "name": "Washing dishes at a sink",
+      "framing": "upper_body",
+      "props": [
+        "sink",
+        "sponge",
+        "plate"
+      ],
+      "orientation": "Upper body facing a sink.",
+      "torso": "Spine neutral in a slight forward hip hinge.",
+      "head": "Head follows inclined spine, gaze into the sink.",
+      "arms_hands": "Right fingers wrap a sponge, thumb pressing its edge, wrist neutral; left hand holds a plate rim with thumb on its face and fingers beneath, both elbows softly bent.",
+      "legs_feet": "",
+      "balance": "Shoulders level; left arm lightly braces the forward lean."
+    },
+    {
+      "id": "chore_dry_plate",
+      "name": "Drying a plate with a towel",
+      "framing": "upper_body",
+      "props": [
+        "plate",
+        "tea towel"
+      ],
+      "orientation": "Facing the viewer, elbows near the ribs.",
+      "torso": "Spine neutral and upright.",
+      "head": "Head tips down with upper spine, gaze toward the plate.",
+      "arms_hands": "Left hand holds the plate edge with thumb on its face and fingers beneath, wrist straight; right hand wraps a tea towel around the opposite edge, fingers pressing through the fabric, elbow bent about ninety degrees.",
+      "legs_feet": "",
+      "balance": "Shoulders level and relaxed."
+    },
+    {
+      "id": "chore_dishwasher",
+      "name": "Loading a dishwasher",
+      "framing": "full_body",
+      "props": [
+        "dishwasher",
+        "plate"
+      ],
+      "orientation": "Bent toward an open dishwasher.",
+      "torso": "Spine neutral in a forward hip hinge, hips back.",
+      "head": "Head follows hinged spine, gaze toward the rack.",
+      "arms_hands": "Right hand grips the dishwasher rack handle with fingers and opposed thumb, wrist straight; left hand holds a plate by its rim, thumb on its face, fingers beneath, and lowers it toward the rack.",
+      "legs_feet": "Feet shoulder-width, knees bent about fifty degrees, both soles flat.",
+      "balance": "Weight bears through both feet, slightly more on the forefeet."
+    },
+    {
+      "id": "chore_hang_laundry",
+      "name": "Hanging laundry on a line",
+      "framing": "full_body",
+      "props": [
+        "washing line",
+        "clothes pegs",
+        "laundry item"
+      ],
+      "orientation": "Standing beneath a washing line, reaching overhead.",
+      "torso": "Spine neutral with upper back extended slightly to reach.",
+      "head": "Head tips up with upper spine, gaze toward the peg.",
+      "arms_hands": "Left hand holds a laundry item edge against the washing line, fingers spread; right thumb and index finger pinch a clothes peg open, middle finger supports its spring, wrist neutral, both elbows nearly straight.",
+      "legs_feet": "Feet shoulder-width, knees soft, both soles flat.",
+      "balance": "Weight even across both feet."
+    },
+    {
+      "id": "chore_fold_towel",
+      "name": "Folding a towel against the chest",
+      "framing": "upper_body",
+      "props": [
+        "towel"
+      ],
+      "orientation": "Facing the viewer with towel held against the chest.",
+      "torso": "Spine neutral and upright.",
+      "head": "Head tips down with upper spine, gaze toward the fold.",
+      "arms_hands": "Both elbows bent near ninety degrees; thumbs and index fingers pinch opposite towel corners, other fingers curled below, wrists straight as hands bring corners together.",
+      "legs_feet": "",
+      "balance": "Shoulders level, elbows close to ribs."
+    },
+    {
+      "id": "chore_ironing",
+      "name": "Ironing",
+      "framing": "upper_body",
+      "props": [
+        "iron",
+        "ironing board"
+      ],
+      "orientation": "Upper body angled toward an ironing board.",
+      "torso": "Spine neutral in a shallow forward hip hinge.",
+      "head": "Head follows inclined spine, gaze toward the iron.",
+      "arms_hands": "Right fingers wrap the iron handle with thumb opposed, wrist straight and soleplate flat; left palm spreads over the ironing board ahead of the iron, fingers clear of its path.",
+      "legs_feet": "",
+      "balance": "Shoulders level; left arm lightly stabilizes the forward reach."
+    },
+    {
+      "id": "chore_bed_sheet",
+      "name": "Making a bed, snapping a sheet",
+      "framing": "full_body",
+      "props": [
+        "bedsheet"
+      ],
+      "orientation": "Standing facing the spread of a bedsheet.",
+      "torso": "Spine neutral with shoulders rising as the sheet lifts.",
+      "head": "Head follows spine, gaze toward the sheet center.",
+      "arms_hands": "Each hand pinches a bedsheet corner between thumb and fingers, wrists straight, elbows extending outward near shoulder height as the fabric arcs forward.",
+      "legs_feet": "Feet shoulder-width, knees bent about twenty degrees, both soles flat.",
+      "balance": "Weight shared across both feet during the flick."
+    },
+    {
+      "id": "chore_laundry_hip",
+      "name": "Laundry basket on the hip",
+      "framing": "full_body",
+      "props": [
+        "laundry basket"
+      ],
+      "orientation": "Walking three-quarter to the viewer with a laundry basket on the left hip.",
+      "torso": "Spine side-bent slightly right to keep shoulders over the left foot.",
+      "head": "Head countertilts slightly right above spine, gaze ahead.",
+      "arms_hands": "Left forearm cradles basket base, fingers spread beneath; right hand grips upper rim with curled fingers and opposed thumb, wrists neutral.",
+      "legs_feet": "Left foot plants ahead with knee soft; right foot trails on its ball.",
+      "balance": "Weight bears mainly on left foot; basket rests against left hip."
+    },
+    {
+      "id": "chore_trash",
+      "name": "Taking out trash",
+      "framing": "full_body",
+      "props": [
+        "trash bag"
+      ],
+      "orientation": "Walking three-quarter to the viewer with a trash bag at the right side.",
+      "torso": "Spine neutral with right shoulder slightly lowered by the load.",
+      "head": "Head follows spine, gaze ahead.",
+      "arms_hands": "Right hand wraps the tied neck of the trash bag, fingers closed and thumb opposed, wrist straight; left arm swings forward with open hand.",
+      "legs_feet": "Left foot plants ahead with knee soft, right foot trails on its ball.",
+      "balance": "Weight bears mostly on left foot; bag hangs without floor contact."
+    },
+    {
+      "id": "chore_window",
+      "name": "Cleaning a window on tiptoe",
+      "framing": "full_body",
+      "props": [
+        "cloth",
+        "window"
+      ],
+      "orientation": "Standing on both forefeet while reaching high with a cloth.",
+      "torso": "Spine neutral with a small upper-back extension, hips above the balls of the feet.",
+      "head": "Head tips up with upper spine, gaze toward right hand.",
+      "arms_hands": "Right palm presses a cloth against a vertical plane overhead, fingers spread and wrist nearly straight; left arm reaches sideways at chest height, open hand lightly bracing the plane.",
+      "legs_feet": "Feet hip-width, heels raised, knees softly bent.",
+      "balance": "Weight shared across both forefeet; left palm adds light balance."
+    },
+    {
+      "id": "chore_dust_shelf",
+      "name": "Dusting a high shelf",
+      "framing": "full_body",
+      "props": [
+        "duster",
+        "shelf"
+      ],
+      "orientation": "Standing three-quarter to the viewer, reaching above head height.",
+      "torso": "Spine neutral with a small upper-back extension.",
+      "head": "Head tips up with upper spine, gaze toward the duster.",
+      "arms_hands": "Right hand wraps the duster handle with fingers and opposed thumb, wrist neutral, arm nearly straight overhead; left arm extends sideways at waist height with open fingers for balance.",
+      "legs_feet": "Feet hip-width, knees soft, both soles flat.",
+      "balance": "Weight shared across both feet."
+    },
+    {
+      "id": "chore_water_plants",
+      "name": "Watering plants",
+      "framing": "full_body",
+      "props": [
+        "watering can"
+      ],
+      "orientation": "Standing three-quarter to the viewer, tipping a watering can forward.",
+      "torso": "Spine neutral in a slight forward hip hinge.",
+      "head": "Head follows inclined spine, gaze toward the spout.",
+      "arms_hands": "Right hand wraps the watering can handle, thumb opposed and wrist straight; left palm supports the can base with fingers spread as the spout tips down about thirty degrees.",
+      "legs_feet": "Left foot leads flat with knee bent about thirty degrees; right foot back and flat.",
+      "balance": "Weight mostly on left foot, right foot stabilizes the pour."
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "id": "karate",
+  "name": "Karate",
+  "poses": [
+    {
+      "id": "kar_musubi_rei",
+      "name": "Musubi-dachi bow (rei)",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing side-on in a short bow.",
+      "torso": "Spine neutral; hips hinge about fifteen degrees, shoulders over the forefeet.",
+      "head": "Head follows the spine; gaze lowers slightly ahead of the feet.",
+      "arms_hands": "Both arms straight beside the thighs, open palms against the outer thighs, fingers together and pointing down.",
+      "legs_feet": "Heels together, toes turned outward about forty-five degrees, knees straight but unlocked.",
+      "balance": "Both soles flat; weight shared evenly."
+    },
+    {
+      "id": "kar_heiko_yoi",
+      "name": "Heiko-dachi ready (yoi)",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing square to the viewer in parallel stance.",
+      "torso": "Spine neutral and vertical; pelvis centered between the feet.",
+      "head": "Head stacked over the spine, gaze level.",
+      "arms_hands": "Elbows bent about ninety degrees; both fists in front of the lower abdomen, fingers curled and thumbs outside, wrists straight.",
+      "legs_feet": "Feet shoulder-width apart and parallel, knees softly bent about ten degrees.",
+      "balance": "Both soles flat; weight shared evenly."
+    },
+    {
+      "id": "kar_gyaku_zuki",
+      "name": "Reverse punch (gyaku-zuki)",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Left foot leads in a long front stance, body three-quarter to the viewer.",
+      "torso": "Spine neutral with torso rotating toward the target as the rear hip advances.",
+      "head": "Head stays over the spine, eyes along the punch.",
+      "arms_hands": "Right arm drives to solar-plexus height, elbow nearly straight, fist palm down, thumb outside curled fingers; left fist retracts to the hip, palm up.",
+      "legs_feet": "Left knee bent about seventy degrees above the ankle; right leg straight, right heel flat, toes turned out slightly.",
+      "balance": "Weight about sixty percent on the left foot, forty on the right."
+    },
+    {
+      "id": "kar_kokutsu_shuto",
+      "name": "Back stance with knife-hand block",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Left side leads in a back stance, torso three-quarter to the viewer.",
+      "torso": "Spine neutral and upright with shoulders turned toward the front hand.",
+      "head": "Head follows the spine, gaze over the left fingertips.",
+      "arms_hands": "Left elbow bends slightly, open left hand at shoulder height with fingers together and thumb tucked; right palm faces up near the ribs, fingers together.",
+      "legs_feet": "Right knee bends about seventy degrees over the right foot turned outward; left knee soft, left heel lightly grounded.",
+      "balance": "About seventy percent of weight bears on the right foot."
+    },
+    {
+      "id": "kar_age_uke",
+      "name": "Rising block (age-uke)",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Left foot leads in a long front stance, torso facing forward.",
+      "torso": "Spine neutral and upright, shoulders square over the hips.",
+      "head": "Head centered over spine, eyes forward under the raised arm.",
+      "arms_hands": "Left elbow bends about ninety degrees; left forearm slants above the forehead, fist closed with thumb outside. Right fist retracts to the right hip, palm up.",
+      "legs_feet": "Left knee bends about seventy degrees; right leg straight with heel flat, feet spaced sideways for balance.",
+      "balance": "Weight about sixty percent on the left foot."
+    },
+    {
+      "id": "kar_gedan_barai",
+      "name": "Downward block (gedan-barai)",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Left foot leads in a long front stance, body three-quarter to the viewer.",
+      "torso": "Spine neutral with shoulders square above the hips.",
+      "head": "Head aligned with spine, gaze toward the lowered fist.",
+      "arms_hands": "Left arm extends diagonally down across the left thigh, fist beside the left knee, thumb outside curled fingers; right fist retracts to the right hip, palm up.",
+      "legs_feet": "Left knee bends about seventy degrees; right leg straight, right heel flat and toes slightly outward.",
+      "balance": "Weight about sixty percent on the left foot."
+    },
+    {
+      "id": "kar_mae_geri_chamber",
+      "name": "Front kick chambered",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Balancing side-on with the left leg supporting.",
+      "torso": "Spine neutral and upright with a slight counterlean over the supporting foot.",
+      "head": "Head over spine, gaze toward the kicking direction.",
+      "arms_hands": "Both elbows bent near ninety degrees; fists at chin height with fingers curled, thumbs outside and wrists straight.",
+      "legs_feet": "Left knee soft and left sole flat; right hip flexed about ninety degrees, right knee tightly bent and lifted to waist height, toes pulled back.",
+      "balance": "All weight bears through the left foot."
+    },
+    {
+      "id": "kar_ura_mawashi",
+      "name": "Hook kick (ura-mawashi-geri)",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Balancing on the left foot, body side-on to the kick.",
+      "torso": "Spine side-bent away from the kicking leg, pelvis above the left foot.",
+      "head": "Head turns with the torso to follow the right heel.",
+      "arms_hands": "Both elbows bent about ninety degrees, fists beside the cheeks, thumbs outside curled fingers.",
+      "legs_feet": "Left knee soft, left foot pivoted away; right hip lifted, knee nearly straight as the right heel sweeps across head height.",
+      "balance": "Left sole bears all weight; arms counterbalance the raised leg."
+    },
+    {
+      "id": "kar_kumite_stance",
+      "name": "Kumite fighting stance",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Left side leads, body bladed three-quarter to the viewer.",
+      "torso": "Spine neutral with a slight forward lean from the hips.",
+      "head": "Head aligned over the torso, chin tucked, eyes ahead.",
+      "arms_hands": "Left elbow bent and left fist at cheek height ahead of the chest; right fist by the chin, thumbs outside curled fingers, wrists straight.",
+      "legs_feet": "Left foot forward, right foot a shoulder-width behind and offset; knees bent about thirty degrees, right heel light.",
+      "balance": "Weight near even across the balls of both feet."
+    },
+    {
+      "id": "kar_kata_kiai",
+      "name": "Kata finishing kiai",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Left foot leads in a long front stance.",
+      "torso": "Spine neutral and upright, hips and shoulders square at the end of the punch.",
+      "head": "Head in line with spine, gaze along the left fist, mouth open.",
+      "arms_hands": "Left arm nearly straight at chest height, fist palm down and thumb outside curled fingers; right fist tight at right hip, palm up.",
+      "legs_feet": "Left knee bent about seventy degrees, right knee straight and right heel flat.",
+      "balance": "Weight about sixty percent on the left foot."
+    },
+    {
+      "id": "kar_tameshiwari",
+      "name": "Board breaking mid-strike",
+      "framing": "full_body",
+      "props": [
+        "wooden board"
+      ],
+      "orientation": "Left foot leads toward a wooden board held ahead at chest height.",
+      "torso": "Spine neutral with a small forward hinge and right hip rotating into the strike.",
+      "head": "Head follows the spine, gaze through the center of the board.",
+      "arms_hands": "Left hand pinches one end of the wooden board at chest height with fingers and thumb, left elbow bent; right arm nearly straight, heel of open right palm striking the far end, fingers together and thumb tucked.",
+      "legs_feet": "Left knee bent about seventy degrees, right leg straight, both feet flat.",
+      "balance": "Weight moves onto the left foot, right heel stays grounded."
+    },
+    {
+      "id": "ma_karate_front_stance_punch",
+      "name": "Karate front stance with lunge punch (zenkutsu-dachi, oi-zuki)",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Left foot leads in a long front stance, side-on to the viewer.",
+      "torso": "Spine neutral and upright, hips square at the end of the lunge punch.",
+      "head": "Head stacked over spine, eyes along the lead fist.",
+      "arms_hands": "Left arm nearly straight at solar-plexus height, fist palm down with thumb outside curled fingers; right fist at right hip, palm up.",
+      "legs_feet": "Left knee bent about seventy degrees over the ankle; right leg straight, right foot flat and turned out thirty degrees.",
+      "balance": "About sixty percent of weight bears on the left foot."
+    },
+    {
+      "id": "ma_horse_stance",
+      "name": "Horse stance (kiba-dachi)",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Wide stance facing the viewer.",
+      "torso": "Spine neutral and vertical, pelvis centered low between the heels.",
+      "head": "Head in line with the spine, gaze level.",
+      "arms_hands": "Both elbows drawn back, fists chambered at the hips, palms up, thumbs outside curled fingers and wrists straight.",
+      "legs_feet": "Feet about two shoulder-widths apart and parallel, knees bent near ninety degrees and tracking over the toes.",
+      "balance": "Weight evenly split across both flat soles."
+    },
+    {
+      "id": "ma_front_kick",
+      "name": "Front kick (mae-geri) at extension",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing side-on with the left leg supporting.",
+      "torso": "Spine neutral with a small backward lean balanced over the left foot.",
+      "head": "Head stays aligned with the torso, gaze over the kicking foot.",
+      "arms_hands": "Both elbows bent about ninety degrees, fists near the chin, thumbs outside curled fingers.",
+      "legs_feet": "Left knee softly bent, left sole flat; right leg extends forward at waist height, knee almost straight, ankle flexed and toes pulled back.",
+      "balance": "All weight bears on the left sole."
+    },
+    {
+      "id": "ma_side_kick",
+      "name": "Side kick (yoko-geri) at extension",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing side-on with the left leg supporting.",
+      "torso": "Spine side-bends away from the kick, hips stacked above the left foot.",
+      "head": "Head turns over the right shoulder, aligned with the tilted spine.",
+      "arms_hands": "Right fist guards beside the kicking-side cheek; left fist near the chin, thumbs outside curled fingers.",
+      "legs_feet": "Left foot pivots away from the target, knee soft; right leg extends sideways at chest height, knee nearly straight, heel leading and toes slightly down.",
+      "balance": "All weight bears on the left foot."
+    },
+    {
+      "id": "ma_standing_bow",
+      "name": "Standing bow (rei)",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing side-on in a deeper bow.",
+      "torso": "Spine neutral while the hips hinge forward about thirty degrees.",
+      "head": "Head follows the spine and gaze falls to the floor ahead.",
+      "arms_hands": "Both arms straight, palms sliding toward the fronts of the thighs, fingers together and pointing down.",
+      "legs_feet": "Heels together, toes turned out slightly; knees straight but unlocked.",
+      "balance": "Weight remains even over both flat soles."
+    }
+  ]
+}

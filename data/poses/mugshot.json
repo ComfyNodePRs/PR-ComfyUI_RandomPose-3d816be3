@@ -1,0 +1,150 @@
+{
+  "id": "mugshot",
+  "name": "Police mugshot",
+  "poses": [
+    {
+      "id": "mug_front_neutral",
+      "name": "Front-facing neutral booking pose",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Head and shoulders square to the viewer.",
+      "torso": "Spine upright, chest facing forward without a twist.",
+      "head": "Head level, chin neutral, eyes directed straight ahead.",
+      "arms_hands": "Upper arms hang close to the ribs, forearms and hands relaxed below the frame.",
+      "legs_feet": "",
+      "balance": "Shoulders level and evenly set."
+    },
+    {
+      "id": "mug_left_profile",
+      "name": "Left profile booking pose",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Subject's left cheek and left shoulder face the viewer in full profile.",
+      "torso": "Spine upright, chest turned sideways with no forward lean.",
+      "head": "Head level in the same profile as the torso, gaze straight ahead along the nose.",
+      "arms_hands": "Arms hang straight beside the torso, hands relaxed below the frame.",
+      "legs_feet": "",
+      "balance": "Shoulders stay level, one directly behind the other in profile."
+    },
+    {
+      "id": "mug_right_profile",
+      "name": "Right profile booking pose",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Subject's right cheek and right shoulder face the viewer in full profile.",
+      "torso": "Spine upright, chest turned sideways with no forward lean.",
+      "head": "Head level in the same profile as the torso, gaze straight ahead along the nose.",
+      "arms_hands": "Arms hang straight beside the torso, hands relaxed below the frame.",
+      "legs_feet": "",
+      "balance": "Shoulders stay level, one directly behind the other in profile."
+    },
+    {
+      "id": "mug_three_quarter_left",
+      "name": "Three-quarter left booking pose",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Torso turned three-quarter so the subject's left cheek and left shoulder are nearer the viewer.",
+      "torso": "Spine upright, chest following the shoulder angle without a twist.",
+      "head": "Head turned with the torso, chin level, eyes looking along the same diagonal.",
+      "arms_hands": "Arms hang close to the torso, fingers relaxed below the frame.",
+      "legs_feet": "",
+      "balance": "Near shoulder sits slightly forward; both shoulders remain level."
+    },
+    {
+      "id": "mug_three_quarter_right",
+      "name": "Three-quarter right booking pose",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Torso turned three-quarter so the subject's right cheek and right shoulder are nearer the viewer.",
+      "torso": "Spine upright, chest following the shoulder angle without a twist.",
+      "head": "Head turned with the torso, chin level, eyes looking along the same diagonal.",
+      "arms_hands": "Arms hang close to the torso, fingers relaxed below the frame.",
+      "legs_feet": "",
+      "balance": "Near shoulder sits slightly forward; both shoulders remain level."
+    },
+    {
+      "id": "mug_placard_front",
+      "name": "Front booking placard hold",
+      "framing": "upper_body",
+      "props": ["booking placard"],
+      "orientation": "Head and shoulders square to the viewer.",
+      "torso": "Spine upright, chest facing forward behind the held object.",
+      "head": "Head level above the hands, eyes directed straight ahead.",
+      "arms_hands": "Both elbows bent close to the ribs; both hands grip the side edges of a booking placard held flat at chest height.",
+      "legs_feet": "",
+      "balance": "Shoulders level despite the weight held in both hands."
+    },
+    {
+      "id": "mug_placard_profile",
+      "name": "Profile booking placard hold",
+      "framing": "upper_body",
+      "props": ["booking placard"],
+      "orientation": "Subject's left side faces the viewer in profile.",
+      "torso": "Spine upright, chest turned sideways with the shoulders stacked in profile.",
+      "head": "Head level in profile, gaze forward along the nose.",
+      "arms_hands": "Both elbows bent close to the torso; both hands hold a booking placard at chest height, its face turned toward the viewer.",
+      "legs_feet": "",
+      "balance": "Shoulders remain level while the forearms support the placard."
+    },
+    {
+      "id": "mug_full_front",
+      "name": "Full-body front booking stance",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing upright, body square to the viewer.",
+      "torso": "Spine straight, chest centered over the hips, shoulders level.",
+      "head": "Head level, chin neutral, eyes looking forward.",
+      "arms_hands": "Both arms hang straight beside the torso, hands open with fingers relaxed against the outer thighs.",
+      "legs_feet": "Both legs straight but not locked, feet parallel and shoulder-width apart, heels flat.",
+      "balance": "Weight shared evenly between both feet."
+    },
+    {
+      "id": "mug_full_profile",
+      "name": "Full-body profile booking stance",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing side-on with the subject's left side facing the viewer.",
+      "torso": "Spine upright, chest aligned over the hips, shoulders stacked in profile.",
+      "head": "Head level in profile, eyes looking straight ahead along the nose.",
+      "arms_hands": "Both arms hang beside the ribs, near hand open against the near thigh and far hand relaxed against the far thigh.",
+      "legs_feet": "Both legs straight but not locked, feet parallel beneath the hips with both heels flat.",
+      "balance": "Weight shared between both feet without leaning forward or back."
+    },
+    {
+      "id": "mug_chin_raised",
+      "name": "Chin raised booking pose",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Torso square to the viewer.",
+      "torso": "Spine upright, chest lifted slightly without arching back.",
+      "head": "Chin raised, head tipped back a little, eyes looking down toward the viewer.",
+      "arms_hands": "Arms held close to the sides, hands relaxed below the frame.",
+      "legs_feet": "",
+      "balance": "Shoulders set back and level."
+    },
+    {
+      "id": "mug_head_down_eyes_up",
+      "name": "Head lowered, eyes up booking pose",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Torso square to the viewer.",
+      "torso": "Spine upright, chest facing forward without a twist.",
+      "head": "Head tipped slightly forward, chin lowered, eyes looking up from under the brow.",
+      "arms_hands": "Arms hang beside the torso, hands relaxed below the frame.",
+      "legs_feet": "",
+      "balance": "Shoulders level, with no forward hunch."
+    },
+    {
+      "id": "mug_arms_sides_square",
+      "name": "Arms at sides, shoulders square",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Head and shoulders face the viewer straight on.",
+      "torso": "Spine vertical, chest centered and still.",
+      "head": "Head level and centered above the spine, eyes forward.",
+      "arms_hands": "Both upper arms press lightly against the ribs, forearms straight down, hands open with fingers together below the frame.",
+      "legs_feet": "",
+      "balance": "Shoulders held square and at equal height."
+    }
+  ]
+}

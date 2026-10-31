@@ -1,0 +1,192 @@
+{
+  "id": "fantasy",
+  "name": "Fantasy",
+  "group": "cinematic",
+  "poses": [
+    {
+      "id": "fan_wizard_staff",
+      "name": "Wizard casting, staff raised",
+      "framing": "full_body",
+      "props": [
+        "staff"
+      ],
+      "orientation": "Standing.",
+      "torso": "Spine extended.",
+      "head": "Head up; neck follows the spinal curve.",
+      "arms_hands": "Staff hand wraps mid-shaft with four fingers and opposing thumb, wrist neutral, staff vertical; free arm extends forward, palm open and fingers spread.",
+      "legs_feet": "Lead foot plants flat with knee bent 50 degrees; rear leg extends with heel grounded.",
+      "balance": "Both feet support weight, mostly over the lead foot; staff does not bear body weight."
+    },
+    {
+      "id": "fan_conjuring",
+      "name": "Conjuring, hands cupped",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Eyes down; neck follows the spinal curve.",
+      "arms_hands": "Both palms face each other a handspan apart, fingers curved and separated, thumbs open, wrists neutral.",
+      "legs_feet": "",
+      "balance": "Shoulders stay low and level beneath the cupped hands."
+    },
+    {
+      "id": "fan_knight_kneel",
+      "name": "Knight kneeling, sword point down",
+      "framing": "full_body",
+      "props": [
+        "sword"
+      ],
+      "orientation": "Kneeling on one knee.",
+      "torso": "Spine neutral.",
+      "head": "Head bowed; neck follows the spinal curve.",
+      "arms_hands": "Both hands stack on the sword pommel, fingers curled around it and thumbs crossed, wrists straight; blade points down between the feet.",
+      "legs_feet": "Rear knee and shin rest on floor; front foot flat with knee bent 90 degrees.",
+      "balance": "Rear knee and shin and front foot bear weight; sword provides light balance only."
+    },
+    {
+      "id": "fan_knight_charge",
+      "name": "Knight charge, sword raised",
+      "framing": "full_body",
+      "props": [
+        "sword"
+      ],
+      "orientation": "Running.",
+      "torso": "Spine flexed.",
+      "head": "Head forward; neck follows the spinal curve.",
+      "arms_hands": "Sword hand wraps the hilt with four fingers and opposing thumb, wrist straight, blade raised diagonally; free arm pumps at the side.",
+      "legs_feet": "Lead foot plants flat, knee bent 50 degrees; rear leg extends with heel high.",
+      "balance": "Weight drives over the lead foot toward the next stride."
+    },
+    {
+      "id": "fan_rogue_daggers",
+      "name": "Rogue crouch, reverse-grip daggers",
+      "framing": "full_body",
+      "props": [
+        "daggers"
+      ],
+      "orientation": "Crouched.",
+      "torso": "Spine flexed.",
+      "head": "Eyes forward; neck follows the spinal curve.",
+      "arms_hands": "Each hand wraps one dagger hilt with thumb opposing fingers, blades project backward along the forearms; wrists straight, elbows bent.",
+      "legs_feet": "Feet wide with knees bent about 100 degrees and heels grounded.",
+      "balance": "Both feet carry weight, pelvis low between them."
+    },
+    {
+      "id": "fan_paladin_shield",
+      "name": "Paladin, shield forward",
+      "framing": "full_body",
+      "props": [
+        "shield",
+        "mace"
+      ],
+      "orientation": "Stance.",
+      "torso": "Spine neutral.",
+      "head": "Eyes over the shield; neck follows the spinal curve.",
+      "arms_hands": "Lead forearm passes behind shield straps, hand gripping its handle; rear hand wraps mace grip with opposing thumb, wrist straight, mace angled up behind shoulder.",
+      "legs_feet": "Lead foot flat with knee bent 60 degrees; rear foot back flat, knee soft.",
+      "balance": "Both feet bear weight; shield arm braces over the lead knee."
+    },
+    {
+      "id": "fan_druid_ground",
+      "name": "Druid kneeling, palm on the ground",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Kneeling.",
+      "torso": "Spine flexed.",
+      "head": "Head bowed; neck follows the spinal curve.",
+      "arms_hands": "Lead palm presses flat on floor with spread fingers and straight wrist; rear arm hangs beside the hip.",
+      "legs_feet": "Rear knee and shin rest on floor; lead foot flat with knee bent 90 degrees.",
+      "balance": "Rear knee and shin, lead foot, and lead palm share support."
+    },
+    {
+      "id": "fan_barbarian_cry",
+      "name": "Barbarian war cry, axe raised",
+      "framing": "full_body",
+      "props": [
+        "axe"
+      ],
+      "orientation": "Standing.",
+      "torso": "Spine extended.",
+      "head": "Mouth open; neck follows the spinal curve.",
+      "arms_hands": "Both hands wrap the axe haft, thumbs opposing fingers, wrists straight; axe rises diagonally above one shoulder, elbows bent.",
+      "legs_feet": "Feet wide, knees bent 30 degrees, soles flat.",
+      "balance": "Both feet carry weight; trunk remains centered under the axe."
+    },
+    {
+      "id": "fan_healer",
+      "name": "Healer, palms hovering",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Kneeling.",
+      "torso": "Spine flexes slightly from the hips while the chest stays open above the hands.",
+      "head": "Eyes down; neck follows the spinal curve.",
+      "arms_hands": "Both palms hover parallel at chest height, fingers spread but relaxed, wrists straight, elbows bent 80 degrees.",
+      "legs_feet": "",
+      "balance": "Shoulders remain low and level, forearms suspended without contact."
+    },
+    {
+      "id": "fan_dragon_rider",
+      "name": "Dragon rider astride",
+      "framing": "full_body",
+      "props": [
+        "mount"
+      ],
+      "orientation": "Seated astride.",
+      "torso": "Spine flexed.",
+      "head": "Head forward; neck follows the spinal curve.",
+      "arms_hands": "Both hands rest open on the mount at hip height, fingers spread and wrists neutral, elbows bent about 90 degrees.",
+      "legs_feet": "Hips sit astride the mount, knees bent and turned outward, inner thighs in contact and feet hanging below the hips.",
+      "balance": "Seat and inner thighs bear weight on the mount; pelvis stays centered above the contact."
+    },
+    {
+      "id": "fan_fairy_hover",
+      "name": "Fairy hovering on tiptoe",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Balancing lightly on one forefoot.",
+      "torso": "Spine extended.",
+      "head": "Head tilted; neck follows the spinal curve.",
+      "arms_hands": "Arms extend sideways below shoulder height, elbows soft, palms down, fingers long.",
+      "legs_feet": "One forefoot touches down with heel raised; other knee lifts and toes point down.",
+      "balance": "Standing forefoot bears weight; pelvis stays over it."
+    },
+    {
+      "id": "fan_necromancer",
+      "name": "Necromancer, arms raised palms down",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing.",
+      "torso": "Spine extended.",
+      "head": "Head lowered, eyes up and fixed forward; neck follows the spinal curve.",
+      "arms_hands": "Both arms rise to shoulder height, elbows soft, palms down, fingers curved and spread.",
+      "legs_feet": "Feet wider than hips, knees soft and heels grounded.",
+      "balance": "Both feet share weight beneath the lifted chest."
+    },
+    {
+      "id": "fan_elf_scout",
+      "name": "Elven scout, crouched listening",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Crouched.",
+      "torso": "Spine neutral.",
+      "head": "Head tilted; neck follows the spinal curve.",
+      "arms_hands": "Near palm presses floor with fingers spread, far hand cups the ear, elbow outward.",
+      "legs_feet": "Rear knee and shin down; lead foot flat with knee bent 90 degrees.",
+      "balance": "Rear shin, lead foot and near palm share support."
+    },
+    {
+      "id": "fan_sorcerer_orb",
+      "name": "Sorcerer holding an orb",
+      "framing": "upper_body",
+      "props": [
+        "orb"
+      ],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Eyes on the orb; neck follows the spinal curve.",
+      "arms_hands": "Near palm cups the orb from below, fingers curved around its lower half and thumb to the side; far fingertips steady its upper edge, wrists neutral.",
+      "legs_feet": "",
+      "balance": "Shoulders stay level while both hands carry the orb."
+    }
+  ]
+}

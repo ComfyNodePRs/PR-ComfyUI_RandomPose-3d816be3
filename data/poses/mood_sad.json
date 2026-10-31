@@ -1,0 +1,107 @@
+{
+  "id": "mood_sad",
+  "name": "Mood: sad",
+  "group": "mood",
+  "poses": [
+    {
+      "id": "emo_crying_face_covered",
+      "name": "Crying, face covered",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Standing, facing the viewer.",
+      "torso": "Spine flexed, shoulders hunched forward.",
+      "head": "Head bowed, face hidden behind the hands.",
+      "arms_hands": "Both hands pressed over the face, elbows tucked in.",
+      "legs_feet": "",
+      "balance": "Shoulders shaking forward."
+    },
+    {
+      "id": "emo_head_in_hands",
+      "name": "Head in hands, despair",
+      "framing": "full_body",
+      "props": [
+        "chair"
+      ],
+      "orientation": "Seated, facing the viewer.",
+      "torso": "Spine flexed fully, torso folded forward.",
+      "head": "Crown points down between the knees; face points into both palms toward the floor, hidden from the viewer, chin tucked, neck rounded with the folded spine.",
+      "arms_hands": "Elbows on the knees, hands covering the face, fingers in the hair.",
+      "legs_feet": "Feet flat, knees apart.",
+      "balance": "Weight forward on the elbows."
+    },
+    {
+      "id": "sad_slumped_standing",
+      "name": "Slumped standing",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, facing the viewer.",
+      "torso": "Spine flexed, shoulders rounded forward and dropped.",
+      "head": "Head bowed, gaze on the ground.",
+      "arms_hands": "Arms hanging limp at the sides.",
+      "legs_feet": "Feet together, knees soft.",
+      "balance": "Weight sunk into the heels."
+    },
+    {
+      "id": "sad_sitting_hugging_knees",
+      "name": "Sitting, face on the knees",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Sitting on the floor, side-on to the viewer.",
+      "torso": "Spine flexed fully.",
+      "head": "Crown points toward the knees; face points down with forehead resting on them, chin tucked, neck rounded with the spine and hidden from the viewer.",
+      "arms_hands": "Arms wrapped around the shins.",
+      "legs_feet": "Knees drawn to the chest, feet flat.",
+      "balance": "Weight on the sit bones."
+    },
+    {
+      "id": "sad_window_lean",
+      "name": "Leaning on a window frame",
+      "framing": "upper_body",
+      "props": [
+        "window frame"
+      ],
+      "orientation": "Three-quarter to the viewer.",
+      "torso": "Spine flexed slightly.",
+      "head": "Head resting against the frame, eyes down.",
+      "arms_hands": "One hand flat on the frame at shoulder height; other arm limp.",
+      "legs_feet": "",
+      "balance": "One shoulder leans toward the frame."
+    },
+    {
+      "id": "sad_walking_head_down",
+      "name": "Walking with the head down",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Walking, side-on to the viewer.",
+      "torso": "Spine flexed, shoulders hunched.",
+      "head": "Head bowed, gaze on the ground.",
+      "arms_hands": "Arms hanging, hands loose.",
+      "legs_feet": "Short shuffling steps.",
+      "balance": "Weight heavy and forward."
+    },
+    {
+      "id": "sad_lying_curled",
+      "name": "Lying curled away",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Lying on one side, back to the viewer.",
+      "torso": "Spine flexed into a curl.",
+      "head": "Crown points toward the drawn knees; face angles down and away from the viewer, chin tucked, neck rounded with the spine.",
+      "arms_hands": "Arms folded against the chest.",
+      "legs_feet": "Knees drawn up.",
+      "balance": "Weight on the lower side."
+    },
+    {
+      "id": "sad_wiping_eye",
+      "name": "Wiping an eye",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Three-quarter to the viewer.",
+      "torso": "Spine flexed slightly.",
+      "head": "Head bowed, eyes downcast.",
+      "arms_hands": "Knuckle of the index finger pressed under one eye; other arm across the waist.",
+      "legs_feet": "",
+      "balance": "Shoulders dropped."
+    }
+  ]
+}

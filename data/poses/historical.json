@@ -1,0 +1,223 @@
+{
+  "id": "historical",
+  "name": "Historical and period",
+  "group": "cinematic",
+  "poses": [
+    {
+      "id": "hist_egyptian_profile",
+      "name": "Egyptian relief stance",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Side-on stance with shoulders rotated about 30 degrees toward the viewer.",
+      "torso": "Spine neutral; hips remain in profile beneath the partially turned ribcage.",
+      "head": "Head turns into profile above the rotated shoulders, neck upright.",
+      "arms_hands": "Near arm bends forward at elbow about 30 degrees, far arm hangs behind the torso, both palms flat with fingers together.",
+      "legs_feet": "One foot steps forward in profile, knees almost straight and both soles flat.",
+      "balance": "Both feet share weight; a real body turns the shoulders only partway toward the viewer."
+    },
+    {
+      "id": "hist_roman_orator",
+      "name": "Roman orator, arm raised (adlocutio)",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing.",
+      "torso": "Spine neutral.",
+      "head": "Head turned; neck follows the spinal curve.",
+      "arms_hands": "Addressing arm rises forward to about 45 degrees above shoulder height, elbow soft, palm open and fingers together; other hand rests at the side.",
+      "legs_feet": "Lead foot flat ahead with knee soft; rear foot flat behind, rear knee nearly straight.",
+      "balance": "Weight shared between both feet, trunk upright over the base."
+    },
+    {
+      "id": "hist_shield_wall",
+      "name": "Legionary shield wall crouch",
+      "framing": "full_body",
+      "props": [
+        "shield"
+      ],
+      "orientation": "Crouched.",
+      "torso": "Spine flexed.",
+      "head": "Eyes over the shield; neck follows the spinal curve.",
+      "arms_hands": "Lead forearm passes behind the shield straps, hand gripping its handle; shield rim rests on floor; free hand closes at the hip, empty.",
+      "legs_feet": "Feet wide, knees bent about 70 degrees, both heels down.",
+      "balance": "Both feet carry weight; shield rim adds a light third contact."
+    },
+    {
+      "id": "hist_accolade_kneel",
+      "name": "Kneeling for accolade",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Kneeling on one knee.",
+      "torso": "Spine flexed.",
+      "head": "Head bowed; neck follows the spinal curve.",
+      "arms_hands": "Hands rest one over the other on the raised knee, fingers straight and relaxed, elbows bent.",
+      "legs_feet": "Rear knee and shin down, front foot flat and front knee bent 90 degrees.",
+      "balance": "Rear shin and front foot bear weight, hips centered between them."
+    },
+    {
+      "id": "hist_courtly_bow",
+      "name": "Courtly bow, leg back",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Bowing.",
+      "torso": "Spine flexed.",
+      "head": "Crown points down toward the front foot; face turns down in profile to the viewer; chin tucked; neck follows the forward-hinged spine.",
+      "arms_hands": "Near forearm folds across the waist, hand open; far arm extends low to the side with fingers together.",
+      "legs_feet": "Front foot flat, knee soft; rear foot slides back on the toe with knee almost straight.",
+      "balance": "Front foot bears most weight; rear toe steadies the forward hinge."
+    },
+    {
+      "id": "hist_renaissance_seated",
+      "name": "Renaissance seated portrait",
+      "framing": "upper_body",
+      "props": [
+        "chair"
+      ],
+      "orientation": "Seated three-quarter.",
+      "torso": "Spine neutral.",
+      "head": "Head turned; neck follows the spinal curve.",
+      "arms_hands": "One hand rests over the other at waist height, fingers relaxed, elbows close; forearm may touch the chair arm.",
+      "legs_feet": "",
+      "balance": "Chair seat bears weight; shoulders stay level above the seated pelvis."
+    },
+    {
+      "id": "hist_elizabethan_curtsey",
+      "name": "Deep curtsey",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Sinking.",
+      "torso": "Spine neutral.",
+      "head": "Head bowed; neck follows the spinal curve.",
+      "arms_hands": "Both arms extend low and out from the hips, elbows soft, palms inward, fingers together.",
+      "legs_feet": "One foot crosses behind on its ball, both knees bend about 70 degrees, front foot flat.",
+      "balance": "Front foot bears most weight, rear toes steady the descent."
+    },
+    {
+      "id": "hist_baroque_salute",
+      "name": "Fencing salute",
+      "framing": "full_body",
+      "props": [
+        "sword"
+      ],
+      "orientation": "Standing.",
+      "torso": "Spine neutral.",
+      "head": "Head level; neck follows the spinal curve.",
+      "arms_hands": "Sword hand wraps the hilt, thumb opposed, wrist neutral; guard pauses near the chin with blade nearly vertical; free hand hangs open.",
+      "legs_feet": "Lead foot points forward; rear foot turns out about 90 degrees, both knees soft.",
+      "balance": "Weight shared between both feet, torso upright above them."
+    },
+    {
+      "id": "hist_regency_bow",
+      "name": "Formal bow",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Bowing.",
+      "torso": "Spine flexed.",
+      "head": "Crown points down toward the feet; face turns down in profile to the viewer; chin tucked; neck follows the forward-hinged spine.",
+      "arms_hands": "One palm rests flat on the upper chest, fingers together; other arm hangs beside the hip.",
+      "legs_feet": "Heels near together, toes slightly apart, knees soft, soles flat.",
+      "balance": "Both feet share weight as the torso hinges from the hips."
+    },
+    {
+      "id": "hist_victorian_chair",
+      "name": "Victorian portrait, hand on a chair back",
+      "framing": "full_body",
+      "props": [
+        "chair"
+      ],
+      "orientation": "Standing.",
+      "torso": "Spine neutral.",
+      "head": "Head level; neck follows the spinal curve.",
+      "arms_hands": "Near hand rests on chair back with fingers curved over its top and thumb behind; far arm hangs open.",
+      "legs_feet": "Feet a handspan apart, knees soft, soles flat.",
+      "balance": "Both feet carry weight; chair hand supplies light steadying contact."
+    },
+    {
+      "id": "hist_victorian_seated",
+      "name": "Victorian seated long exposure",
+      "framing": "full_body",
+      "props": [
+        "chair"
+      ],
+      "orientation": "Seated stiffly.",
+      "torso": "Spine neutral.",
+      "head": "Head still; neck follows the spinal curve.",
+      "arms_hands": "Hands rest one over the other in the lap, fingers together, elbows bent near the ribs.",
+      "legs_feet": "Hips on the chair, knees bent about 90 degrees, feet flat and together.",
+      "balance": "Chair seat and both feet support the still posture."
+    },
+    {
+      "id": "hist_charleston",
+      "name": "1920s Charleston kick",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "On one leg.",
+      "torso": "Spine flexed.",
+      "head": "Head up; neck follows the spinal curve.",
+      "arms_hands": "Elbows bend about 90 degrees; arms swing opposite the kicking leg, hands open.",
+      "legs_feet": "Standing knee bent 20 degrees; free knee bends then flicks backward, toe pointed.",
+      "balance": "Standing forefoot bears weight, pelvis stacked above it."
+    },
+    {
+      "id": "hist_swing_kick",
+      "name": "1940s swing kick",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "On one leg.",
+      "torso": "Spine neutral.",
+      "head": "Head up; neck follows the spinal curve.",
+      "arms_hands": "One arm swings up with elbow soft, other back, both hands open.",
+      "legs_feet": "Standing knee bends 25 degrees over a flat foot; free leg flicks forward to knee height, toe pointed.",
+      "balance": "Standing foot bears weight, arms counter the kick."
+    },
+    {
+      "id": "hist_ww2_salute",
+      "name": "1940s military salute",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head level; neck follows the spinal curve.",
+      "arms_hands": "Right hand touches brow with fingers together and straight, thumb tucked, wrist straight; left arm hangs at the side, fingers together.",
+      "legs_feet": "",
+      "balance": "Shoulders level and square, without leaning into the salute."
+    },
+    {
+      "id": "hist_soda_stool",
+      "name": "1950s soda fountain stool lean",
+      "framing": "full_body",
+      "props": [
+        "stool"
+      ],
+      "orientation": "Seated.",
+      "torso": "Spine flexed.",
+      "head": "Head tilted; neck follows the spinal curve.",
+      "arms_hands": "Both forearms rest on the thighs near the knees, hands loosely clasped; no counter contact.",
+      "legs_feet": "Hips sit on stool, knees bent 90 degrees, both feet on its rung.",
+      "balance": "Stool seat bears most weight; rung supports both feet."
+    },
+    {
+      "id": "hist_disco_point",
+      "name": "1970s disco point",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing.",
+      "torso": "Spine side-bent.",
+      "head": "Head turned; neck follows the spinal curve.",
+      "arms_hands": "Raised arm extends diagonally up with index finger straight, other fingers curled and thumb across; opposite hand rests on hip.",
+      "legs_feet": "Standing leg straight but soft, foot flat; free knee bends and toe taps outward.",
+      "balance": "Standing foot carries weight, pelvis shifts above it."
+    },
+    {
+      "id": "hist_aerobics_kick",
+      "name": "1980s aerobics high kick",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "On one leg.",
+      "torso": "Spine neutral.",
+      "head": "Head up; neck follows the spinal curve.",
+      "arms_hands": "Both arms reach upward with elbows nearly straight, fists closed and thumbs outside.",
+      "legs_feet": "Standing knee soft over flat foot; free leg kicks high forward with knee nearly straight and ankle flexed.",
+      "balance": "Standing foot carries weight, torso upright above it."
+    }
+  ]
+}

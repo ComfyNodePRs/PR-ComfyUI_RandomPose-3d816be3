@@ -1,0 +1,107 @@
+{
+  "id": "mood_anxious",
+  "name": "Mood: anxious",
+  "group": "mood",
+  "poses": [
+    {
+      "id": "emo_hand_wringing",
+      "name": "Nervous hand-wringing",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Standing, facing the viewer.",
+      "torso": "Spine flexed slightly, shoulders raised.",
+      "head": "Head lowered, eyes darting up.",
+      "arms_hands": "Hands clasped and twisting together in front of the waist, fingers interlocking.",
+      "legs_feet": "",
+      "balance": "Shoulders tense."
+    },
+    {
+      "id": "anxious_nail_biting",
+      "name": "Biting a thumbnail",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine flexed slightly.",
+      "head": "Head lowered, eyes darting.",
+      "arms_hands": "One thumbnail between the front teeth, the other hand clutching that elbow.",
+      "legs_feet": "",
+      "balance": "Shoulders raised."
+    },
+    {
+      "id": "anxious_pacing",
+      "name": "Pacing",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Walking, side-on to the viewer.",
+      "torso": "Spine flexed slightly.",
+      "head": "Head down.",
+      "arms_hands": "One hand rubbing the back of the neck; other hand on the hip.",
+      "legs_feet": "Mid-stride.",
+      "balance": "Weight moving."
+    },
+    {
+      "id": "anxious_arms_hugging_waist",
+      "name": "Arms wrapped around the waist",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine flexed, shoulders hunched.",
+      "head": "Head lowered, eyes up.",
+      "arms_hands": "Arms wrapped around the waist, hands gripping the sides.",
+      "legs_feet": "",
+      "balance": "Shoulders raised."
+    },
+    {
+      "id": "anxious_jiggling_knee",
+      "name": "Seated, knee jiggling",
+      "framing": "full_body",
+      "props": [
+        "chair"
+      ],
+      "orientation": "Seated, facing the viewer.",
+      "torso": "Spine flexed forward.",
+      "head": "Head down, eyes up.",
+      "arms_hands": "Hands clasped between the knees.",
+      "legs_feet": "One heel raised and bouncing.",
+      "balance": "Weight forward."
+    },
+    {
+      "id": "anxious_checking_phone",
+      "name": "Checking a phone repeatedly",
+      "framing": "upper_body",
+      "props": [
+        "phone"
+      ],
+      "orientation": "Three-quarter to the viewer.",
+      "torso": "Spine flexed slightly.",
+      "head": "Head bowed toward the phone.",
+      "arms_hands": "One hand holds a phone at chest height, fingers around its edges; the other hand taps the screen with the index finger.",
+      "legs_feet": "",
+      "balance": "Shoulders tense."
+    },
+    {
+      "id": "anxious_hand_on_forehead",
+      "name": "Hand pressed to the forehead",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine flexed slightly.",
+      "head": "Head bowed, eyes closed.",
+      "arms_hands": "Fingertips of one hand pressed to the forehead, elbow out; other hand gripping the opposite elbow.",
+      "legs_feet": "",
+      "balance": "Shoulders raised."
+    },
+    {
+      "id": "anxious_shifting_feet",
+      "name": "Shifting weight foot to foot",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, facing the viewer.",
+      "torso": "Spine flexed slightly.",
+      "head": "Head down.",
+      "arms_hands": "Hands fidgeting together in front.",
+      "legs_feet": "One heel raised, ankles turned in.",
+      "balance": "Weight shifting."
+    }
+  ]
+}

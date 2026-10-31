@@ -1,0 +1,114 @@
+{
+  "id": "latin_dance",
+  "name": "Salsa, Latin, tango, and flamenco",
+  "poses": [
+    {
+      "id": "latin_salsa_forward_break",
+      "name": "Salsa forward break",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, three-quarter to the viewer.",
+      "torso": "Spine neutral, torso upright, hips rocking.",
+      "head": "Head level, gaze forward.",
+      "arms_hands": "Arms bent at the elbows, forearms raised in front at waist height, hands relaxed.",
+      "legs_feet": "One foot stepping forward with the weight on it; rear foot stays in place on the ball.",
+      "balance": "Weight on the front foot."
+    },
+    {
+      "id": "latin_salsa_spin_arm_over",
+      "name": "Salsa spin, arm overhead",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Spinning on one foot, body facing the viewer.",
+      "torso": "Spine neutral, torso tall.",
+      "head": "Head spotting forward.",
+      "arms_hands": "One arm raised overhead with the hand curved; other arm wrapped across the waist.",
+      "legs_feet": "Feet together, pivoting on the balls of both feet.",
+      "balance": "Weight centered on the balls of the feet."
+    },
+    {
+      "id": "latin_cross_body_frame",
+      "name": "Cross-body lead, solo frame",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Stepping in place, side-on to the viewer, partner implied in front.",
+      "torso": "Spine neutral, frame held.",
+      "head": "Head turned toward the implied partner.",
+      "arms_hands": "One arm raised to the side at shoulder height, hand open as if holding a partner's hand; other hand forward at waist height.",
+      "legs_feet": "One foot stepping back and out to the side.",
+      "balance": "Weight on the back foot."
+    },
+    {
+      "id": "latin_shines",
+      "name": "Salsa shines footwork",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, body facing the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head level, gaze down at the feet.",
+      "arms_hands": "Arms bent at the sides, hands at waist height.",
+      "legs_feet": "One foot crossed in front of the other on the toes, knees bent.",
+      "balance": "Weight on the back foot."
+    },
+    {
+      "id": "latin_hip_motion_styled",
+      "name": "Latin hip action with styled arms",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, three-quarter to the viewer.",
+      "torso": "Spine side-bent, one hip pushed out.",
+      "head": "Head turned over the raised arm.",
+      "arms_hands": "One arm raised in a curve overhead; other hand gliding along the hip.",
+      "legs_feet": "Weighted leg straight; other knee bent with the foot on the toes.",
+      "balance": "Weight on the straight leg."
+    },
+    {
+      "id": "latin_cha_cha_lock",
+      "name": "Cha-cha lock step",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Moving forward, three-quarter to the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head level, gaze forward.",
+      "arms_hands": "Arms extended low to the sides, hands open.",
+      "legs_feet": "Back foot crossed tightly behind the front foot, knees bent.",
+      "balance": "Weight on the front foot."
+    },
+    {
+      "id": "latin_samba_bounce",
+      "name": "Samba bounce",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, body facing the viewer.",
+      "torso": "Spine flexed slightly at the bottom of the bounce.",
+      "head": "Head level, gaze forward.",
+      "arms_hands": "Arms bent at the elbows, forearms raised out to the sides.",
+      "legs_feet": "Feet together, knees bent, heels raised.",
+      "balance": "Weight on the balls of the feet."
+    },
+    {
+      "id": "latin_flamenco_brazeo",
+      "name": "Flamenco brazeo with heel stamp",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, three-quarter to the viewer.",
+      "torso": "Spine extended, chest lifted.",
+      "head": "Chin raised, gaze over the raised arm.",
+      "arms_hands": "One arm curved overhead with the wrist turned; other arm curved behind the back.",
+      "legs_feet": "One heel stamping into the floor, other foot planted.",
+      "balance": "Weight on the planted foot."
+    },
+    {
+      "id": "latin_rumba_extension",
+      "name": "Rumba hip-twist extension",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, side-on to the viewer.",
+      "torso": "Spine side-bent, torso extended.",
+      "head": "Head turned along the extended arm.",
+      "arms_hands": "One arm extended to the side at shoulder height, fingers spread; other arm curved in front.",
+      "legs_feet": "Weighted leg straight; other leg extended forward, toes pointed.",
+      "balance": "Weight on the straight leg."
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "id": "influencer",
+  "name": "Influencer",
+  "poses": [
+    {
+      "id": "inf_candid_laugh",
+      "name": "Candid laugh, looking away",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Upper body three-quarter to the viewer.",
+      "torso": "Spine flexed slightly as the chest folds toward the hands.",
+      "head": "Head turns left with upper spine, chin lifted slightly and mouth open in laughter.",
+      "arms_hands": "Right palm rests against upper chest, fingers spread, wrist neutral; left arm hangs with open hand below frame.",
+      "legs_feet": "",
+      "balance": "Shoulders rise slightly and remain level."
+    },
+    {
+      "id": "inf_walk_glance_back",
+      "name": "Walking away, glancing back",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Walking away, torso three-quarter from behind.",
+      "torso": "Spine neutral with upper torso rotated back toward viewer.",
+      "head": "Head turns back with upper spine, gaze over right shoulder.",
+      "arms_hands": "Right arm swings back with open fingers; left arm swings forward with elbow softly bent and hand open.",
+      "legs_feet": "Left foot plants ahead, left knee soft; right foot trails on its ball, right knee bent about thirty degrees.",
+      "balance": "Weight bears mainly on left foot during the stride."
+    },
+    {
+      "id": "inf_cup_at_chin",
+      "name": "Cup held at the chin",
+      "framing": "upper_body",
+      "props": [
+        "cup"
+      ],
+      "orientation": "Facing the viewer, elbows close to the ribs.",
+      "torso": "Spine neutral and upright.",
+      "head": "Head tilts slightly down toward the cup while aligned with spine.",
+      "arms_hands": "Right hand wraps the cup handle with index finger and thumb, middle finger supporting underneath; left palm cups its base with curved fingers, both wrists straight, cup upright under chin.",
+      "legs_feet": "",
+      "balance": "Shoulders relaxed and level."
+    },
+    {
+      "id": "inf_steps_legs_angled",
+      "name": "Sitting on steps, legs angled",
+      "framing": "full_body",
+      "props": [
+        "steps"
+      ],
+      "orientation": "Seated three-quarter on a step, torso facing the viewer.",
+      "torso": "Spine neutral and upright over the seat.",
+      "head": "Head tilts slightly left with upper spine, gaze forward.",
+      "arms_hands": "Both palms rest on their respective knees, fingers relaxed and slightly spread, elbows softly bent.",
+      "legs_feet": "Both knees bent about ninety degrees and angled right; feet rest on the lower step, soles flat.",
+      "balance": "Weight bears on the seated pelvis and both feet against the steps."
+    },
+    {
+      "id": "inf_fingertips_temple",
+      "name": "Fingertips at the temple",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer, shoulders square.",
+      "torso": "Spine neutral and upright.",
+      "head": "Head tilts slightly toward the touching hand, aligned with upper spine.",
+      "arms_hands": "Right elbow bends and rises sideways; right index and middle fingertips touch right temple, ring and little fingers curled, thumb rests near jaw, wrist neutral. Left arm hangs with open hand.",
+      "legs_feet": "",
+      "balance": "Shoulders level and relaxed."
+    },
+    {
+      "id": "inf_railing_view",
+      "name": "Leaning on a railing looking at the view",
+      "framing": "full_body",
+      "props": [
+        "railing"
+      ],
+      "orientation": "Standing three-quarter away from the viewer at a railing.",
+      "torso": "Spine neutral with torso leaning forward from the ankles.",
+      "head": "Head follows the inclined spine, turned toward the open space beyond.",
+      "arms_hands": "Both forearms rest on the railing, elbows bent about ninety degrees, hands open over its top edge with fingers curled loosely.",
+      "legs_feet": "Left foot planted ahead, right foot crosses behind on its toes, both knees soft.",
+      "balance": "Weight shared by left sole, right toes and both forearms."
+    },
+    {
+      "id": "inf_product_palm",
+      "name": "Product presentation, palm up",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer, upper body square.",
+      "torso": "Spine neutral and upright.",
+      "head": "Head tilts slightly toward the raised hand while staying above spine.",
+      "arms_hands": "Right elbow bends about ninety degrees, right palm up at chest height with fingers gently extended and thumb out; left hand opens beside the abdomen, palm inward and wrist neutral.",
+      "legs_feet": "",
+      "balance": "Shoulders level and relaxed."
+    },
+    {
+      "id": "inf_flat_lay",
+      "name": "Flat-lay from above",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Lying supine, seen from above.",
+      "torso": "Spine neutral against the floor, shoulders and pelvis grounded.",
+      "head": "Crown points away along the floor; face turns slightly toward the viewer from the left, chin neutral, neck aligned with the spine.",
+      "arms_hands": "Both arms spread about sixty degrees from the torso, elbows soft, palms up and fingers relaxed.",
+      "legs_feet": "Both legs extended with knees soft, heels resting apart and toes turned outward slightly.",
+      "balance": "Weight spreads across back, pelvis, arms and heels."
+    },
+    {
+      "id": "inf_jump_candid",
+      "name": "Jumping candid",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Airborne at the peak of a small vertical jump.",
+      "torso": "Spine neutral with chest lifted and pelvis below shoulders.",
+      "head": "Head follows spine, chin slightly raised, gaze forward.",
+      "arms_hands": "Both arms lift out to shoulder height, elbows softly bent, palms open and fingers spread.",
+      "legs_feet": "Both knees bend about forty degrees, feet clear of the floor and apart.",
+      "balance": "Body airborne; no support contact until landing."
+    },
+    {
+      "id": "inf_half_face_cover",
+      "name": "Hand covering half the face",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer, shoulders square.",
+      "torso": "Spine neutral and upright.",
+      "head": "Head stays centered above spine, left eye unobstructed.",
+      "arms_hands": "Right elbow bends; right palm covers the right half of the face, fingers spread over brow and cheek, thumb beside jaw, wrist neutral. Left arm hangs with open hand.",
+      "legs_feet": "",
+      "balance": "Shoulders level and relaxed."
+    },
+    {
+      "id": "inf_street_crouch",
+      "name": "Crouched low street style",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Crouched low three-quarter to the viewer.",
+      "torso": "Spine neutral in a forward hip hinge, pelvis low between heels.",
+      "head": "Head follows hinged spine, gaze toward viewer.",
+      "arms_hands": "Both forearms rest lightly across their respective thighs, hands open with fingers relaxed and wrists neutral.",
+      "legs_feet": "Both feet flat and slightly wider than hips, knees bent about one hundred degrees and tracking over toes.",
+      "balance": "Weight evenly split across both soles."
+    },
+    {
+      "id": "inf_unboxing",
+      "name": "Unboxing cross-legged",
+      "framing": "full_body",
+      "props": [
+        "box"
+      ],
+      "orientation": "Seated cross-legged in front of a box.",
+      "torso": "Spine neutral with a forward hip hinge toward the box.",
+      "head": "Head follows inclined spine, gaze into box.",
+      "arms_hands": "Left hand braces one box flap with fingers spread; right thumb slips under the opposite flap while index and middle fingers pinch its edge, wrists neutral.",
+      "legs_feet": "Knees bent outward, ankles crossed loosely, outer edges of both feet on the floor.",
+      "balance": "Weight bears on seat and outer thighs; hands move the flaps only."
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "id": "selfie",
+  "name": "Selfie",
+  "poses": [
+    {
+      "id": "self_high_angle",
+      "name": "High-angle selfie",
+      "framing": "upper_body",
+      "props": [
+        "phone"
+      ],
+      "orientation": "Facing a phone held above and ahead of the face.",
+      "torso": "Spine neutral and upright, shoulders relaxed.",
+      "head": "Head tips up in line with the upper spine, gaze toward the phone.",
+      "arms_hands": "Right arm extends upward about forty-five degrees, right fingers wrap the phone edges with thumb opposed, wrist neutral, screen facing the face; left elbow bends, left palm rests on the hip with fingers spread.",
+      "legs_feet": "",
+      "balance": "Shoulders stay level beneath the raised arm."
+    },
+    {
+      "id": "self_mirror_chest",
+      "name": "Mirror selfie, phone at the chest",
+      "framing": "upper_body",
+      "props": [
+        "phone",
+        "mirror"
+      ],
+      "orientation": "Facing a mirror, torso square to it.",
+      "torso": "Spine neutral and upright.",
+      "head": "Head turns slightly toward the phone while remaining above the spine.",
+      "arms_hands": "Right elbow bends about ninety degrees; right fingers wrap the phone's far edge, thumb on the near edge, wrist straight, screen facing the mirror at chest height. Left arm hangs with open hand.",
+      "legs_feet": "",
+      "balance": "Shoulders level and relaxed."
+    },
+    {
+      "id": "self_mirror_full",
+      "name": "Mirror selfie, full body, hip popped",
+      "framing": "full_body",
+      "props": [
+        "phone",
+        "mirror"
+      ],
+      "orientation": "Standing three-quarter toward a mirror.",
+      "torso": "Spine side-bent slightly right above the weighted left hip.",
+      "head": "Head tilts slightly left to counter the hip, neck aligned with upper spine.",
+      "arms_hands": "Right elbow bends, fingers wrap the phone edges with opposed thumb, screen facing the mirror near cheek height; left hand rests on left hip, fingers spread.",
+      "legs_feet": "Left leg straight under the hip, left sole flat; right knee soft, right toes placed slightly forward.",
+      "balance": "Weight bears mostly on left foot, right toes lightly grounded."
+    },
+    {
+      "id": "self_peace",
+      "name": "Peace sign selfie",
+      "framing": "upper_body",
+      "props": [
+        "phone"
+      ],
+      "orientation": "Facing the phone above chest height.",
+      "torso": "Spine neutral with a slight turn toward the phone.",
+      "head": "Head tilts toward the raised left hand, following upper spine.",
+      "arms_hands": "Right hand wraps the phone edges with fingers and opposed thumb, wrist straight, elbow bent; left hand rises beside the cheek, index and middle fingers spread in a V, ring and little fingers curled under the thumb, palm toward the phone.",
+      "legs_feet": "",
+      "balance": "Shoulders relaxed despite both raised arms."
+    },
+    {
+      "id": "self_kiss",
+      "name": "Kiss selfie",
+      "framing": "upper_body",
+      "props": [
+        "phone"
+      ],
+      "orientation": "Facing a phone held slightly above eye level.",
+      "torso": "Spine neutral and upright.",
+      "head": "Head tips up slightly with upper spine, lips pursed toward the phone.",
+      "arms_hands": "Right elbow bent, right hand gripping the phone edges with fingers and opposed thumb, wrist neutral, screen toward the face; left hand rests lightly on the upper chest, fingers open.",
+      "legs_feet": "",
+      "balance": "Shoulders level and relaxed."
+    },
+    {
+      "id": "self_low_two_hand",
+      "name": "Two-handed low-angle selfie",
+      "framing": "upper_body",
+      "props": [
+        "phone"
+      ],
+      "orientation": "Facing a phone held below the chin.",
+      "torso": "Spine neutral with shoulders gently rounded forward.",
+      "head": "Head tips down from the neck while remaining over spine, gaze toward the phone.",
+      "arms_hands": "Both elbows bend near ninety degrees; fingers of both hands wrap opposite phone edges, thumbs rest on the near face, wrists straight and screen tilted up toward the face.",
+      "legs_feet": "",
+      "balance": "Shoulders level, elbows near the ribs."
+    },
+    {
+      "id": "self_over_shoulder",
+      "name": "Over-the-shoulder selfie",
+      "framing": "upper_body",
+      "props": [
+        "phone"
+      ],
+      "orientation": "Back three-quarter to the viewer, phone held behind the near shoulder.",
+      "torso": "Spine neutral with upper torso rotating toward the phone.",
+      "head": "Head turns over right shoulder with upper spine, eyes toward the phone.",
+      "arms_hands": "Right elbow bends back to hold the phone beyond the right shoulder, fingers wrapping far edge and thumb on near edge, wrist neutral; left arm hangs with open hand.",
+      "legs_feet": "",
+      "balance": "Shoulders rotate together; neck does not twist alone."
+    },
+    {
+      "id": "self_lying_overhead",
+      "name": "Lying, phone overhead",
+      "framing": "full_body",
+      "props": [
+        "phone"
+      ],
+      "orientation": "Lying supine, looking at a phone above the face.",
+      "torso": "Spine neutral against the floor, shoulder blades grounded.",
+      "head": "Crown points along the floor; face points up in profile to the viewer, chin neutral and neck aligned, eyes on the phone.",
+      "arms_hands": "Both elbows softly bent, hands holding opposite phone edges above the face; fingers wrap the sides, thumbs rest on the near face, wrists straight, screen points downward.",
+      "legs_feet": "Both legs extended with knees soft, heels on the floor and feet apart.",
+      "balance": "Weight bears on back, pelvis, arms and heels; hands support only the phone."
+    },
+    {
+      "id": "self_car_seat",
+      "name": "Car-seat selfie",
+      "framing": "upper_body",
+      "props": [
+        "phone",
+        "car seat"
+      ],
+      "orientation": "Seated against a car seat, torso three-quarter toward a phone.",
+      "torso": "Spine neutral against the seat back, shoulders level.",
+      "head": "Head turns slightly right with upper spine, gaze toward the phone.",
+      "arms_hands": "Right elbow bends about ninety degrees, right fingers wrap the phone's far edge and thumb its near edge, wrist neutral, screen toward face; left forearm rests across the lap with open hand.",
+      "legs_feet": "",
+      "balance": "Back and shoulders rest against the car seat."
+    },
+    {
+      "id": "self_gym_flex",
+      "name": "Gym mirror flex selfie",
+      "framing": "upper_body",
+      "props": [
+        "phone",
+        "mirror"
+      ],
+      "orientation": "Facing a mirror, torso square to it.",
+      "torso": "Spine neutral and upright, chest lifted slightly.",
+      "head": "Head follows spine, gaze into the mirror above the phone.",
+      "arms_hands": "Right elbow bends to hold phone at chest height, fingers wrapping edges and thumb opposed, screen facing mirror; left elbow flexes about ninety degrees beside shoulder, left fist closed with thumb outside.",
+      "legs_feet": "",
+      "balance": "Shoulders stay level beneath the flexed arm."
+    },
+    {
+      "id": "self_outfit_check",
+      "name": "Outfit-check mirror selfie",
+      "framing": "full_body",
+      "props": [
+        "phone",
+        "mirror"
+      ],
+      "orientation": "Standing three-quarter toward a mirror.",
+      "torso": "Spine neutral with pelvis centered between feet.",
+      "head": "Head tilts slightly toward the phone while remaining over spine.",
+      "arms_hands": "Right hand holds phone near cheek height, fingers wrapping edges and thumb opposed, screen facing mirror; left arm hangs with open hand beside hip.",
+      "legs_feet": "Left foot plants ahead, knee soft; right foot stays back and flat, knees nearly straight.",
+      "balance": "Weight mostly on right foot, left sole lightly planted."
+    }
+  ]
+}

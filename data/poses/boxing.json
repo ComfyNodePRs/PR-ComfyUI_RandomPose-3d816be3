@@ -1,0 +1,217 @@
+{
+  "id": "boxing",
+  "name": "Boxing",
+  "poses": [
+    {
+      "id": "box_orthodox_guard",
+      "name": "Orthodox boxing guard",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Bladed stance, left side leading, body angled forty-five degrees to the viewer.",
+      "torso": "Spine neutral, torso leaning slightly forward, lead shoulder raised.",
+      "head": "Chin tucked down behind the lead shoulder, eyes looking up from under the brow.",
+      "arms_hands": "Both fists at cheek height, lead fist slightly forward, rear fist touching the rear cheek, elbows bent about ninety degrees and tucked to the ribs.",
+      "legs_feet": "Lead foot forward pointing at the target, rear foot a shoulder-width back and to the side, rear heel raised, knees bent about twenty degrees.",
+      "balance": "Weight split evenly, on the balls of both feet."
+    },
+    {
+      "id": "box_southpaw_guard",
+      "name": "Southpaw boxing guard",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Bladed stance, right side leading, body angled forty-five degrees to the viewer.",
+      "torso": "Spine neutral, torso leaning slightly forward, lead shoulder raised.",
+      "head": "Chin tucked behind the right shoulder, eyes up.",
+      "arms_hands": "Lead fist forward at eye level, rear fist touching the rear cheek, elbows bent about ninety degrees and tucked to the ribs.",
+      "legs_feet": "Lead foot forward pointing at the target, rear foot a shoulder-width back and to the side, rear heel raised, knees bent about twenty degrees.",
+      "balance": "Weight split evenly, on the balls of both feet."
+    },
+    {
+      "id": "box_jab_extension",
+      "name": "Jab at full extension",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Orthodox stance, body side-on to the viewer.",
+      "torso": "Spine neutral, lead shoulder rolled forward and up.",
+      "head": "Chin tucked behind the raised lead shoulder, eyes on the target.",
+      "arms_hands": "Lead arm fully extended straight at shoulder height, fist turned palm down; rear fist held at the rear cheek.",
+      "legs_feet": "Lead foot forward pointing at the target, rear foot a shoulder-width back and to the side, rear heel raised, knees bent about twenty degrees.",
+      "balance": "Weight slightly on the lead foot."
+    },
+    {
+      "id": "box_rear_cross_extension",
+      "name": "Rear cross at full extension",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Orthodox stance, hips and shoulders rotated to face the target, side-on to the viewer.",
+      "torso": "Spine rotated toward the lead side, rear shoulder driven forward.",
+      "head": "Chin tucked behind the rear shoulder, eyes on the target.",
+      "arms_hands": "Rear arm fully extended straight at shoulder height, fist palm down; lead fist pulled back to guard the chin.",
+      "legs_feet": "Rear heel lifted and pivoted out, rear knee turned in; lead knee bent, lead foot flat.",
+      "balance": "Weight shifted onto the lead foot."
+    },
+    {
+      "id": "box_lead_hook",
+      "name": "Lead hook",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Orthodox stance, torso rotating toward the rear side, three-quarter to the viewer.",
+      "torso": "Spine rotated, lead shoulder swinging across.",
+      "head": "Chin tucked, eyes on the target.",
+      "arms_hands": "Lead arm bent at ninety degrees, horizontal at shoulder height, fist knuckles forward; rear fist guarding the chin.",
+      "legs_feet": "Lead foot pivoted on the ball so the lead knee turns inward; rear foot flat.",
+      "balance": "Weight shifting from lead to rear foot."
+    },
+    {
+      "id": "box_rear_uppercut",
+      "name": "Rear uppercut",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Orthodox stance, body facing the target, three-quarter to the viewer.",
+      "torso": "Spine slightly flexed then driving up, rear hip rotating forward.",
+      "head": "Chin tucked, eyes up at the target.",
+      "arms_hands": "Rear arm bent about ninety degrees, fist driving upward under the target, palm facing the boxer; lead fist guarding the chin.",
+      "legs_feet": "Knees bent and extending, rear heel lifted and pivoted.",
+      "balance": "Weight rising from the rear foot."
+    },
+    {
+      "id": "box_body_shot",
+      "name": "Lead hook to the body",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Orthodox stance dropped low, side-on to the viewer.",
+      "torso": "Spine side-bent toward the lead side, torso lowered to the target's ribs.",
+      "head": "Head off the centerline to the lead side, chin tucked.",
+      "arms_hands": "Lead arm bent about ninety degrees at waist height, fist driving into the body level; rear fist at the chin.",
+      "legs_feet": "Knees bent deeply, lead knee over the lead toes, rear heel raised.",
+      "balance": "Weight on the lead leg."
+    },
+    {
+      "id": "box_slip",
+      "name": "Slipping a punch",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Orthodox stance, three-quarter to the viewer.",
+      "torso": "Spine side-bent and rotated, torso tilted outside the lead foot.",
+      "head": "Head moved off the centerline beside the lead knee line, chin tucked.",
+      "arms_hands": "Both fists held high at the cheeks, elbows tucked.",
+      "legs_feet": "Lead knee bent deeply over the lead toes; rear leg straighter, rear heel raised.",
+      "balance": "Weight on the lead leg."
+    },
+    {
+      "id": "box_bob_weave",
+      "name": "Bob and weave, bottom of the dip",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Squatted under an imaginary punch, facing the viewer.",
+      "torso": "Spine flexed slightly, torso lowered and shifted to one side.",
+      "head": "Head low, chin tucked, eyes up.",
+      "arms_hands": "Both fists at the cheeks, elbows tucked against the ribs.",
+      "legs_feet": "Knees bent past ninety degrees, feet wide in stance, heels light.",
+      "balance": "Weight shifting from one leg to the other."
+    },
+    {
+      "id": "box_high_guard_block",
+      "name": "High guard block",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Square to the viewer.",
+      "torso": "Spine flexed slightly, shoulders hunched forward.",
+      "head": "Chin tucked into the chest, eyes peering between the fists.",
+      "arms_hands": "Both fists pressed to the forehead and temples, forearms vertical, elbows tight together covering the ribs.",
+      "legs_feet": "",
+      "balance": "Weight braced and low."
+    },
+    {
+      "id": "box_parry",
+      "name": "Rear-hand parry",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Orthodox stance, three-quarter to the viewer.",
+      "torso": "Spine neutral, torso still.",
+      "head": "Chin tucked, eyes forward.",
+      "arms_hands": "Rear hand open and pushed across in front of the face, palm facing the lead side, elbow bent about ninety degrees; lead fist at eye level.",
+      "legs_feet": "",
+      "balance": "Weight centered."
+    },
+    {
+      "id": "box_clinch",
+      "name": "Clinch, arms over an implied opponent",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Body leaning forward toward an out-of-frame opponent.",
+      "torso": "Spine flexed slightly, chest pressed forward.",
+      "head": "Head tucked to one side, cheek turned, chin down.",
+      "arms_hands": "Both arms reaching forward and hooked over at shoulder height, elbows bent about ninety degrees, forearms clamped as if over the opponent's arms.",
+      "legs_feet": "",
+      "balance": "Weight leaning forward into the clinch."
+    },
+    {
+      "id": "box_heavy_bag",
+      "name": "Hitting a heavy bag",
+      "framing": "full_body",
+      "props": [
+        "heavy bag"
+      ],
+      "orientation": "Orthodox stance in front of a hanging bag, side-on to the viewer.",
+      "torso": "Spine rotated, rear shoulder driven forward into the punch.",
+      "head": "Chin tucked, eyes on the bag.",
+      "arms_hands": "Rear arm fully extended, fist buried in the bag at chest height; lead fist at the chin.",
+      "legs_feet": "Rear heel raised and pivoted, lead knee bent.",
+      "balance": "Weight shifted onto the lead foot."
+    },
+    {
+      "id": "box_speed_bag",
+      "name": "Working the speed bag",
+      "framing": "upper_body",
+      "props": [
+        "speed bag"
+      ],
+      "orientation": "Standing square under a speed bag platform, facing the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head level, eyes on the bag at eye level.",
+      "arms_hands": "Both fists raised to eye level, elbows bent about ninety degrees and pointing out, one fist striking forward, the other circling back.",
+      "legs_feet": "",
+      "balance": "Weight even, balls of the feet."
+    },
+    {
+      "id": "box_shadowboxing",
+      "name": "Shadowboxing, throwing a jab while stepping",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Orthodox stance moving forward, side-on to the viewer.",
+      "torso": "Spine neutral, lead shoulder rolled forward.",
+      "head": "Chin tucked, eyes forward.",
+      "arms_hands": "Lead arm extended straight at shoulder height with a closed fist; rear fist at the cheek.",
+      "legs_feet": "Lead foot stepping forward off the ground, rear foot pushing off on the ball.",
+      "balance": "Weight moving onto the lead foot."
+    },
+    {
+      "id": "box_victory_arms_raised",
+      "name": "Victory, both arms raised",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, body facing the viewer.",
+      "torso": "Spine extended, chest lifted.",
+      "head": "Head tipped back slightly, face upward.",
+      "arms_hands": "Both arms straight up overhead in a V, fists high, elbows fully extended.",
+      "legs_feet": "Feet shoulder-width apart, knees straight.",
+      "balance": "Weight even on both feet."
+    },
+    {
+      "id": "box_corner_rest",
+      "name": "Resting on the corner stool",
+      "framing": "full_body",
+      "props": [
+        "stool",
+        "ring ropes"
+      ],
+      "orientation": "Seated on a stool in a ring corner, body facing the viewer.",
+      "torso": "Spine flexed slightly, torso leaning back into a corner.",
+      "head": "Head tilted back, mouth open breathing.",
+      "arms_hands": "Both arms draped along the top ropes either side at shoulder height, hands hanging loose.",
+      "legs_feet": "Feet flat, knees wide apart and bent at ninety degrees.",
+      "balance": "Weight on the stool."
+    }
+  ]
+}

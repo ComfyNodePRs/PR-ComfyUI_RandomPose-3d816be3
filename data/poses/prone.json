@@ -1,0 +1,90 @@
+{
+  "id": "prone",
+  "name": "Prone (face down)",
+  "poses": [
+    {
+      "id": "prone_flat_arms_sides",
+      "name": "Lying face down, arms at the sides",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Lying prone, body horizontal and side-on to the viewer.",
+      "torso": "Spine neutral; torso flat on the floor, back relaxed.",
+      "head": "Crown points forward along the floor; face points down with forehead grounded, hidden from the viewer, chin tucked, neck aligned with the spine.",
+      "arms_hands": "Arms straight along the sides, palms up.",
+      "legs_feet": "Legs straight and together, tops of the feet on the floor.",
+      "balance": "Whole body resting flat."
+    },
+    {
+      "id": "prone_on_forearms",
+      "name": "Prone, propped on forearms",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Lying prone, body angled toward the viewer, head nearest.",
+      "torso": "Spine extended; chest lifted off the floor, lower back gently arched.",
+      "head": "Crown points toward the viewer along the lifted chest; face turns toward the viewer, chin slightly lifted, neck continuing the back arch.",
+      "arms_hands": "Forearms flat on the floor, elbows under the shoulders, hands loosely clasped.",
+      "legs_feet": "Legs straight behind, tops of the feet on the floor.",
+      "balance": "Weight on the forearms and hips."
+    },
+    {
+      "id": "prone_chin_on_hands",
+      "name": "Prone, chin on stacked hands",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Lying prone, body angled toward the viewer, head nearest.",
+      "torso": "Spine neutral; torso flat on the floor.",
+      "head": "Crown points toward the viewer along the floor; face turns toward the viewer, chin resting on stacked hands, neck gently extended from the spine.",
+      "arms_hands": "Elbows bent out to the sides, one palm flat on the floor and the other hand laid on top of it.",
+      "legs_feet": "Legs straight behind, slightly apart.",
+      "balance": "Weight resting on the torso."
+    },
+    {
+      "id": "prone_feet_up",
+      "name": "Prone with knees bent and feet up",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Lying prone, body side-on to the viewer.",
+      "torso": "Spine extended; chest lifted slightly, supported by the elbows.",
+      "head": "Crown points forward along the raised chest; face angles forward in profile to the viewer, chin resting in both palms, neck continuing the back arch.",
+      "arms_hands": "Elbows on the floor, forearms angled up, hands cupping the chin.",
+      "legs_feet": "Knees bent so the lower legs point up, ankles loosely crossed in the air.",
+      "balance": "Weight on the hips and elbows."
+    },
+    {
+      "id": "prone_reaching_forward",
+      "name": "Prone, reaching forward",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Lying prone, body side-on to the viewer.",
+      "torso": "Spine neutral; torso flat, stretched long.",
+      "head": "Crown points along the reaching arm; face angles forward in profile to the viewer, chin slightly lifted, neck aligned with the spine.",
+      "arms_hands": "One arm stretched straight forward along the floor, fingers extended; the other arm bent beside the shoulder.",
+      "legs_feet": "Legs straight behind, toes pointed.",
+      "balance": "Weight on the torso, body fully extended."
+    },
+    {
+      "id": "prone_head_turned",
+      "name": "Prone, head turned to the side",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Lying prone, body horizontal and side-on to the viewer.",
+      "torso": "Spine neutral; torso flat and relaxed.",
+      "head": "Crown points forward along the floor; face turns toward the viewer with cheek on folded forearms, chin neutral, neck gently rotated from the spine.",
+      "arms_hands": "Arms folded under the head, forearms crossed as a pillow.",
+      "legs_feet": "Legs straight, one knee drawn slightly out to the side.",
+      "balance": "Whole body resting flat."
+    },
+    {
+      "id": "prone_pushup_start",
+      "name": "Prone, push-up start position",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Lying prone, body side-on to the viewer.",
+      "torso": "Spine neutral; torso flat on the floor, core braced.",
+      "head": "Crown points forward along the floor; face angles down in profile to the viewer, chin neutral, neck aligned with the spine.",
+      "arms_hands": "Palms flat beside the chest, fingers spread forward, elbows bent and pointing back, ready to bear weight as the torso lifts.",
+      "legs_feet": "Legs straight, toes tucked under.",
+      "balance": "Weight on the torso, ready to press up."
+    }
+  ]
+}

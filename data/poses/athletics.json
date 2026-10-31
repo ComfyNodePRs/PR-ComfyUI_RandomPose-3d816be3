@@ -1,0 +1,129 @@
+{
+  "id": "athletics",
+  "name": "Athletics (track and field)",
+  "group": "sports",
+  "poses": [
+    {
+      "id": "ath_sprint_set",
+      "name": "Sprint start, set position",
+      "framing": "full_body",
+      "props": [
+        "starting blocks"
+      ],
+      "orientation": "Crouched, side-on to the viewer.",
+      "torso": "Spine neutral, back flat, hips raised slightly above the shoulders.",
+      "head": "Crown points ahead; face down in profile; chin tucked; neck follows the flat back.",
+      "arms_hands": "Arms straight and vertical under the shoulders, hands shoulder-width apart behind the line, thumb and index finger spread into a bridge, other fingers together, fingertips on the track.",
+      "legs_feet": "Both feet pressed against the blocks, toes touching the track; front knee bent about ninety degrees, rear knee about one hundred twenty degrees, rear knee off the ground.",
+      "balance": "Weight on the hands and front foot, shoulders over the hands."
+    },
+    {
+      "id": "ath_hurdle_clearance",
+      "name": "Hurdle clearance",
+      "framing": "full_body",
+      "props": [
+        "hurdle"
+      ],
+      "orientation": "Airborne, side-on to the viewer.",
+      "torso": "Spine flexed forward, torso folded over the lead leg.",
+      "head": "Crown points forward over the lead leg; face turns forward in profile to the viewer; chin slightly lifted; neck follows the folded upper spine.",
+      "arms_hands": "Arm opposite the lead leg reaching forward toward the lead foot, elbow slightly bent; other arm bent at the side, elbow back.",
+      "legs_feet": "Lead leg extended forward over the hurdle, knee slightly bent, foot flexed; trail leg folded out to the side, knee high and bent about ninety degrees, thigh near horizontal, foot turned out.",
+      "balance": "Body airborne over the hurdle."
+    },
+    {
+      "id": "ath_fosbury_flop",
+      "name": "High jump Fosbury flop",
+      "framing": "full_body",
+      "props": [
+        "high jump bar"
+      ],
+      "orientation": "Airborne, face up, arched backward over a bar, side-on to the viewer.",
+      "torso": "Spine extended into a deep arch, hips at the highest point above the bar, shoulders dropped past it.",
+      "head": "Crown points back toward the landing; face turns upward and back in profile to the viewer; chin lifted; neck follows the upper-back arch.",
+      "arms_hands": "Arms straight along the sides, hands near the hips, palms down.",
+      "legs_feet": "Knees bent about ninety degrees, lower legs hanging below the bar, feet together.",
+      "balance": "Body draped over the bar on its back, hips leading."
+    },
+    {
+      "id": "ath_long_jump_flight",
+      "name": "Long jump hang",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Airborne, side-on to the viewer.",
+      "torso": "Spine extended, torso upright, chest open.",
+      "head": "Head up, eyes forward.",
+      "arms_hands": "Both arms raised overhead and slightly back, elbows straight, hands open.",
+      "legs_feet": "Legs hanging below the hips, knees bent slightly, feet together and slightly behind the hips.",
+      "balance": "Body in flight."
+    },
+    {
+      "id": "ath_shot_put",
+      "name": "Shot put release",
+      "framing": "full_body",
+      "props": [
+        "shot put"
+      ],
+      "orientation": "Side-on to the viewer, at release, hips square to the throw.",
+      "torso": "Spine rotated toward the throw, torso upright over the front leg.",
+      "head": "Head up, eyes on the throw.",
+      "arms_hands": "Throwing arm extended up and forward at about forty degrees, elbow behind the hand, shot pushed from the neck and leaving the fingers, fingers spread behind it, wrist flicking; other arm swept back and down, elbow bent.",
+      "legs_feet": "Front leg braced, knee nearly straight; rear foot pivoted onto its toe, heel turned out, rear knee extended.",
+      "balance": "Weight on the front leg."
+    },
+    {
+      "id": "ath_javelin",
+      "name": "Javelin withdrawal",
+      "framing": "full_body",
+      "props": [
+        "javelin"
+      ],
+      "orientation": "Running, side-on to the viewer, in the withdrawal.",
+      "torso": "Spine extended, torso leaning back about twenty degrees, shoulders side-on.",
+      "head": "Head facing forward, eyes forward.",
+      "arms_hands": "Throwing arm extended straight back at shoulder height, palm up, hand gripping the javelin's cord, javelin in line with the arm, tip near eye level; front arm bent across the chest, elbow up.",
+      "legs_feet": "Crossover step: rear leg swinging across in front of the front leg, knee bent; front foot pushing off its ball.",
+      "balance": "Weight over the rear leg, body leaning back."
+    },
+    {
+      "id": "ath_discus",
+      "name": "Discus wind-up",
+      "framing": "full_body",
+      "props": [
+        "discus"
+      ],
+      "orientation": "Turning, three-quarter to the viewer, at the wind-up.",
+      "torso": "Spine rotated back away from the throw, torso upright.",
+      "head": "Head up, eyes forward.",
+      "arms_hands": "Throwing arm extended back at shoulder height, palm down on the discus, fingertips spread and curled over its rim, thumb flat on top; other arm bent across the chest.",
+      "legs_feet": "Feet wider than shoulder-width, knees bent about forty-five degrees, hips low.",
+      "balance": "Weight on the rear foot."
+    },
+    {
+      "id": "ath_finish_line_lean",
+      "name": "Finish-line lean",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Running, side-on to the viewer, at the line.",
+      "torso": "Spine flexed forward, chest dipped about forty-five degrees toward the line.",
+      "head": "Head forward in line with the spine, chin slightly tucked.",
+      "arms_hands": "Both arms swung back behind the hips, elbows nearly straight, hands open.",
+      "legs_feet": "Mid-stride: lead foot reaching forward, rear leg extended behind.",
+      "balance": "Weight ahead of the lead foot, falling toward the line."
+    },
+    {
+      "id": "ath_pole_vault_takeoff",
+      "name": "Pole vault takeoff",
+      "framing": "full_body",
+      "props": [
+        "vaulting pole"
+      ],
+      "orientation": "Side-on to the viewer, at takeoff.",
+      "torso": "Spine extended, chest pushed forward through the arms.",
+      "head": "Head up, eyes up along the pole.",
+      "arms_hands": "Both hands gripping the pole overhead, fingers and thumbs wrapped; top arm straight at full stretch; bottom hand about shoulder-width lower, elbow bent, pushing up.",
+      "legs_feet": "Takeoff leg extended behind, foot leaving the ground below the top hand; free knee driven up to hip height, bent about ninety degrees.",
+      "balance": "Weight transferring from the takeoff foot onto the pole."
+    }
+  ]
+}

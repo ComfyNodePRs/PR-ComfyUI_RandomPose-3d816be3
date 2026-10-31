@@ -1,0 +1,187 @@
+{
+  "id": "ice_hockey",
+  "name": "Ice hockey",
+  "group": "sports",
+  "poses": [
+    {
+      "id": "hockey_ready",
+      "name": "Ready stance",
+      "framing": "full_body",
+      "props": [
+        "hockey stick"
+      ],
+      "orientation": "Facing the viewer in a low athletic crouch.",
+      "torso": "Spine neutral, back flat, torso inclined forward about forty-five degrees from the hips.",
+      "head": "Head raised, chin up, eyes forward.",
+      "arms_hands": "Top hand wrapped around the butt end of the stick, palm down, thumb around the shaft; bottom hand a forearm's length lower, fingers wrapped; elbows bent and clear of the body, blade flat on the ice in front.",
+      "legs_feet": "Feet shoulder-width apart, blades parallel, knees bent about seventy degrees and pushed forward over the toes, ankles flexed.",
+      "balance": "Weight centered over the middle of both blades."
+    },
+    {
+      "id": "hockey_stride",
+      "name": "Skating stride, full extension",
+      "framing": "full_body",
+      "props": [
+        "hockey stick"
+      ],
+      "orientation": "Skating forward, side-on to the viewer.",
+      "torso": "Spine neutral, torso inclined forward about forty-five degrees.",
+      "head": "Head up, eyes forward.",
+      "arms_hands": "Top hand alone on the stick end, blade low ahead of the glide foot; free arm swinging in rhythm with the stride, elbow slightly bent, hand loosely closed.",
+      "legs_feet": "Glide knee bent about ninety degrees, glide foot under the chest; push leg fully extended back and out at about forty-five degrees, foot turned out, blade toe the last contact.",
+      "balance": "Weight on the glide blade, over the ball of the foot."
+    },
+    {
+      "id": "hockey_crossover",
+      "name": "Crossover turn",
+      "framing": "full_body",
+      "props": [
+        "hockey stick"
+      ],
+      "orientation": "Skating a curve, leaning toward its center, three-quarter to the viewer.",
+      "torso": "Spine side-bent toward the center of the curve, torso inclined forward about thirty degrees.",
+      "head": "Head up, turned into the curve.",
+      "arms_hands": "Top hand at the stick end, bottom hand a forearm's length down, both fingers wrapped; blade on the ice toward the inside of the curve.",
+      "legs_feet": "Inside knee bent about ninety degrees, pushing under on its outside edge; outside leg stepping over in front of the inside foot, knee bent.",
+      "balance": "Weight on the inside skate's outside edge, leaning in about thirty degrees."
+    },
+    {
+      "id": "hockey_slap_windup",
+      "name": "Slap shot wind-up",
+      "framing": "full_body",
+      "props": [
+        "hockey stick"
+      ],
+      "orientation": "Side-on to the viewer, front shoulder toward the target.",
+      "torso": "Spine rotated away from the target about sixty degrees, torso inclined forward slightly.",
+      "head": "Head down over the front shoulder, eyes on the puck.",
+      "arms_hands": "Top hand at the stick end, bottom hand slid about halfway down the shaft, both fingers wrapped; arms swung back and up, stick raised behind above shoulder height, top elbow bent, bottom arm nearly straight.",
+      "legs_feet": "Feet wider than shoulder-width, knees bent about forty-five degrees, rear leg loaded.",
+      "balance": "Weight on the rear skate."
+    },
+    {
+      "id": "hockey_slap_follow",
+      "name": "Slap shot follow-through",
+      "framing": "full_body",
+      "props": [
+        "hockey stick"
+      ],
+      "orientation": "Side-on to the viewer, chest turned toward the target.",
+      "torso": "Spine rotated through toward the target, torso inclined forward.",
+      "head": "Head up, eyes on the target.",
+      "arms_hands": "Top hand at the stick end, bottom hand halfway down the shaft; both arms extended toward the target, bottom wrist rolled over, blade finishing at waist height pointing at the target.",
+      "legs_feet": "Front knee bent about sixty degrees; rear leg extended behind, rear blade on its toe.",
+      "balance": "Weight on the front skate."
+    },
+    {
+      "id": "hockey_wrist_shot",
+      "name": "Wrist shot release",
+      "framing": "full_body",
+      "props": [
+        "hockey stick"
+      ],
+      "orientation": "Side-on to the viewer, front shoulder toward the target.",
+      "torso": "Spine rotating toward the target, torso inclined forward about thirty degrees.",
+      "head": "Head up, eyes on the target.",
+      "arms_hands": "Top hand at the stick end pulling back toward the hip; bottom hand halfway down the shaft pushing forward, wrist rolling over so the palm turns down; blade on the ice beside the front foot, face closing.",
+      "legs_feet": "Feet wider than shoulder-width, front knee bent about sixty degrees; rear leg extending, rear blade on its toe.",
+      "balance": "Weight transferring from the rear skate onto the front skate."
+    },
+    {
+      "id": "hockey_stickhandling",
+      "name": "Stickhandling low",
+      "framing": "full_body",
+      "props": [
+        "hockey stick"
+      ],
+      "orientation": "Facing the viewer, skating forward.",
+      "torso": "Spine neutral, torso inclined forward about forty-five degrees.",
+      "head": "Head up, eyes forward over the blade.",
+      "arms_hands": "Top hand at the stick end, palm down, held away from the hip; bottom hand a forearm's length lower with a loose grip; both elbows bent and away from the body; blade flat on the ice an arm's length in front.",
+      "legs_feet": "Feet shoulder-width apart, knees bent about seventy degrees, ankles flexed.",
+      "balance": "Weight centered over both blades."
+    },
+    {
+      "id": "hockey_stop",
+      "name": "Hockey stop",
+      "framing": "full_body",
+      "props": [
+        "hockey stick"
+      ],
+      "orientation": "Body sideways to the direction of travel, chest facing the viewer.",
+      "torso": "Spine neutral, hips dropped, torso upright and leaning back against the travel direction about twenty degrees.",
+      "head": "Head up, turned toward the direction of travel.",
+      "arms_hands": "Top hand at the stick end, bottom hand a forearm's length lower; stick held out to the side, blade just above the ice.",
+      "legs_feet": "Both skates turned across the line of travel, shoulder-width apart, knees bent about sixty degrees; leading blade on its inside edge, trailing blade on its outside edge, both scraping the ice.",
+      "balance": "Weight on both blades, pressed against the direction of travel."
+    },
+    {
+      "id": "hockey_goalie_butterfly",
+      "name": "Goaltender butterfly",
+      "framing": "full_body",
+      "props": [
+        "hockey stick"
+      ],
+      "orientation": "Facing the viewer, dropped to the knees.",
+      "torso": "Spine neutral, torso upright, chest square to the viewer.",
+      "head": "Head forward, chin slightly down, eyes forward.",
+      "arms_hands": "Catching hand open beside the body at hip height, palm facing the viewer, elbow bent; stick hand gripping the shaft just above the paddle, blade flat on the ice covering the gap between the knees.",
+      "legs_feet": "Knees together on the ice, inner shins flat on the ice and flared out to the sides at about forty-five degrees, feet turned out.",
+      "balance": "Weight on the knees and inner shins."
+    },
+    {
+      "id": "hockey_goalie_ready",
+      "name": "Goaltender ready crouch",
+      "framing": "full_body",
+      "props": [
+        "hockey stick"
+      ],
+      "orientation": "Facing the viewer in a low crouch.",
+      "torso": "Spine neutral, torso inclined forward about thirty degrees, chest up.",
+      "head": "Head up, eyes forward.",
+      "arms_hands": "Catching hand open at waist height out from the side, palm facing the viewer, elbow bent; stick hand gripping the shaft just above the paddle, arm bent, blade flat on the ice a foot in front of the skates.",
+      "legs_feet": "Feet wider than shoulder-width, toes slightly out, knees bent about ninety degrees, ankles flexed.",
+      "balance": "Weight on the balls of both feet."
+    },
+    {
+      "id": "hockey_faceoff",
+      "name": "Faceoff crouch",
+      "framing": "full_body",
+      "props": [
+        "hockey stick"
+      ],
+      "orientation": "Facing the viewer in a deep crouch.",
+      "torso": "Spine neutral, back flat, torso inclined forward about forty-five degrees.",
+      "head": "Head over the blade, eyes down on it.",
+      "arms_hands": "Top hand at the stick end, palm down, resting near the knee; bottom hand low on the shaft, palm turned forward, fingers wrapped; blade flat on the ice in front.",
+      "legs_feet": "Feet wider than shoulder-width, knees bent about ninety degrees, thighs near horizontal.",
+      "balance": "Weight forward over the balls of the feet."
+    },
+    {
+      "id": "hockey_body_check",
+      "name": "Body check lean",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Side-on to the viewer, shoulder leading into an implied opponent.",
+      "torso": "Spine neutral, torso inclined forward about twenty degrees, lead shoulder lowered slightly.",
+      "head": "Head up, chin off the chest, eyes forward.",
+      "arms_hands": "Elbows bent about ninety degrees and tucked to the ribs, forearms in front of the chest, hands loosely closed.",
+      "legs_feet": "Feet wider than shoulder-width, knees bent about seventy degrees; rear leg extending in a drive, rear blade on its toe.",
+      "balance": "Weight driving forward through the lead shoulder."
+    },
+    {
+      "id": "hockey_celebrate",
+      "name": "Celebration, stick raised",
+      "framing": "full_body",
+      "props": [
+        "hockey stick"
+      ],
+      "orientation": "Gliding, facing the viewer.",
+      "torso": "Spine extended, chest lifted.",
+      "head": "Head tipped back, mouth open.",
+      "arms_hands": "Stick raised overhead in one hand, fingers wrapped around the middle of the shaft, arm straight, blade pointing up; other arm raised to the side, fist clenched, elbow bent.",
+      "legs_feet": "Gliding leg slightly bent; other leg lifted behind, knee bent about ninety degrees, blade off the ice.",
+      "balance": "Weight on the gliding blade."
+    }
+  ]
+}

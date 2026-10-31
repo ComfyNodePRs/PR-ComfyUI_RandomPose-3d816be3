@@ -1,0 +1,201 @@
+{
+  "id": "horse_riding",
+  "name": "Horse riding (rider only)",
+  "group": "sports",
+  "poses": [
+    {
+      "id": "ride_dressage_seat",
+      "name": "Dressage seat",
+      "framing": "full_body",
+      "props": [
+        "horse",
+        "saddle",
+        "reins"
+      ],
+      "orientation": "Seated astride, side-on to the viewer.",
+      "torso": "Spine neutral, torso upright; ear, shoulder, hip, and heel in one vertical line.",
+      "head": "Head level, eyes forward between the horse's ears.",
+      "arms_hands": "Upper arms hanging vertical, elbows bent at the sides; hands closed on the reins above the withers, thumbs on top, wrists straight, a straight line from elbow through hand to the bit.",
+      "legs_feet": "Legs long, knees slightly bent, lower legs against the horse's sides, balls of the feet on the stirrups, heels lower than the toes.",
+      "balance": "Weight evenly on both seat bones."
+    },
+    {
+      "id": "ride_rising_trot",
+      "name": "Rising trot, up phase",
+      "framing": "full_body",
+      "props": [
+        "horse",
+        "saddle",
+        "reins"
+      ],
+      "orientation": "Seated astride, side-on to the viewer, rising.",
+      "torso": "Spine neutral, torso inclined about fifteen degrees forward.",
+      "head": "Head up, eyes forward.",
+      "arms_hands": "Hands closed on the reins above the withers, thumbs on top, elbows bent at the sides, hands steady.",
+      "legs_feet": "Seat lifted just off the saddle, hips pushed forward; knees bent about sixty degrees, lower legs still against the horse, heels down.",
+      "balance": "Weight in the thighs, knees, and stirrups."
+    },
+    {
+      "id": "ride_two_point",
+      "name": "Two-point over a fence",
+      "framing": "full_body",
+      "props": [
+        "horse",
+        "saddle",
+        "reins"
+      ],
+      "orientation": "Over a jump, side-on to the viewer.",
+      "torso": "Spine neutral, back flat, torso folded forward from the hips about forty-five degrees.",
+      "head": "Crown points forward over the horse neck; face turns forward in profile to the viewer; chin slightly lifted; neck continues the flat forward-tipped spine.",
+      "arms_hands": "Hands pressed into the crest halfway up the neck, reins held, knuckles down, elbows bent and forward.",
+      "legs_feet": "Seat lifted out of the saddle, hips back; knees bent about ninety degrees, lower legs at the horse's sides, heels down.",
+      "balance": "Weight on the stirrups and lower legs."
+    },
+    {
+      "id": "ride_jockey_crouch",
+      "name": "Racing jockey crouch",
+      "framing": "full_body",
+      "props": [
+        "horse",
+        "saddle",
+        "reins"
+      ],
+      "orientation": "Galloping, side-on to the viewer.",
+      "torso": "Spine neutral, back flat and near horizontal.",
+      "head": "Crown points forward over the horse neck; face turns forward in profile to the viewer; chin slightly lifted; neck continues the near-horizontal back.",
+      "arms_hands": "Hands forward low on the neck, reins bridged between them, elbows bent, forearms along the neck.",
+      "legs_feet": "Stirrups short, knees bent sharply at the withers, seat high above the saddle, balls of the feet on the stirrups.",
+      "balance": "Weight on the balls of the feet in the stirrups."
+    },
+    {
+      "id": "ride_western_seat",
+      "name": "Western seat, one hand on the reins",
+      "framing": "full_body",
+      "props": [
+        "horse",
+        "saddle",
+        "reins"
+      ],
+      "orientation": "Seated astride, side-on to the viewer.",
+      "torso": "Spine neutral, torso upright and relaxed.",
+      "head": "Head level, eyes forward.",
+      "arms_hands": "Rein hand closed around the reins just above the saddle horn, thumb on top, wrist straight; other hand resting on the thigh, fingers relaxed.",
+      "legs_feet": "Legs long, knees slightly bent, lower legs hanging, heels down, toes forward.",
+      "balance": "Weight deep in the seat."
+    },
+    {
+      "id": "ride_mounting",
+      "name": "Mounting",
+      "framing": "full_body",
+      "props": [
+        "horse",
+        "saddle",
+        "reins"
+      ],
+      "orientation": "Standing at the horse's left shoulder, facing the saddle.",
+      "torso": "Spine flexed slightly, torso close to the saddle.",
+      "head": "Head up, eyes over the saddle.",
+      "arms_hands": "Left hand holding the reins at the withers, fingers closed; right hand gripping the back of the saddle, elbow bent, pulling up.",
+      "legs_feet": "Left foot in the stirrup, knee bent sharply; right leg straight, foot springing off the ground.",
+      "balance": "Weight transferring onto the stirrup foot."
+    },
+    {
+      "id": "ride_dismount",
+      "name": "Dismounting, leg swinging over",
+      "framing": "full_body",
+      "props": [
+        "horse",
+        "saddle",
+        "reins"
+      ],
+      "orientation": "Leaning over the saddle, side-on to the viewer.",
+      "torso": "Spine flexed forward, torso folded over the horse's neck.",
+      "head": "Crown points down toward the near side; face turns down in profile to the viewer; chin tucked; neck follows the folded spine.",
+      "arms_hands": "Left hand grips the reins on the neck with wrapped fingers; right palm presses the front of the saddle, fingers spread, arm straight, taking weight.",
+      "legs_feet": "Both feet out of the stirrups; right leg swinging over the hindquarters, knee straight; left leg hanging beside the horse.",
+      "balance": "Weight on the hands and the front of the saddle."
+    },
+    {
+      "id": "ride_pat_neck",
+      "name": "Leaning to pat the neck",
+      "framing": "full_body",
+      "props": [
+        "horse",
+        "saddle",
+        "reins"
+      ],
+      "orientation": "Seated astride, side-on to the viewer.",
+      "torso": "Spine flexed forward, leaning over the withers about thirty degrees.",
+      "head": "Head turned down toward the neck.",
+      "arms_hands": "Patting hand flat on the neck, fingers together, arm extended forward; other hand holding both reins at the withers, thumb on top.",
+      "legs_feet": "Legs long, knees slightly bent, lower legs against the horse, heels down.",
+      "balance": "Weight in the seat, shifted forward."
+    },
+    {
+      "id": "ride_look_back",
+      "name": "Rider looking back",
+      "framing": "full_body",
+      "props": [
+        "horse",
+        "saddle",
+        "reins"
+      ],
+      "orientation": "Seated astride, side-on to the viewer.",
+      "torso": "Spine rotated toward the hindquarters, shoulders turned about sixty degrees, hips square.",
+      "head": "Head turned over the shoulder, eyes back.",
+      "arms_hands": "One hand holding the reins above the withers, thumb on top; other hand resting flat on the hindquarters behind the saddle, arm straight.",
+      "legs_feet": "Legs long, knees slightly bent, lower legs against the horse, heels down.",
+      "balance": "Weight in the seat, even."
+    },
+    {
+      "id": "ride_stand_stirrups",
+      "name": "Standing in the stirrups",
+      "framing": "full_body",
+      "props": [
+        "horse",
+        "saddle",
+        "reins"
+      ],
+      "orientation": "Standing in the stirrups, side-on to the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head up, eyes forward.",
+      "arms_hands": "Hands closed on the reins above the withers, thumbs on top, elbows bent at the sides.",
+      "legs_feet": "Legs nearly straight, balls of the feet on the stirrups, knees lightly gripping, heels down, seat clear of the saddle.",
+      "balance": "Weight on the stirrups."
+    },
+    {
+      "id": "ride_barrel_turn",
+      "name": "Barrel racing turn",
+      "framing": "full_body",
+      "props": [
+        "horse",
+        "saddle",
+        "reins"
+      ],
+      "orientation": "Leaning into a tight turn, three-quarter to the viewer.",
+      "torso": "Spine neutral, torso upright, leaning with the horse toward the inside.",
+      "head": "Head turned toward the turn, eyes ahead around it.",
+      "arms_hands": "Inside hand low on the inside rein near the knee, drawing back; outside hand gripping the saddle horn, fingers wrapped, elbow bent.",
+      "legs_feet": "Inside lower leg pressed at the girth, outside leg slightly back, heels down.",
+      "balance": "Weight deep in the seat, shifted to the inside."
+    },
+    {
+      "id": "ride_polo_swing",
+      "name": "Polo swing",
+      "framing": "full_body",
+      "props": [
+        "horse",
+        "saddle",
+        "polo mallet",
+        "reins",
+        "polo ball"
+      ],
+      "orientation": "Standing in the stirrups, side-on to the viewer, swinging on the horse's right side.",
+      "torso": "Spine rotated toward the swing side, torso tipped forward and down over the horse's shoulder.",
+      "head": "Head down toward the swing side, eyes on the ball.",
+      "arms_hands": "Right hand gripping the mallet handle, fingers and thumb wrapped, arm straight, mallet swinging down past the horse's shoulder; left hand holding the reins low at the withers.",
+      "legs_feet": "Legs nearly straight, knees gripping, heels down.",
+      "balance": "Weight on the stirrups, shifted to the swing side."
+    }
+  ]
+}

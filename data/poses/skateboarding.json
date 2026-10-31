@@ -1,0 +1,207 @@
+{
+  "id": "skateboarding",
+  "name": "Skateboarding",
+  "group": "sports",
+  "poses": [
+    {
+      "id": "sk_pushing",
+      "name": "Pushing, regular stance",
+      "framing": "full_body",
+      "props": [
+        "skateboard"
+      ],
+      "orientation": "Rolling on a skateboard, side-on to the viewer, left foot forward (regular).",
+      "torso": "Spine flexed slightly forward.",
+      "head": "Head level, eyes ahead.",
+      "arms_hands": "Arms loose at the sides, elbows slightly bent, hands relaxed.",
+      "legs_feet": "Front foot over the front bolts pointing forward, knee bent about thirty degrees; rear foot pushing along the ground behind, leg extending.",
+      "balance": "Weight on the front foot."
+    },
+    {
+      "id": "sk_goofy_cruise",
+      "name": "Cruising, goofy stance",
+      "framing": "full_body",
+      "props": [
+        "skateboard"
+      ],
+      "orientation": "Rolling on a skateboard, side-on to the viewer, right foot forward (goofy).",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head turned forward over the lead shoulder, eyes ahead.",
+      "arms_hands": "Arms relaxed out from the sides, elbows slightly bent, hands open.",
+      "legs_feet": "Front foot across the front bolts, rear foot across the tail, both knees bent about twenty degrees.",
+      "balance": "Weight centered between the feet."
+    },
+    {
+      "id": "sk_ollie_pop",
+      "name": "Ollie, pop phase",
+      "framing": "full_body",
+      "props": [
+        "skateboard"
+      ],
+      "orientation": "Popping an ollie, side-on to the viewer.",
+      "torso": "Spine flexed slightly, torso centered over the board.",
+      "head": "Head down, eyes on the board.",
+      "arms_hands": "Arms raised out from the sides at chest height, elbows bent, hands open.",
+      "legs_feet": "Ball of the rear foot snapping the tail down, rear leg extending; front foot sliding up the grip tape toward the nose, knee rising to about ninety degrees.",
+      "balance": "Weight leaving the board, body rising."
+    },
+    {
+      "id": "sk_ollie_peak",
+      "name": "Ollie at the peak",
+      "framing": "full_body",
+      "props": [
+        "skateboard"
+      ],
+      "orientation": "Airborne at the peak of an ollie, side-on to the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head down, eyes on the board.",
+      "arms_hands": "Arms out at shoulder height, elbows bent, hands open.",
+      "legs_feet": "Knees tucked high about ninety degrees, board level under the feet.",
+      "balance": "Body at the peak."
+    },
+    {
+      "id": "sk_kickflip",
+      "name": "Kickflip mid-air",
+      "framing": "full_body",
+      "props": [
+        "skateboard"
+      ],
+      "orientation": "Airborne, kickflipping, side-on to the viewer.",
+      "torso": "Spine flexed slightly.",
+      "head": "Head down, eyes on the spinning board.",
+      "arms_hands": "Arms out wide, elbows bent, hands open.",
+      "legs_feet": "Knees tucked, front foot kicked out to the side, board rotating below.",
+      "balance": "Body at the peak."
+    },
+    {
+      "id": "sk_manual",
+      "name": "Manual balance",
+      "framing": "full_body",
+      "props": [
+        "skateboard"
+      ],
+      "orientation": "Rolling on a skateboard, side-on to the viewer.",
+      "torso": "Spine neutral, torso over the rear wheels.",
+      "head": "Head level, eyes forward.",
+      "arms_hands": "Arms out to the sides, elbows slightly bent, hands open.",
+      "legs_feet": "Rear foot on the tail pressing it down, nose raised, rear knee bent about thirty degrees; front foot on the front bolts, leg slightly bent.",
+      "balance": "Weight on the rear foot."
+    },
+    {
+      "id": "sk_5050_grind",
+      "name": "50-50 grind on a rail",
+      "framing": "full_body",
+      "props": [
+        "skateboard",
+        "rail"
+      ],
+      "orientation": "Grinding a rail, side-on to the viewer.",
+      "torso": "Spine flexed slightly.",
+      "head": "Head level, eyes along the rail.",
+      "arms_hands": "Arms out for balance, elbows slightly bent, hands open.",
+      "legs_feet": "Both trucks on the rail, feet over the bolts, knees bent about thirty degrees.",
+      "balance": "Weight centered over the rail."
+    },
+    {
+      "id": "sk_boardslide",
+      "name": "Boardslide",
+      "framing": "full_body",
+      "props": [
+        "skateboard",
+        "rail"
+      ],
+      "orientation": "Sliding along a rail, facing the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head turned along the rail, eyes ahead.",
+      "arms_hands": "Arms out, elbows slightly bent, hands open.",
+      "legs_feet": "Board perpendicular across the rail, deck centered on it between the trucks, feet over the bolts, knees bent about thirty degrees.",
+      "balance": "Weight centered over the rail."
+    },
+    {
+      "id": "sk_drop_in",
+      "name": "Drop-in on a ramp lip",
+      "framing": "full_body",
+      "props": [
+        "skateboard",
+        "ramp"
+      ],
+      "orientation": "Side-on to the viewer at the ramp edge.",
+      "torso": "Spine flexed forward, torso leaning over the front foot.",
+      "head": "Head down, eyes down the ramp.",
+      "arms_hands": "Arms forward, elbows bent, hands open.",
+      "legs_feet": "Tail on the coping under the rear foot, front foot stomping the nose down, front knee bent.",
+      "balance": "Weight committing forward over the front foot."
+    },
+    {
+      "id": "sk_carve",
+      "name": "Skateboard carving lean",
+      "framing": "full_body",
+      "props": [
+        "skateboard"
+      ],
+      "orientation": "Leaning into a turn on a skateboard, three-quarter to the viewer.",
+      "torso": "Spine side-bent into the turn.",
+      "head": "Head turned into the turn, eyes on the exit.",
+      "arms_hands": "Inside hand low near the ground, fingers open; outside arm out for balance.",
+      "legs_feet": "Knees deeply bent about ninety degrees, deck tilted into the turn under the feet.",
+      "balance": "Weight leaning onto the inside of the deck."
+    },
+    {
+      "id": "sk_frontside_air",
+      "name": "Frontside air",
+      "framing": "full_body",
+      "props": [
+        "skateboard",
+        "ramp"
+      ],
+      "orientation": "Airborne above a ramp, side-on to the viewer.",
+      "torso": "Spine flexed.",
+      "head": "Head down, eyes on the ramp.",
+      "arms_hands": "Rear hand grabbing the toe edge between the feet, fingers curled under, thumb on top; front arm out for balance.",
+      "legs_feet": "Knees tucked about ninety degrees, board held against the feet.",
+      "balance": "Body at the peak."
+    },
+    {
+      "id": "sk_kick_turn",
+      "name": "Kick-turn",
+      "framing": "full_body",
+      "props": [
+        "skateboard"
+      ],
+      "orientation": "Pivoting on a skateboard, three-quarter to the viewer.",
+      "torso": "Spine rotated, shoulders leading the turn.",
+      "head": "Head turned toward the new direction.",
+      "arms_hands": "Arms swinging across the body in the turn direction, elbows bent.",
+      "legs_feet": "Rear foot on the tail pressing it down, nose lifted and swinging, front knee bent.",
+      "balance": "Weight on the rear foot over the rear wheels."
+    },
+    {
+      "id": "sk_board_tail_up",
+      "name": "Standing with a foot on the board's tail",
+      "framing": "full_body",
+      "props": [
+        "skateboard"
+      ],
+      "orientation": "Standing, facing the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head level, eyes on the viewer.",
+      "arms_hands": "Arms relaxed at the sides, hands loose.",
+      "legs_feet": "One foot resting on the tail of the board, pressing it to the ground so the nose tips up, knee bent about thirty degrees; other foot flat on the ground, leg straight.",
+      "balance": "Weight on the ground foot."
+    },
+    {
+      "id": "sk_carry_board",
+      "name": "Carrying a skateboard under the arm",
+      "framing": "full_body",
+      "props": [
+        "skateboard"
+      ],
+      "orientation": "Walking, side-on to the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head level, eyes forward.",
+      "arms_hands": "Board tucked under one arm against the ribs, wheels facing out, hand gripping its edge with fingers under and thumb on top; other arm swinging.",
+      "legs_feet": "Mid-stride, front heel landing, rear foot pushing off on the toes.",
+      "balance": "Weight on the front foot."
+    }
+  ]
+}

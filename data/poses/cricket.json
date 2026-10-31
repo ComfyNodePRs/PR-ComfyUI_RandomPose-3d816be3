@@ -1,0 +1,115 @@
+{
+  "id": "cricket",
+  "name": "Cricket",
+  "group": "sports",
+  "poses": [
+    {
+      "id": "cri_batting_stance",
+      "name": "Cricket batting stance",
+      "framing": "full_body",
+      "props": [
+        "cricket bat"
+      ],
+      "orientation": "Side-on to the viewer, front shoulder toward the implied bowler.",
+      "torso": "Spine flexed slightly forward, hips and shoulders side-on.",
+      "head": "Head turned toward the bowler, eyes level.",
+      "arms_hands": "Both hands together near the top of the handle, top hand above, bottom hand touching it, thumb-and-forefinger V shapes aligned down the back of the handle; bat toe resting on the ground beside the back toe, top hand against the front thigh.",
+      "legs_feet": "Feet shoulder-width apart and parallel, toes pointing across the line of delivery, knees flexed about twenty degrees.",
+      "balance": "Weight even on the balls of both feet."
+    },
+    {
+      "id": "cri_forward_defence",
+      "name": "Forward defence",
+      "framing": "full_body",
+      "props": [
+        "cricket bat"
+      ],
+      "orientation": "Side-on to the viewer, stretching forward.",
+      "torso": "Spine flexed forward, torso over the front knee, front shoulder leading.",
+      "head": "Head over the front knee, eyes on the ball.",
+      "arms_hands": "Bat angled down beside the front pad, face straight, handle ahead of the blade; top hand gripping firmly, elbow high and forward; bottom hand loose, held with thumb and index finger.",
+      "legs_feet": "Front foot stepped toward the ball, knee bent about ninety degrees; back leg extended behind, nearly straight, back toe on the ground.",
+      "balance": "Weight on the front foot."
+    },
+    {
+      "id": "cri_cover_drive",
+      "name": "Cover drive follow-through",
+      "framing": "full_body",
+      "props": [
+        "cricket bat"
+      ],
+      "orientation": "Side-on to the viewer, at the finish.",
+      "torso": "Spine rotated toward the shot direction, torso upright.",
+      "head": "Head steady, eyes along the ball's path.",
+      "arms_hands": "Both hands still on the handle; bat swung up high over the front shoulder, blade behind the head; top elbow high and forward, wrists turned over.",
+      "legs_feet": "Front knee bent about ninety degrees, front foot toward the ball's line; back leg extended, back heel up, on the toe.",
+      "balance": "Weight on the front foot."
+    },
+    {
+      "id": "cri_pull_shot",
+      "name": "Pull shot",
+      "framing": "full_body",
+      "props": [
+        "cricket bat"
+      ],
+      "orientation": "Chest facing the viewer, square to the bowler.",
+      "torso": "Spine rotated toward the shot side, torso upright.",
+      "head": "Head still, eyes on the ball.",
+      "arms_hands": "Both hands on the handle; bat swinging horizontally across the body at chest height, arms extended at contact, wrists rolling the face downward.",
+      "legs_feet": "Back foot stepped back and across, planted, knee bent about thirty degrees; front foot lifting and opening to the side.",
+      "balance": "Weight on the back foot."
+    },
+    {
+      "id": "cri_bowling_delivery",
+      "name": "Bowling delivery stride",
+      "framing": "full_body",
+      "props": [
+        "cricket ball"
+      ],
+      "orientation": "Side-on to the viewer, at release.",
+      "torso": "Spine extended slightly, chest rotating toward the target, front shoulder pulled down.",
+      "head": "Head upright, eyes on the target.",
+      "arms_hands": "Bowling arm straight and vertical above the head, ball leaving the fingers, wrist behind it; front arm pulled down and tucked into the side, elbow bent.",
+      "legs_feet": "Front leg planted and braced nearly straight, foot toward the target; back leg trailing behind, back foot on its toe.",
+      "balance": "Weight transferring over the braced front leg."
+    },
+    {
+      "id": "cri_wicketkeeper",
+      "name": "Wicketkeeper crouch",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Squatting, facing the viewer.",
+      "torso": "Spine flexed slightly, torso upright between the knees.",
+      "head": "Head level, eyes forward.",
+      "arms_hands": "Hands close together down between the feet, fingers pointing down near the ground, palms facing the viewer, little fingers side by side; elbows inside the knees.",
+      "legs_feet": "Feet shoulder-width apart, knees fully bent, thighs on calves, heels raised.",
+      "balance": "Weight on the balls of the feet."
+    },
+    {
+      "id": "cri_slip_catch",
+      "name": "Slip fielder ready",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Crouched, facing the viewer.",
+      "torso": "Spine flexed, torso inclined forward about forty-five degrees from the hips.",
+      "head": "Head still, eyes forward.",
+      "arms_hands": "Hands cupped together in front of the knees, fingers pointing down, palms facing forward, little fingers overlapping; elbows slightly bent and relaxed.",
+      "legs_feet": "Feet wider than shoulder-width, knees bent about forty-five degrees.",
+      "balance": "Weight forward on the balls of the feet."
+    },
+    {
+      "id": "cri_celebration_bat_raise",
+      "name": "Raising the bat",
+      "framing": "full_body",
+      "props": [
+        "cricket bat"
+      ],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine extended, chest lifted.",
+      "head": "Head up, eyes forward.",
+      "arms_hands": "Bat raised overhead in one hand, fingers wrapped around the handle, arm straight, blade pointing up; other arm raised to the side at shoulder height, palm open toward the viewer.",
+      "legs_feet": "Feet hip-width apart, knees soft.",
+      "balance": "Weight even on both feet."
+    }
+  ]
+}

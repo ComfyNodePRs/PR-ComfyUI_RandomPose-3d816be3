@@ -1,0 +1,212 @@
+{
+  "id": "music_instruments",
+  "name": "Music: instruments",
+  "group": "music",
+  "poses": [
+    {
+      "id": "mus_acoustic_seated",
+      "name": "Acoustic guitar, seated strumming",
+      "framing": "full_body",
+      "props": [
+        "acoustic guitar",
+        "chair"
+      ],
+      "orientation": "Seated three-quarter to the viewer, guitar across the lap.",
+      "torso": "Spine neutral with a small hip hinge toward the guitar.",
+      "head": "Head tipped slightly down from the spine, eyes along the neck.",
+      "arms_hands": "Fretting thumb behind the neck, four curved fingertips on strings; other forearm rests lightly on the guitar rim, relaxed wrist moving over the sound hole, thumb and index touching as the other fingers curl.",
+      "legs_feet": "Knees about ninety degrees; guitar rests on one thigh, both feet flat and apart.",
+      "balance": "Pelvis bears weight on the chair; feet steady the torso."
+    },
+    {
+      "id": "mus_electric_lowslung",
+      "name": "Electric guitar, standing low-slung",
+      "framing": "full_body",
+      "props": [
+        "electric guitar"
+      ],
+      "orientation": "Standing three-quarter to the viewer, guitar body at the front hip, neck angled upward.",
+      "torso": "Spine neutral with a small forward hinge at the hips.",
+      "head": "Head tipped toward the fretting hand, neck following the spine.",
+      "arms_hands": "Fretting elbow bent, thumb behind the neck and four fingertips curved onto strings; picking elbow near the ribs, wrist loose, thumb and index pinched over the strings, other fingers curled.",
+      "legs_feet": "Feet wider than hips, both knees bent about twenty degrees, both soles flat.",
+      "balance": "Weight shared through both feet."
+    },
+    {
+      "id": "mus_bass_slap",
+      "name": "Bass slap",
+      "framing": "upper_body",
+      "props": [
+        "bass guitar"
+      ],
+      "orientation": "Three-quarter to the viewer, bass body against the front hip, neck rising across the chest.",
+      "torso": "Spine neutral, chest facing the strings.",
+      "head": "Head inclined toward the working hands without bending the neck sharply.",
+      "arms_hands": "Fretting thumb behind the neck, four fingers arched above strings; striking elbow bent about ninety degrees, wrist rotates so the thumb meets a low string near its base, index and middle fingers curled ready beneath, ring and little fingers relaxed.",
+      "legs_feet": "",
+      "balance": "Shoulders low and level."
+    },
+    {
+      "id": "mus_piano",
+      "name": "Piano, seated",
+      "framing": "full_body",
+      "props": [
+        "piano",
+        "piano bench"
+      ],
+      "orientation": "Seated side-on at the piano, pelvis on the front half of the piano bench.",
+      "torso": "Spine neutral, slight hinge from the hips toward the keys.",
+      "head": "Head balanced over the spine, gaze down toward the keys.",
+      "arms_hands": "Both elbows bent about ninety degrees and near key height; wrists in line with forearms, all five fingers on each hand softly curved, fingertips contacting the keys.",
+      "legs_feet": "Knees near ninety degrees; one heel planted with forefoot over a pedal, other foot flat.",
+      "balance": "Pelvis centered on the bench, with feet providing light support."
+    },
+    {
+      "id": "mus_violin",
+      "name": "Violin under the chin, bow raised",
+      "framing": "upper_body",
+      "props": [
+        "violin",
+        "bow"
+      ],
+      "orientation": "Three-quarter to the viewer, violin nearly horizontal across the shoulder.",
+      "torso": "Spine neutral; shoulders low, chest open.",
+      "head": "Chin rests lightly on the violin, head tipped only slightly from the spine.",
+      "arms_hands": "Left thumb and index base cradle the neck, index, middle, ring and little fingertips curved over strings; right thumb bends at the bow frog opposite the middle finger, index drapes across the stick, ring and little fingers curved, elbow below shoulder height, bow hovering across the strings.",
+      "legs_feet": "",
+      "balance": "Shoulders level, violin supported between shoulder and jaw with light left-hand contact."
+    },
+    {
+      "id": "mus_cello",
+      "name": "Cello, seated",
+      "framing": "full_body",
+      "props": [
+        "cello",
+        "chair"
+      ],
+      "orientation": "Seated facing three-quarter to the viewer, cello upright between the knees.",
+      "torso": "Spine neutral with a small forward hinge from the hips.",
+      "head": "Head balanced over the spine, gaze toward the fingerboard.",
+      "arms_hands": "Left thumb behind the neck, four curved fingertips over the strings; right thumb bent at the bow frog, index across the stick, middle and ring curved around it, little finger resting lightly, bow nearly horizontal across the strings.",
+      "legs_feet": "Knees about ninety degrees and parted around the cello, feet flat and apart.",
+      "balance": "Pelvis bears weight on the chair; cello endpin contacts the ground, body rests between the knees."
+    },
+    {
+      "id": "mus_drums",
+      "name": "Drums, crash",
+      "framing": "full_body",
+      "props": [
+        "drum kit",
+        "drumsticks",
+        "drum stool"
+      ],
+      "orientation": "Seated on a drum stool, facing three-quarter to the viewer behind the drum kit.",
+      "torso": "Spine neutral, chest upright rather than arched.",
+      "head": "Head balanced above the spine, gaze toward the raised stick.",
+      "arms_hands": "One elbow bent about ninety degrees with a drumstick raised above shoulder height; other forearm angles down to strike, each thumb and index forming a loose pivot on its drumstick while middle, ring and little fingers curl around it, wrists loose.",
+      "legs_feet": "Knees apart about ninety degrees, both forefeet on separate pedals and heels lightly grounded.",
+      "balance": "Pelvis centered on the drum stool, with feet working the pedals."
+    },
+    {
+      "id": "mus_trumpet",
+      "name": "Trumpet, bell up",
+      "framing": "upper_body",
+      "props": [
+        "trumpet"
+      ],
+      "orientation": "Facing three-quarter to the viewer, trumpet bell angled about thirty degrees above horizontal.",
+      "torso": "Spine neutral; chest lifted without arching.",
+      "head": "Head balanced above the spine, lips meeting the mouthpiece without jutting forward.",
+      "arms_hands": "Left hand wraps the valve casing and bears the trumpet, thumb by the first valve slide; right thumb supports near the leadpipe, index, middle and ring fingertips curve over the three valves, little finger rests near its hook, both wrists neutral.",
+      "legs_feet": "",
+      "balance": "Shoulders low and level despite the raised bell."
+    },
+    {
+      "id": "mus_sax",
+      "name": "Saxophone leaning back",
+      "framing": "full_body",
+      "props": [
+        "saxophone",
+        "neck strap"
+      ],
+      "orientation": "Standing three-quarter to the viewer, saxophone angled down across the front of the body.",
+      "torso": "Spine extended slightly from the hips, leaning back only enough to stay balanced.",
+      "head": "Head follows the spine, chin lightly tucked to meet the mouthpiece.",
+      "arms_hands": "Left hand on upper keys, right on lower keys; right thumb supports beneath and neck strap bears weight, index, middle and ring fingers curved over key pearls, little fingers near side keys, wrists straight.",
+      "legs_feet": "Feet wider than hips, knees bent about twenty degrees, forefeet grounded.",
+      "balance": "Weight over mid-feet; neck strap and right thumb steady the saxophone."
+    },
+    {
+      "id": "mus_flute",
+      "name": "Flute held horizontal",
+      "framing": "upper_body",
+      "props": [
+        "flute"
+      ],
+      "orientation": "Three-quarter to the viewer, flute horizontal toward the subject’s right.",
+      "torso": "Spine neutral, chest turned slightly toward the flute.",
+      "head": "Head balanced over the spine, lips at the embouchure with no sideways neck bend.",
+      "arms_hands": "Left index base and thumb support near the head joint, left middle, ring and little fingers curved above their keys; right thumb supports beneath, right index, middle, ring and little fingers curved over their keys, both wrists straight and elbows comfortably lowered.",
+      "legs_feet": "",
+      "balance": "Shoulders low and level."
+    },
+    {
+      "id": "mus_dj",
+      "name": "DJ, hand on headphone",
+      "framing": "upper_body",
+      "props": [
+        "headphones",
+        "DJ deck"
+      ],
+      "orientation": "Facing three-quarter to the viewer, DJ deck at waist height.",
+      "torso": "Spine neutral with a small hip hinge toward the DJ deck.",
+      "head": "Head tilted slightly toward the headphones, neck otherwise following the spine.",
+      "arms_hands": "One elbow bent with palm cupping a headphone: thumb behind its rim, four fingers spread around the front; other forearm reaches to the DJ deck, index and thumb pinching one control while the remaining fingers hover curled, wrist nearly straight.",
+      "legs_feet": "",
+      "balance": "Shoulders relaxed, one arm raised without hiking its shoulder."
+    },
+    {
+      "id": "mus_harp",
+      "name": "Harp",
+      "framing": "full_body",
+      "props": [
+        "harp",
+        "stool"
+      ],
+      "orientation": "Seated three-quarter to the viewer, harp close to one shoulder.",
+      "torso": "Spine neutral, torso upright beside the harp.",
+      "head": "Head turns gently from the spine toward the strings.",
+      "arms_hands": "Both elbows bent and away from the ribs; thumbs point up on the strings, index, middle and ring fingertips pluck toward each palm, little fingers relaxed and off the strings, wrists nearly straight.",
+      "legs_feet": "Knees about ninety degrees, feet flat and spaced under the knees.",
+      "balance": "Pelvis bears weight on the stool; harp base rests on the ground, upper frame lightly against one shoulder."
+    },
+    {
+      "id": "mus_ukulele",
+      "name": "Ukulele",
+      "framing": "upper_body",
+      "props": [
+        "ukulele"
+      ],
+      "orientation": "Facing three-quarter to the viewer, ukulele against the upper chest with its neck rising slightly.",
+      "torso": "Spine neutral, shoulders low.",
+      "head": "Head tipped slightly toward the fretting hand, neck aligned with the spine.",
+      "arms_hands": "Fretting thumb behind the neck, four curved fingertips on strings; other forearm lightly holds the body, wrist relaxed, index fingertip brushing strings near the neck joint with thumb beside it and remaining fingers curled.",
+      "legs_feet": "",
+      "balance": "Shoulders level; forearm and chest steady the ukulele."
+    },
+    {
+      "id": "mus_conductor",
+      "name": "Conductor baton raised",
+      "framing": "upper_body",
+      "props": [
+        "baton"
+      ],
+      "orientation": "Facing away three-quarter, baton directed upward and forward.",
+      "torso": "Spine neutral with a lifted sternum.",
+      "head": "Head balanced over the spine, gaze forward.",
+      "arms_hands": "Baton hand at eye height, elbow bent about ninety degrees; thumb and index pinch the baton near its base, middle finger supports beneath, ring and little fingers curl loosely, wrist neutral; other hand open at chest height, all fingers separated and slightly curved.",
+      "legs_feet": "",
+      "balance": "Shoulders low and level."
+    }
+  ]
+}

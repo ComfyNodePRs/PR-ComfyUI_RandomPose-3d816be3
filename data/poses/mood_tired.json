@@ -1,0 +1,111 @@
+{
+  "id": "mood_tired",
+  "name": "Mood: tired",
+  "group": "mood",
+  "poses": [
+    {
+      "id": "tired_yawn_stretch",
+      "name": "Yawning, rubbing the eye",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine flexed slightly.",
+      "head": "Head tilted back, mouth open in a yawn, eyes shut.",
+      "arms_hands": "One fist rubbing an eye; other arm hanging.",
+      "legs_feet": "",
+      "balance": "Shoulders drooped."
+    },
+    {
+      "id": "tired_hands_on_knees_breathing",
+      "name": "Bent over, catching breath",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, side-on to the viewer.",
+      "torso": "Spine flexed, torso bent forward.",
+      "head": "Crown points down toward the floor; face angles down in profile to the viewer, chin tucked, neck following the forward fold, mouth open.",
+      "arms_hands": "Palms press flat on the knees with fingers spread, arms straight.",
+      "legs_feet": "Feet apart, knees bent.",
+      "balance": "Weight on the hands and feet."
+    },
+    {
+      "id": "tired_forehead_on_wall",
+      "name": "Forehead against a wall",
+      "framing": "full_body",
+      "props": [
+        "wall"
+      ],
+      "orientation": "Standing facing a wall, side-on to the viewer.",
+      "torso": "Spine flexed slightly, leaning in.",
+      "head": "Forehead resting on the wall, eyes closed.",
+      "arms_hands": "Arms hanging limp.",
+      "legs_feet": "Feet a step back from the wall.",
+      "balance": "Weight leaning into the forehead."
+    },
+    {
+      "id": "tired_slumped_floor_wall",
+      "name": "Slumped on the floor against a wall",
+      "framing": "full_body",
+      "props": [
+        "wall"
+      ],
+      "orientation": "Sitting on the floor against a wall, facing the viewer.",
+      "torso": "Spine flexed, sliding down.",
+      "head": "Head lolled to one side, eyes closed.",
+      "arms_hands": "Arms limp, backs of the hands on the floor.",
+      "legs_feet": "Legs stretched out, feet falling outward.",
+      "balance": "Weight sunk to the floor."
+    },
+    {
+      "id": "tired_dragging_walk",
+      "name": "Dragging walk",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Walking, side-on to the viewer.",
+      "torso": "Spine flexed, shoulders rounded.",
+      "head": "Head low.",
+      "arms_hands": "Arms hanging, swinging slightly.",
+      "legs_feet": "Feet shuffling low, barely lifting.",
+      "balance": "Weight heavy."
+    },
+    {
+      "id": "tired_head_propped_both_hands",
+      "name": "Head propped in both hands",
+      "framing": "upper_body",
+      "props": [
+        "table"
+      ],
+      "orientation": "Seated at a table, facing the viewer.",
+      "torso": "Spine flexed forward.",
+      "head": "Head heavy, eyes half closed, cheeks resting in the palms.",
+      "arms_hands": "Elbows on the table, palms under the cheeks.",
+      "legs_feet": "",
+      "balance": "Shoulders drop over the supported elbows."
+    },
+    {
+      "id": "tired_lying_face_down_bed",
+      "name": "Collapsed face down on a bed",
+      "framing": "full_body",
+      "props": [
+        "bed"
+      ],
+      "orientation": "Lying prone on a bed, side-on to the viewer.",
+      "torso": "Spine neutral, flat.",
+      "head": "Crown points along the bed away from the torso; face points down into the mattress in profile to the viewer, chin tucked, neck aligned with the spine.",
+      "arms_hands": "Arms flung out to the sides.",
+      "legs_feet": "Legs hanging off the end, knees bent.",
+      "balance": "Whole body limp."
+    },
+    {
+      "id": "tired_rubbing_neck",
+      "name": "Rubbing the back of the neck",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Three-quarter to the viewer.",
+      "torso": "Spine flexed slightly.",
+      "head": "Head dropped forward, eyes closed.",
+      "arms_hands": "One hand gripping the back of the neck, elbow raised; other arm hanging.",
+      "legs_feet": "",
+      "balance": "Shoulders hunched."
+    }
+  ]
+}

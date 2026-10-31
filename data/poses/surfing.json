@@ -1,0 +1,161 @@
+{
+  "id": "surfing",
+  "name": "Surfing",
+  "group": "sports",
+  "poses": [
+    {
+      "id": "surf_prone_paddle",
+      "name": "Prone paddling",
+      "framing": "full_body",
+      "props": [
+        "surfboard"
+      ],
+      "orientation": "Lying face down on a surfboard, side-on to the viewer.",
+      "torso": "Spine extended, chest raised slightly off the board.",
+      "head": "Crown points forward along the board; face lifts in profile to the viewer, chin slightly raised and neck following the extended spine, eyes ahead.",
+      "arms_hands": "Arms alternating: one arm reaching forward into the water, elbow slightly bent, hand cupped with fingers together; other arm pulling back past the hip.",
+      "legs_feet": "Legs together and straight on the board, feet together near the tail.",
+      "balance": "Weight on the chest and hips."
+    },
+    {
+      "id": "surf_duck_dive",
+      "name": "Duck dive",
+      "framing": "full_body",
+      "props": [
+        "surfboard"
+      ],
+      "orientation": "Pushing the board under the water, side-on to the viewer.",
+      "torso": "Spine flexed forward, chest down toward the board.",
+      "head": "Crown points toward the submerged nose of the board; face angles down in profile to the viewer, chin tucked and neck following the forward fold.",
+      "arms_hands": "Both hands gripping the rails beside the chest, fingers under, thumbs on top, arms straight, pushing the nose under.",
+      "legs_feet": "One knee on the tail pushing it down, other leg extended back and up.",
+      "balance": "Weight on the arms and the knee."
+    },
+    {
+      "id": "surf_pop_up",
+      "name": "Pop-up mid-phase",
+      "framing": "full_body",
+      "props": [
+        "surfboard"
+      ],
+      "orientation": "Springing up on a surfboard, side-on to the viewer.",
+      "torso": "Spine extended, chest lifted.",
+      "head": "Crown points toward the board's nose; face lifts in profile to the viewer, chin slightly raised and neck following the extended spine, eyes forward.",
+      "arms_hands": "Both palms flat on the deck under the chest, fingers forward, arms straight and pressing.",
+      "legs_feet": "Rear foot planted across the board near the tail; front foot swinging through between the hands toward the middle, knee bent.",
+      "balance": "Weight on the hands, transferring to the feet."
+    },
+    {
+      "id": "surf_stance",
+      "name": "Low surf stance",
+      "framing": "full_body",
+      "props": [
+        "surfboard"
+      ],
+      "orientation": "Riding low on a surfboard, side-on to the viewer.",
+      "torso": "Spine flexed slightly, torso over the board's center.",
+      "head": "Head turned over the front shoulder, eyes ahead.",
+      "arms_hands": "Front arm forward over the front foot, elbow slightly bent, hand open; rear arm back behind the hip.",
+      "legs_feet": "Feet wider than shoulder-width across the board, front foot angled slightly forward, both knees bent about sixty degrees.",
+      "balance": "Weight centered between the feet."
+    },
+    {
+      "id": "surf_bottom_turn",
+      "name": "Bottom turn",
+      "framing": "full_body",
+      "props": [
+        "surfboard"
+      ],
+      "orientation": "Deep crouch at the base of a wave, leaning into it.",
+      "torso": "Spine flexed, torso leaning toward the wave face.",
+      "head": "Head turned up, eyes on the lip.",
+      "arms_hands": "Inside hand trailing on the wave face, fingers open; outside arm bent forward, hand open.",
+      "legs_feet": "Knees deeply bent about ninety degrees, rear knee tucked toward the front calf.",
+      "balance": "Weight on the inside rail."
+    },
+    {
+      "id": "surf_cutback",
+      "name": "Cutback",
+      "framing": "full_body",
+      "props": [
+        "surfboard"
+      ],
+      "orientation": "Turning back toward the breaking part of the wave, three-quarter to the viewer.",
+      "torso": "Spine rotated, shoulders leading the turn.",
+      "head": "Head turned back toward the wave.",
+      "arms_hands": "Lead arm pointing back toward the breaking wave, rear arm swinging across the body.",
+      "legs_feet": "Knees bent about sixty degrees, rear foot pushing the tail around.",
+      "balance": "Weight on the outside rail."
+    },
+    {
+      "id": "surf_tube",
+      "name": "Tube riding crouch",
+      "framing": "full_body",
+      "props": [
+        "surfboard"
+      ],
+      "orientation": "Crouched low on a surfboard inside the curl, side-on to the viewer.",
+      "torso": "Spine flexed, torso compact.",
+      "head": "Head up, eyes forward toward the opening.",
+      "arms_hands": "Rear hand dragging in the wave face, fingers spread; front arm forward, hand open.",
+      "legs_feet": "Knees fully bent, rear knee tucked behind the front calf.",
+      "balance": "Weight low over the board."
+    },
+    {
+      "id": "surf_hang_five",
+      "name": "Noseriding hang five",
+      "framing": "full_body",
+      "props": [
+        "surfboard"
+      ],
+      "orientation": "Standing on the nose of a longboard, side-on to the viewer.",
+      "torso": "Spine extended, torso upright.",
+      "head": "Head up, eyes ahead.",
+      "arms_hands": "Arms out loose from the sides, elbows soft, hands open.",
+      "legs_feet": "Front foot on the nose with all five toes curled over the edge, rear foot about one step behind, knees soft.",
+      "balance": "Weight on the nose."
+    },
+    {
+      "id": "surf_sitting_waiting",
+      "name": "Sitting on the board waiting",
+      "framing": "full_body",
+      "props": [
+        "surfboard"
+      ],
+      "orientation": "Seated astride a surfboard, water at the waist, facing the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head turned toward the horizon.",
+      "arms_hands": "Both hands resting on the board in front of the hips, palms down.",
+      "legs_feet": "Legs dangling in the water either side of the board, knees bent.",
+      "balance": "Weight on the buttocks."
+    },
+    {
+      "id": "surf_carry_board",
+      "name": "Carrying a surfboard under the arm",
+      "framing": "full_body",
+      "props": [
+        "surfboard"
+      ],
+      "orientation": "Walking, side-on to the viewer, carrying a surfboard.",
+      "torso": "Spine slightly side-bent away from the carrying side.",
+      "head": "Head level, eyes forward.",
+      "arms_hands": "Board tucked under one arm, upper arm pressing it to the ribs, hand wrapped around the lower rail; other arm swinging.",
+      "legs_feet": "Mid-stride, front heel landing, rear foot pushing off on the toes.",
+      "balance": "Weight on the front foot."
+    },
+    {
+      "id": "surf_wipeout",
+      "name": "Wiping out mid-fall",
+      "framing": "full_body",
+      "props": [
+        "surfboard"
+      ],
+      "orientation": "Falling backward off a surfboard.",
+      "torso": "Spine extended, torso tilting back.",
+      "head": "Crown points back toward the water below the falling shoulders; face angles upward, chin raised and neck following the backward arch, with the face in profile to the viewer.",
+      "arms_hands": "Arms flung up, elbows loose, hands open.",
+      "legs_feet": "Legs kicking up, knees bent.",
+      "balance": "Body falling backward."
+    }
+  ]
+}

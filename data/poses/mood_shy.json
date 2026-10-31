@@ -1,0 +1,107 @@
+{
+  "id": "mood_shy",
+  "name": "Mood: shy",
+  "group": "mood",
+  "poses": [
+    {
+      "id": "emo_shy_hair",
+      "name": "Shy, hiding behind hair",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Turned partly away, three-quarter to the viewer.",
+      "torso": "Spine flexed slightly, shoulders raised.",
+      "head": "Head bowed, face partly hidden by hair, eyes peeking up.",
+      "arms_hands": "One hand tucking hair behind the ear; other arm across the body.",
+      "legs_feet": "",
+      "balance": "Shoulders drawn in."
+    },
+    {
+      "id": "shy_toe_scuff",
+      "name": "Toe scuff, hands behind",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, three-quarter to the viewer.",
+      "torso": "Spine flexed slightly.",
+      "head": "Head down, eyes up.",
+      "arms_hands": "Hands clasped behind the back.",
+      "legs_feet": "One toe turned in, touching the ground.",
+      "balance": "Weight on the flat foot."
+    },
+    {
+      "id": "shy_half_hidden_wall",
+      "name": "Half hidden behind a doorframe",
+      "framing": "upper_body",
+      "props": [
+        "doorframe"
+      ],
+      "orientation": "Behind a doorframe, half visible.",
+      "torso": "Spine side-bent.",
+      "head": "One eye peeking past the frame.",
+      "arms_hands": "Fingers curled around the frame edge.",
+      "legs_feet": "",
+      "balance": "Shoulders drawn back behind the frame."
+    },
+    {
+      "id": "shy_hands_in_sleeves_face",
+      "name": "Hands at the mouth, looking away",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Three-quarter to the viewer.",
+      "torso": "Spine flexed.",
+      "head": "Head turned away, eyes down.",
+      "arms_hands": "Both hands curled in front of the mouth.",
+      "legs_feet": "",
+      "balance": "Shoulders raised."
+    },
+    {
+      "id": "shy_knees_together",
+      "name": "Knees together, ankles apart",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, facing the viewer.",
+      "torso": "Spine flexed slightly.",
+      "head": "Head down.",
+      "arms_hands": "Hands clasped in front.",
+      "legs_feet": "Knees touching, feet apart, toes turned in.",
+      "balance": "Weight even."
+    },
+    {
+      "id": "shy_tuck_hair",
+      "name": "Tucking hair behind the ear",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Three-quarter to the viewer.",
+      "torso": "Spine flexed slightly.",
+      "head": "Head tilted down, small smile.",
+      "arms_hands": "One hand tucking hair behind the ear.",
+      "legs_feet": "",
+      "balance": "Shoulders raised."
+    },
+    {
+      "id": "shy_seated_small",
+      "name": "Seated small, hands between the knees",
+      "framing": "full_body",
+      "props": [
+        "chair"
+      ],
+      "orientation": "Seated, facing the viewer.",
+      "torso": "Spine flexed.",
+      "head": "Head down.",
+      "arms_hands": "Hands pressed between the knees.",
+      "legs_feet": "Knees together, feet tucked.",
+      "balance": "Weight forward."
+    },
+    {
+      "id": "shy_side_glance",
+      "name": "Side glance, chin down",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Turned away.",
+      "torso": "Spine flexed slightly.",
+      "head": "Chin down, eyes glancing sideways at the viewer.",
+      "arms_hands": "Arms crossed loosely.",
+      "legs_feet": "",
+      "balance": "Shoulders raised."
+    }
+  ]
+}

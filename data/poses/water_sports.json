@@ -1,0 +1,303 @@
+{
+  "id": "water_sports",
+  "name": "Water sports, rowing, and paddling",
+  "group": "sports",
+  "poses": [
+    {
+      "id": "row_catch",
+      "name": "Rowing catch",
+      "framing": "full_body",
+      "props": [
+        "rowing shell",
+        "oar"
+      ],
+      "orientation": "Seated on a sliding seat, side-on to the viewer, facing the stern.",
+      "torso": "Spine long and neutral, torso pivoted forward from the hips about thirty degrees past vertical, chest close to the thighs.",
+      "head": "Head level, in line with the spine, eyes forward.",
+      "arms_hands": "Both arms straight and reaching forward. Outside hand on the end of the oar handle, inside hand two hand-widths inboard, fingers hooked over the handle, thumbs under, wrists flat.",
+      "legs_feet": "Knees fully bent and hip-width apart, shins vertical, heels slightly lifted, balls of both feet pressing the foot stretcher.",
+      "balance": "Weight on the seat and the balls of the feet."
+    },
+    {
+      "id": "row_drive",
+      "name": "Rowing drive",
+      "framing": "full_body",
+      "props": [
+        "rowing shell",
+        "oar"
+      ],
+      "orientation": "Seated on a sliding seat, side-on to the viewer, mid-stroke.",
+      "torso": "Spine neutral, torso still pivoted forward from the hips about twenty degrees, the angle held from the catch.",
+      "head": "Head level, eyes forward.",
+      "arms_hands": "Arms straight and long, hands hooked over the oar handle with fingers over and thumbs under, wrists flat, shoulders down.",
+      "legs_feet": "Knees half open at about ninety degrees, legs pushing hard against the foot stretcher, heels pressing down.",
+      "balance": "Weight suspended between the foot stretcher and the oar handle, light on the seat."
+    },
+    {
+      "id": "row_finish",
+      "name": "Rowing finish",
+      "framing": "full_body",
+      "props": [
+        "rowing shell",
+        "oar"
+      ],
+      "orientation": "Seated on a sliding seat, side-on to the viewer, at the end of the stroke.",
+      "torso": "Spine neutral and long, torso leaning back from the hips about fifteen degrees past vertical.",
+      "head": "Head level, eyes forward.",
+      "arms_hands": "Oar handle drawn in to the lower ribs, elbows bent and drawn past the torso, forearms horizontal, fingers hooked over the handle, thumbs under, wrists flat.",
+      "legs_feet": "Legs straight and flat, knees down, heels on the foot stretcher.",
+      "balance": "Weight on the seat, core braced."
+    },
+    {
+      "id": "kayak_stroke",
+      "name": "Kayak forward stroke",
+      "framing": "upper_body",
+      "props": [
+        "kayak",
+        "kayak paddle"
+      ],
+      "orientation": "Seated upright in a kayak, facing the viewer.",
+      "torso": "Spine upright and rotated, shoulders turned about forty-five degrees toward the stroke side.",
+      "head": "Head level, facing forward, eyes ahead.",
+      "arms_hands": "Stroke-side arm extended forward and nearly straight, blade planted in the water beside the feet; top arm bent about ninety degrees, top hand pushing forward at eye level. Hands slightly wider than the shoulders, fingers wrapped over the shaft, thumbs under, knuckles in line with the blade edge.",
+      "legs_feet": "",
+      "balance": "Shoulders square to the shaft, weight in the seat."
+    },
+    {
+      "id": "kayak_brace",
+      "name": "Kayak low brace",
+      "framing": "upper_body",
+      "props": [
+        "kayak",
+        "kayak paddle"
+      ],
+      "orientation": "Seated in a kayak, three-quarter to the viewer, tipping toward one side.",
+      "torso": "Spine side-bent toward the bracing side, torso low over the paddle, hips tilting the hull back upright.",
+      "head": "Head low, tilted toward the bracing side, eyes on the blade.",
+      "arms_hands": "Paddle shaft low and horizontal at belly height, both elbows bent and lifted above the shaft as in a push-up, knuckles down, wrists straight, fingers wrapped, thumbs under. Back face of the outer blade flat on the water surface beside the hip.",
+      "legs_feet": "",
+      "balance": "Bracing-side shoulder lower, weight pressing down onto the blade."
+    },
+    {
+      "id": "canoe_kneeling_stroke",
+      "name": "Canoe kneeling stroke",
+      "framing": "full_body",
+      "props": [
+        "canoe",
+        "canoe paddle"
+      ],
+      "orientation": "Kneeling in a canoe, side-on to the viewer, paddling on the near side.",
+      "torso": "Spine neutral, torso rotated about thirty degrees toward the paddling side, leaning slightly forward.",
+      "head": "Head level, eyes forward over the bow.",
+      "arms_hands": "Top hand wrapped over the T-grip at shoulder height, arm bent about ninety degrees; lower hand two hand-widths above the blade, fingers wrapped around the shaft, arm nearly straight. Shaft vertical, blade in the water beside the knee.",
+      "legs_feet": "Both knees on the hull floor, spread wide, buttocks on the seat edge, insteps flat behind.",
+      "balance": "Weight on the knees and the seat edge."
+    },
+    {
+      "id": "sup_paddle",
+      "name": "Stand-up paddleboarding",
+      "framing": "full_body",
+      "props": [
+        "paddleboard",
+        "paddle"
+      ],
+      "orientation": "Standing on a paddleboard, side-on to the viewer.",
+      "torso": "Spine neutral, hinged forward from the hips about twenty degrees.",
+      "head": "Head level, eyes forward.",
+      "arms_hands": "Top hand wrapped over the T-grip at shoulder height, top arm reaching forward; bottom hand around the shaft about shoulder-width lower, elbow nearly straight. Blade planted ahead of the feet on the bottom-hand side, shaft angled forward.",
+      "legs_feet": "Feet parallel and hip-width apart, both pointing forward either side of the board center, knees bent about twenty degrees.",
+      "balance": "Weight centered over the middle of both feet."
+    },
+    {
+      "id": "row_erg_rest",
+      "name": "Resting on a rowing machine",
+      "framing": "full_body",
+      "props": [
+        "rowing machine"
+      ],
+      "orientation": "Seated on a rowing machine, side-on to the viewer, slumped after effort.",
+      "torso": "Spine flexed, torso folded forward over the thighs.",
+      "head": "Crown points down below the hips; face angles toward the floor in profile to the viewer, chin tucked and neck following the forward fold.",
+      "arms_hands": "Both forearms resting across the tops of the knees, hands hanging loose and open, fingers relaxed.",
+      "legs_feet": "Knees bent about ninety degrees and apart, feet flat on the footplates.",
+      "balance": "Weight on the seat and the forearms on the knees."
+    },
+    {
+      "id": "ws_kayak_sweep",
+      "name": "Kayak sweep stroke",
+      "framing": "upper_body",
+      "props": [
+        "kayak",
+        "kayak paddle"
+      ],
+      "orientation": "Seated in a kayak, three-quarter to the viewer.",
+      "torso": "Spine upright and rotated strongly toward the sweep side, shoulders turning to follow the blade.",
+      "head": "Head turned with the torso, eyes on the working blade.",
+      "arms_hands": "Sweep-side arm nearly straight and low, blade fully in the water, tracing a wide arc from beside the feet out to the stern. Top hand low at chest height across the body, elbow bent. Fingers wrapped over the shaft, thumbs under, wrists straight.",
+      "legs_feet": "",
+      "balance": "Shoulders level, weight in the seat."
+    },
+    {
+      "id": "ws_eskimo_roll",
+      "name": "Kayak roll, hip snap",
+      "framing": "full_body",
+      "props": [
+        "kayak",
+        "kayak paddle"
+      ],
+      "orientation": "Kayak half rolled up, three-quarter to the viewer, torso and head still in the water.",
+      "torso": "Spine side-bent toward the paddle, hips snapping the hull upright.",
+      "head": "Crown points into water; face turns sideways toward the viewer, cheek submerged, chin tucked and neck following the side bend.",
+      "arms_hands": "Paddle shaft horizontal across the chest, working blade flat on the surface out to the side; both hands wrapped around the shaft, near arm bent, far arm extended along the shaft.",
+      "legs_feet": "Knees braced up under the deck, the knee on the water side lifting the hull.",
+      "balance": "Weight supported by the blade on the surface."
+    },
+    {
+      "id": "ws_canoe_j",
+      "name": "Canoe J-stroke",
+      "framing": "full_body",
+      "props": [
+        "canoe",
+        "canoe paddle"
+      ],
+      "orientation": "Kneeling in a canoe, side-on to the viewer, paddling on the near side.",
+      "torso": "Spine neutral, torso rotated back toward the paddling side.",
+      "head": "Head level, eyes forward over the bow.",
+      "arms_hands": "Stroke finishing behind the hip: top hand wrapped over the T-grip, wrist rolled so the thumb points down; lower hand around the shaft above the blade, arm nearly straight beside the hip. Power face of the blade turned out away from the hull, hooking outward.",
+      "legs_feet": "Both knees on the hull floor, spread wide, buttocks on the seat edge.",
+      "balance": "Weight on the knees and the seat edge."
+    },
+    {
+      "id": "ws_scull_catch",
+      "name": "Sculling catch",
+      "framing": "full_body",
+      "props": [
+        "rowing shell",
+        "sculls"
+      ],
+      "orientation": "Seated on a sliding seat, side-on to the viewer, at the front of the stroke.",
+      "torso": "Spine long and neutral, torso pivoted forward from the hips about thirty degrees past vertical.",
+      "head": "Head level, in line with the spine, eyes forward.",
+      "arms_hands": "Both arms straight, reaching forward and wider than the shoulders, one scull handle in each hand, fingers hooked over the handle, thumbs pressing on the handle ends, wrists flat, hands level.",
+      "legs_feet": "Knees fully bent, shins vertical, heels slightly lifted, balls of the feet on the foot stretcher.",
+      "balance": "Weight on the seat and the balls of the feet."
+    },
+    {
+      "id": "ws_scull_finish",
+      "name": "Sculling finish",
+      "framing": "full_body",
+      "props": [
+        "rowing shell",
+        "sculls"
+      ],
+      "orientation": "Seated on a sliding seat, side-on to the viewer, at the end of the stroke.",
+      "torso": "Spine neutral and long, torso leaning back from the hips about fifteen degrees past vertical.",
+      "head": "Head level, eyes forward.",
+      "arms_hands": "Both handles drawn in to the lower ribs, one hand just ahead of and above the other, elbows bent and drawn past the ribs, forearms horizontal, fingers hooked over the handles, thumbs on the ends, wrists flat.",
+      "legs_feet": "Legs straight and flat, knees down, heels on the foot stretcher.",
+      "balance": "Weight on the seat, core braced."
+    },
+    {
+      "id": "ws_dragon_boat",
+      "name": "Dragon boat stroke",
+      "framing": "upper_body",
+      "props": [
+        "dragon boat paddle",
+        "dragon boat"
+      ],
+      "orientation": "Seated at the side of a dragon boat, side-on to the viewer, leaning outward.",
+      "torso": "Spine long, torso hinged forward from the hips about forty-five degrees and rotated so the outside shoulder reaches forward.",
+      "head": "Head up, eyes forward.",
+      "arms_hands": "Top hand wrapped over the T-grip at forehead height, held out outward, top arm bent; bottom arm straight and reaching forward, hand around the shaft a hand-width above the blade. Shaft near vertical, blade spearing in ahead.",
+      "legs_feet": "",
+      "balance": "Weight on the seat and the outboard hip, shoulders leaning out."
+    },
+    {
+      "id": "ws_waterski",
+      "name": "Waterskiing",
+      "framing": "full_body",
+      "props": [
+        "water skis",
+        "tow handle"
+      ],
+      "orientation": "Gliding on two water skis, side-on to the viewer, leaning back against the tow.",
+      "torso": "Spine neutral, torso upright to slightly back, chest up, hips over the feet.",
+      "head": "Head up, eyes forward.",
+      "arms_hands": "Both arms straight, hands holding the tow handle at hip height, palms down, fingers wrapped over, thumbs under.",
+      "legs_feet": "Feet hip-width apart, skis parallel, knees bent about thirty degrees, ankles flexed, shins pressing forward.",
+      "balance": "Weight centered over the middle of both feet, resisting the pull of the line."
+    },
+    {
+      "id": "ws_wakeboard",
+      "name": "Wakeboard carve",
+      "framing": "full_body",
+      "props": [
+        "wakeboard",
+        "tow handle"
+      ],
+      "orientation": "Riding a wakeboard on the heel edge, side-on to the board's travel, leaning away from the pull.",
+      "torso": "Spine neutral, torso leaning back and side-bent away from the pull, hips low.",
+      "head": "Head turned over the lead shoulder, eyes in the direction of travel.",
+      "arms_hands": "Both hands on the tow handle held low at the lead hip, palms down, fingers wrapped, thumbs under; arms nearly straight.",
+      "legs_feet": "Feet shoulder-width apart across the board, lead knee bent about forty degrees, rear knee bent more, heels pressed down and toes lifted to set the heel edge.",
+      "balance": "Weight on the heel edge, rear foot loaded."
+    },
+    {
+      "id": "ws_kitesurf",
+      "name": "Kitesurfing lean",
+      "framing": "full_body",
+      "props": [
+        "kiteboard",
+        "control bar"
+      ],
+      "orientation": "Riding a kiteboard, side-on to the viewer, leaning back against the pull.",
+      "torso": "Spine neutral, torso leaning back about twenty degrees, hips pushed forward under the pull.",
+      "head": "Head turned toward the direction of travel, eyes ahead.",
+      "arms_hands": "Both hands on the control bar at waist height, shoulder-width apart, palms down, fingers wrapped, arms slightly bent, bar level.",
+      "legs_feet": "Feet shoulder-width apart across the board, front leg nearly straight, rear knee bent about thirty degrees, heels pressing to edge the board.",
+      "balance": "Weight hanging back from the waist against the kite's pull, heel edge loaded."
+    },
+    {
+      "id": "ws_windsurf",
+      "name": "Windsurfing",
+      "framing": "full_body",
+      "props": [
+        "windsurf board",
+        "boom"
+      ],
+      "orientation": "Standing on a windsurf board, side-on to the viewer, chest facing the sail.",
+      "torso": "Spine neutral, torso leaning back about twenty degrees away from the sail.",
+      "head": "Head turned forward over the front shoulder, eyes ahead.",
+      "arms_hands": "Both hands on the boom about shoulder-width apart, palms down, fingers wrapped, thumbs under; both arms extended, elbows slightly bent.",
+      "legs_feet": "Feet shoulder-width apart along the board, front leg nearly straight, rear knee bent about twenty degrees.",
+      "balance": "Weight hanging back against the sail, balanced by the pull on the boom."
+    },
+    {
+      "id": "ws_snorkel",
+      "name": "Snorkeling face-down float",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Floating face down at the surface, body horizontal, side-on to the viewer.",
+      "torso": "Spine neutral, back level with the water surface.",
+      "head": "Crown points forward along the horizontal body; face angles down into the water in profile to the viewer, chin neutral and neck aligned with the spine.",
+      "arms_hands": "Arms relaxed alongside the torso, elbows slightly bent, hands open and loose near the thighs.",
+      "legs_feet": "Legs long and close together, knees slightly bent, slow kick from the hips, toes pointed.",
+      "balance": "Body floating, buoyancy spread along the chest and thighs."
+    },
+    {
+      "id": "ws_hike_out",
+      "name": "Sailing, hiking out",
+      "framing": "full_body",
+      "props": [
+        "sailing dinghy",
+        "hiking strap"
+      ],
+      "orientation": "Sitting out over the side of a dinghy, side-on to the viewer.",
+      "torso": "Spine neutral, torso leaning out over the water nearly horizontal, abdomen braced.",
+      "head": "Crown points over the water; face angles toward the sail in profile, chin raised and neck aligned with the spine.",
+      "arms_hands": "Front hand gripping the mainsheet at chest height, fingers wrapped, elbow bent; rear hand holding the tiller extension low across the body.",
+      "legs_feet": "Both feet hooked under the hiking strap, ankles flexed up, backs of the thighs on the deck edge, knees nearly straight.",
+      "balance": "Weight outboard, counterbalancing the sail, anchored by the feet under the strap."
+    }
+  ]
+}

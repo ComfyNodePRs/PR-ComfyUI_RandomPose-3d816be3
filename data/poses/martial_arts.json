@@ -1,0 +1,192 @@
+{
+  "id": "martial_arts",
+  "name": "Martial arts and fighting",
+  "poses": [
+    {
+      "id": "ma_high_roundhouse",
+      "name": "High roundhouse kick at extension",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing on one leg, hips rotated over, side-on to the viewer.",
+      "torso": "Spine side-bent and rotated, torso leaning away from the kick.",
+      "head": "Head behind the guarding arm, eyes on the target.",
+      "arms_hands": "Arm on the kicking side swinging down and back for counterbalance; other fist at the chin.",
+      "legs_feet": "Supporting foot pivoted with the heel toward the target; kicking leg straight at head height, shin and instep striking.",
+      "balance": "Full weight on the ball of the supporting foot."
+    },
+    {
+      "id": "ma_spinning_back_kick",
+      "name": "Spinning back kick at extension",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing on one leg, back turned to the target, side-on to the viewer.",
+      "torso": "Spine flexed slightly forward, torso leaning toward the floor.",
+      "head": "Head turned over the shoulder, eyes on the target behind.",
+      "arms_hands": "Both fists in a tight guard near the chest.",
+      "legs_feet": "Kicking leg driven straight back at mid height, heel leading, toes pointing down; supporting knee slightly bent.",
+      "balance": "Full weight on the supporting foot."
+    },
+    {
+      "id": "ma_muay_thai_stance",
+      "name": "Muay Thai stance",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Upright stance, hips nearly square to the viewer.",
+      "torso": "Spine neutral and tall.",
+      "head": "Chin down, eyes forward.",
+      "arms_hands": "Fists raised to forehead height, forearms angled out, elbows bent about ninety degrees and in front of the ribs.",
+      "legs_feet": "Feet shoulder-width apart, lead foot slightly forward, rear heel raised, knees soft.",
+      "balance": "Weight mostly on the rear leg so the lead leg is light."
+    },
+    {
+      "id": "ma_muay_thai_teep",
+      "name": "Muay Thai teep (push kick)",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing on one leg, body side-on to the viewer.",
+      "torso": "Spine extended, torso leaning back slightly.",
+      "head": "Chin tucked, eyes on the target.",
+      "arms_hands": "Fists high in guard; rear arm swung down behind the hip for balance.",
+      "legs_feet": "Lead knee driven up then extended, sole of the foot pushing forward at stomach height; supporting knee slightly bent.",
+      "balance": "Full weight on the supporting foot."
+    },
+    {
+      "id": "ma_muay_thai_knee",
+      "name": "Muay Thai straight knee strike",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Rising onto one foot, body side-on to the viewer.",
+      "torso": "Spine extended, hips thrust forward, torso leaning back.",
+      "head": "Chin down, eyes forward.",
+      "arms_hands": "Both hands reaching forward at head height as if gripping an opponent's neck.",
+      "legs_feet": "Rear knee driven forward and up to chest height, shin pointing down, toes pointed; supporting heel raised.",
+      "balance": "Weight on the ball of the supporting foot."
+    },
+    {
+      "id": "ma_elbow_strike",
+      "name": "Horizontal elbow strike",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Square stance, three-quarter to the viewer.",
+      "torso": "Spine rotated toward the strike.",
+      "head": "Chin behind the striking shoulder, eyes on the target.",
+      "arms_hands": "Striking arm fully bent, fist beside the opposite ear, elbow swinging horizontally at face height; other hand at the forehead in guard.",
+      "legs_feet": "",
+      "balance": "Weight shifting onto the front foot."
+    },
+    {
+      "id": "ma_crane_stance",
+      "name": "Kung fu crane stance",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing on one leg, body facing the viewer.",
+      "torso": "Spine neutral and upright.",
+      "head": "Head level, eyes forward.",
+      "arms_hands": "Arms raised to the sides at shoulder height, wrists bent down, fingertips pinched together into beaks.",
+      "legs_feet": "Supporting leg straight; the other knee raised to hip height, foot hanging with toes pointed down.",
+      "balance": "Full weight on the supporting foot."
+    },
+    {
+      "id": "ma_kung_fu_bow_stance",
+      "name": "Kung fu bow stance with palm strike",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Long forward stance, side-on to the viewer.",
+      "torso": "Spine neutral and upright, hips square forward.",
+      "head": "Head level, eyes past the striking palm.",
+      "arms_hands": "Striking arm extended forward with the palm upright, fingers up; other fist chambered at the hip.",
+      "legs_feet": "Front knee bent over the toes, thigh near horizontal; back leg straight, back foot flat and angled out.",
+      "balance": "Weight mostly on the front leg."
+    },
+    {
+      "id": "ma_taekwondo_axe_kick",
+      "name": "Taekwondo axe kick at the top",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing on one leg, body side-on to the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head level, eyes on the target.",
+      "arms_hands": "Fists in guard at chest height.",
+      "legs_feet": "Kicking leg straight and raised vertically above head height, heel at the top; supporting leg straight.",
+      "balance": "Full weight on the supporting foot."
+    },
+    {
+      "id": "ma_bjj_combat_base",
+      "name": "BJJ combat base",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Low posture, side-on to the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head up, eyes forward.",
+      "arms_hands": "Both hands forward at waist height, palms down, elbows bent.",
+      "legs_feet": "One knee on the floor; the other foot flat and planted wide to the side, knee bent at ninety degrees.",
+      "balance": "Weight split between the down knee and planted foot."
+    },
+    {
+      "id": "ma_sprawl",
+      "name": "Grappling sprawl",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Face down with hips dropped, side-on to the viewer.",
+      "torso": "Spine extended, hips driven down to the floor.",
+      "head": "Crown points forward along the low torso; face angles ahead in profile to the viewer, chin raised, neck extended from the spine.",
+      "arms_hands": "Arms straight, palms pressing flat under the shoulders, fingers spread forward, bearing weight through both arms.",
+      "legs_feet": "Legs kicked straight back and wide, toes on the floor.",
+      "balance": "Weight on the hands, hips, and toes."
+    },
+    {
+      "id": "ma_ground_and_pound",
+      "name": "Ground-and-pound from full mount",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Kneeling astride an implied opponent below the frame, body facing the viewer.",
+      "torso": "Spine neutral, torso upright over the hips.",
+      "head": "Head forward, eyes down.",
+      "arms_hands": "Striking arm cocked back with the fist beside the ear, elbow high; other hand pressing down at chest height.",
+      "legs_feet": "Knees on the floor wide apart, shins flat, feet hooked inward.",
+      "balance": "Weight on the knees and down through the base hand."
+    },
+    {
+      "id": "ma_fencing_en_garde",
+      "name": "Fencing en garde",
+      "framing": "full_body",
+      "props": [
+        "foil"
+      ],
+      "orientation": "Side-on stance, body side-on to the viewer.",
+      "torso": "Spine neutral and upright.",
+      "head": "Head turned to face forward over the lead shoulder.",
+      "arms_hands": "Weapon arm bent about ninety degrees, hand at chest height, blade angled up at the target; rear arm raised behind, elbow bent ninety degrees, hand relaxed above the head.",
+      "legs_feet": "Feet at right angles, lead foot pointing forward, rear foot sideways, both knees bent over the toes.",
+      "balance": "Weight evenly between both feet."
+    },
+    {
+      "id": "ma_fencing_lunge",
+      "name": "Fencing lunge",
+      "framing": "full_body",
+      "props": [
+        "foil"
+      ],
+      "orientation": "Long lunge, body side-on to the viewer.",
+      "torso": "Spine neutral, torso upright or slightly forward.",
+      "head": "Head facing forward, eyes along the blade.",
+      "arms_hands": "Weapon arm fully extended at shoulder height, blade forward; rear arm straight back and down, parallel to the rear leg.",
+      "legs_feet": "Front knee bent at ninety degrees over the ankle; rear leg straight, rear foot flat and sideways.",
+      "balance": "Weight on the front foot."
+    },
+    {
+      "id": "ma_kendo_chudan",
+      "name": "Kendo middle stance (chudan-no-kamae)",
+      "framing": "full_body",
+      "props": [
+        "shinai"
+      ],
+      "orientation": "Standing, hips and chest square to the viewer.",
+      "torso": "Spine neutral and vertical.",
+      "head": "Head level, eyes forward.",
+      "arms_hands": "Both hands on the sword hilt, rear hand at the end of the grip about a fist in front of the navel, front hand just below the guard; tip pointing at throat height.",
+      "legs_feet": "Front foot forward; rear foot behind with the rear heel slightly raised, both feet parallel and pointing forward.",
+      "balance": "Weight centered, slightly toward the front."
+    }
+  ]
+}

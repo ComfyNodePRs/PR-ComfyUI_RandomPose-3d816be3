@@ -1,0 +1,128 @@
+{
+  "id": "stealth_hiding",
+  "name": "Stealth and hiding",
+  "poses": [
+    {
+      "id": "hide_peek_around_corner",
+      "name": "Crouched, peeking around a corner",
+      "framing": "full_body",
+      "props": [
+        "wall corner"
+      ],
+      "orientation": "Crouched beside a wall corner, side-on to the viewer.",
+      "torso": "Spine side-bent, torso leaning out past the corner edge.",
+      "head": "Only one eye and part of the face leaning past the corner, rest of the head hidden behind it.",
+      "arms_hands": "Near hand flat against the wall at head height; other hand on the ground.",
+      "legs_feet": "Knees bent deeply, heels raised.",
+      "balance": "Weight on the balls of the feet."
+    },
+    {
+      "id": "hide_back_to_wall",
+      "name": "Back flat against a wall, edging sideways",
+      "framing": "full_body",
+      "props": [
+        "wall"
+      ],
+      "orientation": "Standing pressed against a wall, facing the viewer.",
+      "torso": "Spine neutral, back flat against the wall.",
+      "head": "Head turned toward the direction of travel, back of the head on the wall.",
+      "arms_hands": "Both arms flat against the wall at hip height, palms on the wall.",
+      "legs_feet": "Heels against the wall, one foot sliding sideways.",
+      "balance": "Weight on the trailing foot."
+    },
+    {
+      "id": "hide_under_table",
+      "name": "Curled up under a table",
+      "framing": "full_body",
+      "props": [
+        "table"
+      ],
+      "orientation": "Curled on the floor under a table, side-on to the viewer.",
+      "torso": "Spine flexed into a tight curl.",
+      "head": "Head tucked down onto the knees, eyes peering out.",
+      "arms_hands": "Arms wrapped tightly around the shins.",
+      "legs_feet": "Knees drawn to the chest, feet together.",
+      "balance": "Weight on the sit bones and feet."
+    },
+    {
+      "id": "hide_peek_over_wall",
+      "name": "Peeking over the top of a wall",
+      "framing": "upper_body",
+      "props": [
+        "low wall"
+      ],
+      "orientation": "Facing the viewer behind a low wall, body hidden below the wall top.",
+      "torso": "Spine neutral, torso hidden behind the wall.",
+      "head": "Only the top of the head and eyes visible above the wall edge.",
+      "arms_hands": "Fingertips of both hands curled over the wall top either side of the head.",
+      "legs_feet": "",
+      "balance": "Shoulders raised behind the wall, level beneath the hands."
+    },
+    {
+      "id": "hide_kneel_behind_cover",
+      "name": "Kneeling behind low cover",
+      "framing": "full_body",
+      "props": [
+        "crate"
+      ],
+      "orientation": "Kneeling behind a crate, side-on to the viewer.",
+      "torso": "Spine flexed, torso hunched below the crate top.",
+      "head": "Head ducked low, eyes looking along the side of the crate.",
+      "arms_hands": "Near hand flat on the crate side; other hand on the ground.",
+      "legs_feet": "One knee down, the other foot planted with the knee bent.",
+      "balance": "Weight on the knee and planted foot."
+    },
+    {
+      "id": "hide_flat_prone",
+      "name": "Flattened prone, hiding low",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Lying flat on the ground, side-on to the viewer.",
+      "torso": "Spine neutral, body pressed into the ground.",
+      "head": "Crown points forward along the ground; face angles ahead in profile to the viewer, chin nearly touching the ground and neck aligned with the prone spine.",
+      "arms_hands": "Forearms flat under the chin, elbows wide.",
+      "legs_feet": "Legs straight and spread slightly, insides of the feet on the ground.",
+      "balance": "Whole body pressed flat."
+    },
+    {
+      "id": "hide_behind_tree",
+      "name": "Hiding behind a tree trunk",
+      "framing": "upper_body",
+      "props": [
+        "tree trunk"
+      ],
+      "orientation": "Standing behind a tree trunk, body mostly hidden from the viewer.",
+      "torso": "Spine side-bent slightly toward the trunk edge.",
+      "head": "Half the face showing past the trunk, one eye visible.",
+      "arms_hands": "One hand gripping the bark at face height, fingers visible on the trunk edge.",
+      "legs_feet": "",
+      "balance": "Near shoulder presses toward the trunk."
+    },
+    {
+      "id": "hide_cowering",
+      "name": "Cowering, hands over the head",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Crouched low, body facing the viewer.",
+      "torso": "Spine flexed fully, torso folded tight.",
+      "head": "Head tucked down between the arms, face hidden.",
+      "arms_hands": "Both hands clasped over the back of the head, forearms covering the ears.",
+      "legs_feet": "Knees fully bent, heels raised.",
+      "balance": "Weight on the balls of the feet."
+    },
+    {
+      "id": "hide_narrow_gap",
+      "name": "Squeezed into a narrow gap",
+      "framing": "full_body",
+      "props": [
+        "narrow gap between walls"
+      ],
+      "orientation": "Standing side-on in a narrow gap, chest toward the viewer.",
+      "torso": "Spine neutral, torso flattened between the surfaces.",
+      "head": "Head turned sideways, cheek almost touching one surface.",
+      "arms_hands": "Arms pressed flat along the sides, palms on the surfaces.",
+      "legs_feet": "Feet in a line heel to toe.",
+      "balance": "Weight even, body rigid."
+    }
+  ]
+}

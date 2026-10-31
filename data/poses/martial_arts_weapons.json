@@ -1,0 +1,203 @@
+{
+  "id": "martial_arts_weapons",
+  "name": "Martial arts weapons",
+  "poses": [
+    {
+      "id": "mw_bo_guard",
+      "name": "Bo staff guard",
+      "framing": "full_body",
+      "props": [
+        "bo staff"
+      ],
+      "orientation": "Left foot leads, torso three-quarter to the viewer.",
+      "torso": "Spine neutral with shoulders turned toward the lead side.",
+      "head": "Head follows spine, gaze over the forward staff end.",
+      "arms_hands": "Left hand grips the bo staff a third from its front end, right hand a shoulder-width behind; all fingers wrap the shaft, thumbs oppose, wrists straight, staff angled from left hip toward right shoulder.",
+      "legs_feet": "Left knee bent about sixty degrees; right leg nearly straight, both feet flat and spaced sideways.",
+      "balance": "Weight slightly forward but shared by both soles."
+    },
+    {
+      "id": "mw_bo_spin",
+      "name": "Bo staff overhead spin",
+      "framing": "full_body",
+      "props": [
+        "bo staff"
+      ],
+      "orientation": "Standing with the left side forward.",
+      "torso": "Spine neutral and upright; shoulders rotate slightly beneath the overhead motion.",
+      "head": "Head stacked over spine, gaze forward under the staff.",
+      "arms_hands": "Right hand grips the bo staff at its center, fingers fully wrapped and thumb opposed, wrist rotating; shaft lies horizontal above the head. Left hand stays open at chest height.",
+      "legs_feet": "Feet shoulder-width apart, knees bent about twenty degrees, both soles grounded.",
+      "balance": "Weight even across both feet."
+    },
+    {
+      "id": "mw_nunchaku_ready",
+      "name": "Nunchaku ready",
+      "framing": "full_body",
+      "props": [
+        "nunchaku"
+      ],
+      "orientation": "Left foot leads, torso bladed to the viewer.",
+      "torso": "Spine neutral and upright.",
+      "head": "Head aligned with spine, gaze ahead.",
+      "arms_hands": "Right hand wraps one nunchaku handle near its free end, thumb opposed and wrist neutral; the other handle rests behind the right upper arm. Left hand open near chin height.",
+      "legs_feet": "Feet staggered, knees bent about twenty degrees, right heel light.",
+      "balance": "Weight shared across both feet."
+    },
+    {
+      "id": "mw_nunchaku_strike",
+      "name": "Nunchaku strike",
+      "framing": "full_body",
+      "props": [
+        "nunchaku"
+      ],
+      "orientation": "Left foot steps toward the empty target space.",
+      "torso": "Spine neutral, shoulders rotating from right toward left.",
+      "head": "Head follows the rotating torso, gaze toward the free handle's path.",
+      "arms_hands": "Right hand wraps one nunchaku handle near its free end, thumb opposed, wrist rotating; free handle swings horizontally at shoulder height. Left hand open beside the chin.",
+      "legs_feet": "Left knee bent about fifty degrees, right foot planted behind with heel light.",
+      "balance": "Weight moves onto the left foot."
+    },
+    {
+      "id": "mw_kendo_jodan",
+      "name": "Kendo upper stance (jodan)",
+      "framing": "full_body",
+      "props": [
+        "shinai"
+      ],
+      "orientation": "Left foot leads in a high sword stance.",
+      "torso": "Spine neutral and upright, shoulders square to the target.",
+      "head": "Head stacked over spine, gaze forward beneath the raised hands.",
+      "arms_hands": "Left hand wraps the shinai butt with fingers and thumb; right hand wraps the shaft just below the guard, wrists neutral, elbows bent; shinai points up and back above the head.",
+      "legs_feet": "Left foot ahead of right, both knees soft, right heel light.",
+      "balance": "Weight near even on both feet."
+    },
+    {
+      "id": "mw_iaido_draw",
+      "name": "Iaido draw",
+      "framing": "full_body",
+      "props": [
+        "katana",
+        "scabbard"
+      ],
+      "orientation": "Left foot leads in a controlled draw, torso three-quarter to the viewer.",
+      "torso": "Spine neutral with shoulders turning slightly left.",
+      "head": "Head turns with upper spine, gaze along the emerging blade.",
+      "arms_hands": "Right hand grips the katana handle with fingers wrapped and thumb opposed, wrist straight as blade clears toward the right; left hand holds the scabbard mouth at the left hip, thumb clear of the blade path.",
+      "legs_feet": "Left knee bends about thirty degrees, right foot stays back and flat.",
+      "balance": "Weight settles mostly on the left foot."
+    },
+    {
+      "id": "mw_katana_overhead_cut",
+      "name": "Katana overhead cut",
+      "framing": "full_body",
+      "props": [
+        "katana"
+      ],
+      "orientation": "Left foot leads into a downward cut.",
+      "torso": "Spine neutral and upright, shoulders turning square toward the cut.",
+      "head": "Head follows spine, gaze along the blade path.",
+      "arms_hands": "Right hand wraps the katana handle below the guard, left hand wraps the butt; both thumbs oppose the fingers, wrists straight; blade descends from overhead toward the front centerline.",
+      "legs_feet": "Left knee bent about fifty degrees, right leg nearly straight with heel flat.",
+      "balance": "Weight moves onto the left foot, right foot stays planted."
+    },
+    {
+      "id": "mw_escrima",
+      "name": "Escrima double ready",
+      "framing": "full_body",
+      "props": [
+        "escrima sticks"
+      ],
+      "orientation": "Left foot leads in a narrow triangular stance.",
+      "torso": "Spine neutral with left shoulder slightly forward.",
+      "head": "Head aligned with spine, gaze between the sticks.",
+      "arms_hands": "Each hand wraps one escrima stick a hand-width from its butt, thumb opposed and wrist straight; left stick angles up before the face, right stick slants back beside the ear.",
+      "legs_feet": "Left knee bent about thirty degrees, right foot angled out behind, right heel light.",
+      "balance": "Weight near even across both feet."
+    },
+    {
+      "id": "mw_tonfa",
+      "name": "Tonfa guard",
+      "framing": "full_body",
+      "props": [
+        "tonfa"
+      ],
+      "orientation": "Left foot leads, body bladed to the viewer.",
+      "torso": "Spine neutral with elbows close to the ribs.",
+      "head": "Head follows spine, gaze over the lead forearm.",
+      "arms_hands": "Each hand wraps a tonfa side handle, fingers closed and thumbs opposed, wrists straight; long shafts lie along the outer forearms, left forearm forward at chest height, right near the cheek.",
+      "legs_feet": "Left knee bent about thirty degrees; right leg soft, right heel light.",
+      "balance": "Weight even on both feet."
+    },
+    {
+      "id": "mw_sai",
+      "name": "Sai low guard",
+      "framing": "full_body",
+      "props": [
+        "sai"
+      ],
+      "orientation": "Left foot light in front, torso three-quarter to the viewer.",
+      "torso": "Spine neutral and upright.",
+      "head": "Head stacked over spine, gaze ahead.",
+      "arms_hands": "Each hand wraps a sai handle, thumb opposed and wrist straight; points run back along the forearms, side prongs face forward, hands near the hips.",
+      "legs_feet": "Right knee bends about sixty degrees and bears weight; left toes touch ahead with left knee soft.",
+      "balance": "About eighty percent of weight bears on the right foot."
+    },
+    {
+      "id": "mw_jian_thrust",
+      "name": "Jian thrust",
+      "framing": "full_body",
+      "props": [
+        "jian"
+      ],
+      "orientation": "Left foot leads in a bow stance.",
+      "torso": "Spine neutral with chest aimed along the thrust.",
+      "head": "Head follows spine, gaze along the blade.",
+      "arms_hands": "Right fingers wrap the jian grip with thumb opposed, wrist straight; blade extends at chest height. Left index and middle fingers extend together beside the left temple, other fingers curled beneath the thumb.",
+      "legs_feet": "Left knee bent about sixty degrees, right leg straight and right heel flat.",
+      "balance": "Weight about sixty percent on the left foot."
+    },
+    {
+      "id": "mw_dao_chop",
+      "name": "Dao chop",
+      "framing": "full_body",
+      "props": [
+        "dao"
+      ],
+      "orientation": "Left foot steps forward into a diagonal cut.",
+      "torso": "Spine neutral with shoulders rotating toward the left hip.",
+      "head": "Head turns with spine, gaze along the descending blade.",
+      "arms_hands": "Right hand wraps the dao grip, fingers closed and thumb opposed, wrist aligned; blade travels down from right shoulder toward left hip. Left palm opens forward at chest height, fingers together.",
+      "legs_feet": "Left knee bends about fifty degrees; right leg extends behind, heel flat.",
+      "balance": "Weight shifts onto the left foot."
+    },
+    {
+      "id": "mw_spear_thrust",
+      "name": "Spear thrust",
+      "framing": "full_body",
+      "props": [
+        "spear"
+      ],
+      "orientation": "Left foot leads in a bow stance.",
+      "torso": "Spine neutral and upright, shoulders square along the thrust.",
+      "head": "Head follows spine, gaze over the spear point.",
+      "arms_hands": "Left hand wraps the spear shaft forward of center, right hand wraps near the butt; thumbs oppose fingers, wrists straight; shaft extends horizontally at chest height into empty space.",
+      "legs_feet": "Left knee bends about sixty degrees; right leg nearly straight, right heel grounded.",
+      "balance": "Weight about sixty percent on the left foot."
+    },
+    {
+      "id": "mw_kama",
+      "name": "Kama ready",
+      "framing": "full_body",
+      "props": [
+        "kama"
+      ],
+      "orientation": "Left foot light in a back stance.",
+      "torso": "Spine neutral and upright, shoulders slightly bladed.",
+      "head": "Head follows spine, gaze past the raised kama.",
+      "arms_hands": "Each hand wraps one kama handle near its base, thumbs opposed, wrists straight; right blade angles forward at head height, left blade lies low across the abdomen, edges directed away from the body.",
+      "legs_feet": "Right knee bends about sixty degrees and bears weight; left foot reaches ahead with heel light.",
+      "balance": "Most weight bears on the right foot."
+    }
+  ]
+}

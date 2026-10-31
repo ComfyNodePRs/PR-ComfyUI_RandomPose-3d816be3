@@ -1,0 +1,105 @@
+{
+  "id": "mood_happy",
+  "name": "Mood: happy",
+  "group": "mood",
+  "poses": [
+    {
+      "id": "emo_laughing_doubled",
+      "name": "Laughing, doubled over",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, side-on to the viewer.",
+      "torso": "Spine flexed, torso bent forward.",
+      "head": "Crown points down toward the floor; face angles down in profile to the viewer, chin tucked, neck following the forward fold, mouth open laughing.",
+      "arms_hands": "One hand on the stomach; other hand on the knee.",
+      "legs_feet": "Knees bent.",
+      "balance": "Weight forward."
+    },
+    {
+      "id": "happy_open_arms_laugh",
+      "name": "Laughing with head back, arms open",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, facing the viewer.",
+      "torso": "Spine extended, chest open.",
+      "head": "Head tipped back, mouth open laughing, eyes creased.",
+      "arms_hands": "Arms open low to the sides, palms forward.",
+      "legs_feet": "Feet hip-width apart, knees soft.",
+      "balance": "Weight even."
+    },
+    {
+      "id": "happy_skip_step",
+      "name": "Skipping step",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Moving forward, side-on to the viewer.",
+      "torso": "Spine neutral, torso upright and bouncy.",
+      "head": "Head up, smiling.",
+      "arms_hands": "Arms swinging high, opposite arm to the lifted knee.",
+      "legs_feet": "One knee lifted to hip height, other foot hopping on the ball.",
+      "balance": "Weight on the ball of the hopping foot."
+    },
+    {
+      "id": "happy_hands_clasped_chest",
+      "name": "Hands clasped at the chest, beaming",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine extended slightly, shoulders lifted.",
+      "head": "Head tilted, wide smile, eyes bright.",
+      "arms_hands": "Hands clasped together at the chest, fingers interlaced.",
+      "legs_feet": "",
+      "balance": "Shoulders raised."
+    },
+    {
+      "id": "happy_spin_arms_out",
+      "name": "Spinning with arms out",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Turning, facing the viewer.",
+      "torso": "Spine extended, chest open.",
+      "head": "Head tipped back, smiling.",
+      "arms_hands": "Arms straight out to the sides, palms up.",
+      "legs_feet": "Feet close together, pivoting on the balls.",
+      "balance": "Weight on the balls of the feet."
+    },
+    {
+      "id": "happy_lean_on_knees_grin",
+      "name": "Grinning, leaning on the knees",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, facing the viewer.",
+      "torso": "Spine flexed at the hips, back flat.",
+      "head": "Head up, broad grin, eyes on the viewer.",
+      "arms_hands": "Hands resting on the knees, arms straight.",
+      "legs_feet": "Feet apart, knees bent.",
+      "balance": "Weight on the feet and hands."
+    },
+    {
+      "id": "happy_sitting_swinging_legs",
+      "name": "Sitting, swinging the legs",
+      "framing": "full_body",
+      "props": [
+        "ledge"
+      ],
+      "orientation": "Seated on a ledge, facing the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head tilted, smiling.",
+      "arms_hands": "Hands gripping the ledge beside the hips.",
+      "legs_feet": "Lower legs swinging, one forward and one back.",
+      "balance": "Weight on the seat."
+    },
+    {
+      "id": "happy_hand_over_heart_smile",
+      "name": "Hand over the heart, smiling",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral, chest open.",
+      "head": "Head tilted, eyes soft, warm smile.",
+      "arms_hands": "One hand flat over the heart; other arm relaxed.",
+      "legs_feet": "",
+      "balance": "Shoulders relaxed."
+    }
+  ]
+}

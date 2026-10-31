@@ -1,0 +1,152 @@
+{
+  "id": "legs_feet",
+  "name": "Legs and feet only",
+  "poses": [
+    {
+      "id": "lf_legs_crossed_seated",
+      "name": "Legs crossed, seated",
+      "framing": "legs_feet",
+      "props": [],
+      "orientation": "Seated.",
+      "torso": "",
+      "head": "",
+      "arms_hands": "",
+      "legs_feet": "One knee over the other, top foot pointed down.",
+      "balance": "Weight on the seat."
+    },
+    {
+      "id": "lf_tiptoe",
+      "name": "On tiptoe",
+      "framing": "legs_feet",
+      "props": [],
+      "orientation": "Standing.",
+      "torso": "",
+      "head": "",
+      "arms_hands": "",
+      "legs_feet": "Heels raised high, weight on the balls of the feet.",
+      "balance": "Weight on the toes."
+    },
+    {
+      "id": "lf_wide_planted",
+      "name": "Feet planted wide",
+      "framing": "legs_feet",
+      "props": [],
+      "orientation": "Standing.",
+      "torso": "",
+      "head": "",
+      "arms_hands": "",
+      "legs_feet": "Feet wider than shoulders, knees straight.",
+      "balance": "Weight even."
+    },
+    {
+      "id": "lf_foot_on_step",
+      "name": "One foot on a step",
+      "framing": "legs_feet",
+      "props": [
+        "step"
+      ],
+      "orientation": "Standing.",
+      "torso": "",
+      "head": "",
+      "arms_hands": "",
+      "legs_feet": "One foot raised on a step, knee bent.",
+      "balance": "Weight on the lower foot."
+    },
+    {
+      "id": "lf_kneeling_one",
+      "name": "Kneeling on one knee",
+      "framing": "legs_feet",
+      "props": [],
+      "orientation": "Kneeling.",
+      "torso": "",
+      "head": "",
+      "arms_hands": "",
+      "legs_feet": "One knee down, other foot flat in front.",
+      "balance": "Weight on the knee."
+    },
+    {
+      "id": "lf_ballet_first",
+      "name": "Ballet first position feet",
+      "framing": "legs_feet",
+      "props": [],
+      "orientation": "Standing.",
+      "torso": "",
+      "head": "",
+      "arms_hands": "",
+      "legs_feet": "Heels together, toes turned out.",
+      "balance": "Weight even."
+    },
+    {
+      "id": "lf_ballet_fifth",
+      "name": "Ballet fifth position feet",
+      "framing": "legs_feet",
+      "props": [],
+      "orientation": "Standing.",
+      "torso": "",
+      "head": "",
+      "arms_hands": "",
+      "legs_feet": "Feet turned out, front heel to back toe.",
+      "balance": "Weight even."
+    },
+    {
+      "id": "lf_ankles_crossed",
+      "name": "Ankles crossed standing",
+      "framing": "legs_feet",
+      "props": [],
+      "orientation": "Standing.",
+      "torso": "",
+      "head": "",
+      "arms_hands": "",
+      "legs_feet": "One ankle crossed in front.",
+      "balance": "Weight on the back foot."
+    },
+    {
+      "id": "lf_pigeon_toed",
+      "name": "Pigeon-toed",
+      "framing": "legs_feet",
+      "props": [],
+      "orientation": "Standing.",
+      "torso": "",
+      "head": "",
+      "arms_hands": "",
+      "legs_feet": "Toes turned in, knees together.",
+      "balance": "Weight even."
+    },
+    {
+      "id": "lf_one_leg",
+      "name": "One-leg stance, legs only",
+      "framing": "legs_feet",
+      "props": [],
+      "orientation": "Standing.",
+      "torso": "",
+      "head": "",
+      "arms_hands": "",
+      "legs_feet": "One leg straight, other knee raised.",
+      "balance": "Weight on one foot."
+    },
+    {
+      "id": "lf_mid_stride",
+      "name": "Mid-stride",
+      "framing": "legs_feet",
+      "props": [],
+      "orientation": "Walking.",
+      "torso": "",
+      "head": "",
+      "arms_hands": "",
+      "legs_feet": "Front heel landing, rear heel lifting.",
+      "balance": "Weight moving forward."
+    },
+    {
+      "id": "lf_feet_in_water",
+      "name": "Feet dangling",
+      "framing": "legs_feet",
+      "props": [],
+      "orientation": "Seated high.",
+      "torso": "",
+      "head": "",
+      "arms_hands": "",
+      "legs_feet": "Lower legs hanging, feet relaxed.",
+      "balance": "Weight on the seat."
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "id": "hip_hop",
+  "name": "Hip hop and breaking",
+  "poses": [
+    {
+      "id": "hh_toprock_step",
+      "name": "Toprock step",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing dance step, three-quarter to the viewer.",
+      "torso": "Spine flexed slightly, torso bouncing forward.",
+      "head": "Head nodding forward, eyes down.",
+      "arms_hands": "Arms crossed loosely in front of the chest, fists loose.",
+      "legs_feet": "One foot crossing in front of the other, knees bent, heels light.",
+      "balance": "Weight on the ball of the front foot."
+    },
+    {
+      "id": "hh_chair_freeze",
+      "name": "Chair freeze",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Balanced low, side-on to the viewer.",
+      "torso": "Spine side-bent and rotated, torso tilted near the floor.",
+      "head": "Crown points sideways toward the floor; face turns up toward the viewer; chin slightly tucked; neck follows the side-bent spine without bearing weight.",
+      "arms_hands": "One palm presses the floor with fingers spread, that elbow bent and jammed into the hip; other arm free and out.",
+      "legs_feet": "Legs crossed in the air, one knee bent with the foot planted on the floor.",
+      "balance": "Weight on the planted hand, elbow, and one foot."
+    },
+    {
+      "id": "hh_baby_freeze",
+      "name": "Baby freeze",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Balanced sideways on the hands and head, side-on to the viewer.",
+      "torso": "Spine flexed, torso tilted sideways near the floor.",
+      "head": "Crown points sideways toward the floor; face turns sideways in profile to the viewer, with temple on the floor; chin slightly tucked; neck follows the side-bent spine while the side of the head shares weight.",
+      "arms_hands": "Both palms press the floor with fingers spread and elbows bent; one knee rests on an elbow.",
+      "legs_feet": "Knees bent and tucked, feet off the floor.",
+      "balance": "Weight on both hands and the head."
+    },
+    {
+      "id": "hh_windmill",
+      "name": "Windmill moment",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Rolling across the upper back, legs high, viewed from above.",
+      "torso": "Spine flexed, upper back on the floor.",
+      "head": "Crown points inward toward the chest; face turns toward the raised legs, away from the overhead viewer; chin tucked; neck rounds with the upper spine and stays clear of the floor.",
+      "arms_hands": "Arms tucked in against the torso.",
+      "legs_feet": "Legs straight and split wide in a V, sweeping in a circle above the floor.",
+      "balance": "Weight on the shoulders and upper back."
+    },
+    {
+      "id": "hh_popping_hit",
+      "name": "Popping hit",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Standing, body facing the viewer.",
+      "torso": "Spine neutral, chest contracted in a sharp hit.",
+      "head": "Head snapped to one side.",
+      "arms_hands": "One arm bent at ninety degrees, forearm vertical, hand flat; other arm straight down, all muscles tensed.",
+      "legs_feet": "",
+      "balance": "Weight centered."
+    },
+    {
+      "id": "hh_locking_point",
+      "name": "Locking point",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, body facing the viewer.",
+      "torso": "Spine flexed slightly, torso leaning forward.",
+      "head": "Head turned in the direction of the point.",
+      "arms_hands": "One arm extended straight, index finger pointing to the side; other fist on the hip.",
+      "legs_feet": "Feet apart, knees bent.",
+      "balance": "Weight low and even."
+    },
+    {
+      "id": "hh_krump_chest_pop",
+      "name": "Krump chest pop",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Standing, body facing the viewer.",
+      "torso": "Spine extended sharply, chest thrust forward and up.",
+      "head": "Head forward, chin out.",
+      "arms_hands": "Arms bent at the sides, elbows pulled back, hands clawed open.",
+      "legs_feet": "",
+      "balance": "Weight forward."
+    },
+    {
+      "id": "hh_dab",
+      "name": "Dab",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Standing, body facing the viewer.",
+      "torso": "Spine flexed and side-bent toward one arm.",
+      "head": "Face buried in the crook of one elbow.",
+      "arms_hands": "That arm bent across the face; other arm extended straight up and out diagonally, both hands open.",
+      "legs_feet": "",
+      "balance": "Weight centered."
+    },
+    {
+      "id": "hh_arm_wave",
+      "name": "Arm wave through the shoulders",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Standing, body facing the viewer.",
+      "torso": "Spine neutral, torso still.",
+      "head": "Head turned toward one hand.",
+      "arms_hands": "Arms outstretched at shoulder height, one wrist lifted, the opposite elbow dropped, making a ripple across both arms.",
+      "legs_feet": "",
+      "balance": "Shoulders level."
+    },
+    {
+      "id": "hh_headspin_prep",
+      "name": "Headspin set-up",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Inverted on the head, side-on to the viewer.",
+      "torso": "Spine neutral, torso vertical.",
+      "head": "Crown points straight down into the floor; face turns sideways in profile to the viewer, upside down; chin slightly tucked; neck continues the inverted spine while the crown bears weight.",
+      "arms_hands": "Both palms press the floor beside the head, fingers spread, elbows bent ninety degrees.",
+      "legs_feet": "Legs straight up and split slightly.",
+      "balance": "Weight on the head and hands."
+    },
+    {
+      "id": "hh_bboy_crossed_arms",
+      "name": "B-boy pose, crossed arms",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, body facing the viewer.",
+      "torso": "Spine extended, chest out.",
+      "head": "Chin raised, gaze down at the viewer.",
+      "arms_hands": "Arms crossed tight across the chest, hands tucked under the opposite arms.",
+      "legs_feet": "Feet wide apart, knees straight.",
+      "balance": "Weight even on both feet."
+    }
+  ]
+}

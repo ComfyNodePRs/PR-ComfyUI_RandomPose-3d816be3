@@ -1,0 +1,126 @@
+{
+  "id": "art_craft",
+  "name": "Art and craft",
+  "group": "activities",
+  "poses": [
+    {
+      "id": "art_easel",
+      "name": "Painting at an easel",
+      "framing": "full_body",
+      "props": [
+        "easel",
+        "paintbrush",
+        "palette",
+        "canvas"
+      ],
+      "orientation": "Standing three-quarter to the easel, working arm nearest it.",
+      "torso": "Spine neutral with a small hip hinge toward the easel.",
+      "head": "Head follows the spine, gaze to the working hand.",
+      "arms_hands": "Working elbow bent about ninety degrees, thumb and index pinch the paintbrush near its ferrule, middle finger supports below, ring and little fingers curl, wrist nearly straight, tip touching canvas; opposite thumb hooks through the palette opening, four fingers support its underside, forearm level.",
+      "legs_feet": "Feet hip-width apart, near foot half a step forward, knees soft and both soles flat.",
+      "balance": "Weight shared between both mid-feet."
+    },
+    {
+      "id": "art_sketching",
+      "name": "Sketching",
+      "framing": "upper_body",
+      "props": [
+        "sketchbook",
+        "pencil"
+      ],
+      "orientation": "Seated three-quarter to the viewer, sketchbook tilted across the lap.",
+      "torso": "Spine neutral with a small forward hinge at the hips.",
+      "head": "Head tips down with the spine, gaze toward the sketchbook.",
+      "arms_hands": "Nonworking hand presses the sketchbook edge with spread fingertips; working thumb and index pinch the pencil, middle finger supports beneath, ring and little fingers curl against the page, elbow bent and wrist near straight.",
+      "legs_feet": "",
+      "balance": "Shoulders low; forearms steady the sketchbook."
+    },
+    {
+      "id": "art_sculpting",
+      "name": "Sculpting clay",
+      "framing": "upper_body",
+      "props": [
+        "clay sculpture"
+      ],
+      "orientation": "Standing three-quarter to the viewer, clay sculpture directly in front.",
+      "torso": "Spine neutral with a small forward hip hinge.",
+      "head": "Head follows the spine, gaze toward the fingertips.",
+      "arms_hands": "One palm steadies the clay sculpture from the side, thumb opposed to four spread fingers; other hand pinches a surface ridge between thumb and index fingertips, middle finger supporting beneath, ring and little fingers curled, both wrists nearly straight.",
+      "legs_feet": "",
+      "balance": "Shoulders level, elbows bent and close to the body."
+    },
+    {
+      "id": "art_pottery_wheel",
+      "name": "Pottery wheel",
+      "framing": "full_body",
+      "props": [
+        "pottery wheel",
+        "clay"
+      ],
+      "orientation": "Seated three-quarter to the viewer at the pottery wheel.",
+      "torso": "Spine neutral, leaning forward from the hips rather than rounding the back.",
+      "head": "Head follows the spine, gaze down to the clay.",
+      "arms_hands": "Both elbows brace against the inner thighs; palms cup opposite sides of the clay, thumbs meeting near the top, all four fingers on each hand curved around its sides, wrists straight.",
+      "legs_feet": "Knees bent about ninety degrees and parted, one foot on the wheel pedal, other foot flat.",
+      "balance": "Pelvis bears weight on the seat; elbows brace on thighs while hands steady the clay."
+    },
+    {
+      "id": "art_knitting",
+      "name": "Knitting",
+      "framing": "upper_body",
+      "props": [
+        "knitting needles"
+      ],
+      "orientation": "Seated facing three-quarter to the viewer, knitting needles crossed before the chest.",
+      "torso": "Spine neutral with a small forward hinge from the hips.",
+      "head": "Head tipped down from the spine toward the needle tips.",
+      "arms_hands": "Each hand pinches a knitting needle between thumb and index, middle finger supports below, ring and little fingers curl around the shaft; elbows bent about ninety degrees and wrists nearly straight, needle tips crossed at a shallow angle.",
+      "legs_feet": "",
+      "balance": "Shoulders low and even; elbows held close to the ribs."
+    },
+    {
+      "id": "art_calligraphy",
+      "name": "Calligraphy",
+      "framing": "upper_body",
+      "props": [
+        "brush"
+      ],
+      "orientation": "Seated three-quarter to the viewer, brush vertical near the body midline.",
+      "torso": "Spine neutral with a small forward hinge from the hips.",
+      "head": "Head follows the spine, gaze down toward the brush tip.",
+      "arms_hands": "Working thumb and index pinch the upright brush shaft, middle finger supports opposite them, ring and little fingers curl lightly, wrist straight and elbow lifted; other hand rests palm down below, fingers spread to steady the working surface.",
+      "legs_feet": "",
+      "balance": "Shoulders level; raised forearm moves from the elbow."
+    },
+    {
+      "id": "art_sewing",
+      "name": "Hand sewing",
+      "framing": "upper_body",
+      "props": [
+        "needle",
+        "fabric"
+      ],
+      "orientation": "Seated three-quarter to the viewer.",
+      "torso": "Spine neutral with a small forward hinge from the hips.",
+      "head": "Head tips down with the spine toward the fingertips.",
+      "arms_hands": "Working thumb and index pinch the needle near its eye, middle finger braces behind it, ring and little fingers curl; other thumb and index hold the fabric taut with the remaining fingers beneath, both elbows bent and wrists straight.",
+      "legs_feet": "",
+      "balance": "Shoulders relaxed; both forearms meet at chest height."
+    },
+    {
+      "id": "art_mural",
+      "name": "Painting a mural, reaching high",
+      "framing": "full_body",
+      "props": [
+        "paint roller",
+        "wall"
+      ],
+      "orientation": "Standing three-quarter to the viewer, reaching upward with the paint roller.",
+      "torso": "Spine neutral with a small extension from the hips, no sharp lower-back arch.",
+      "head": "Head follows the raised arm, gaze up toward the roller.",
+      "arms_hands": "Working elbow nearly straight; thumb and four fingers wrap the paint roller handle, wrist straight, roller touching the wall; free arm extends sideways at shoulder height, palm open and fingers spread for balance.",
+      "legs_feet": "Feet hip-width apart, both heels lifted slightly, knees softly bent, toes contacting the ground.",
+      "balance": "Weight shared across the balls of both feet under the pelvis."
+    }
+  ]
+}

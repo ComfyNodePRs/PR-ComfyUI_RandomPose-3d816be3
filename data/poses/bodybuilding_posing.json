@@ -1,0 +1,162 @@
+{
+  "id": "bodybuilding_posing",
+  "name": "Bodybuilding posing",
+  "poses": [
+    {
+      "id": "bbp_front_lat_spread",
+      "name": "Front lat spread",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, facing the viewer.",
+      "torso": "Spine extended, back flared.",
+      "head": "Chin up.",
+      "arms_hands": "Fists at the waist, elbows forward and out.",
+      "legs_feet": "Feet apart.",
+      "balance": "Weight even."
+    },
+    {
+      "id": "bbp_back_double_biceps",
+      "name": "Back double biceps",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Back to the viewer.",
+      "torso": "Spine extended.",
+      "head": "Head turned.",
+      "arms_hands": "Both arms raised, elbows bent, fists by the ears.",
+      "legs_feet": "One leg back, heel raised.",
+      "balance": "Weight on the front foot."
+    },
+    {
+      "id": "bbp_side_triceps",
+      "name": "Side triceps",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Side-on to the viewer.",
+      "torso": "Spine rotated.",
+      "head": "Head turned to the viewer.",
+      "arms_hands": "Near arm straight down, hands clasped behind.",
+      "legs_feet": "Near knee bent.",
+      "balance": "Weight on the far foot."
+    },
+    {
+      "id": "bbp_abs_thigh",
+      "name": "Abdominals and thigh",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine flexed slightly, abs crunched.",
+      "head": "Head level.",
+      "arms_hands": "Hands behind the head.",
+      "legs_feet": "One leg forward, thigh flexed.",
+      "balance": "Weight on the back foot."
+    },
+    {
+      "id": "bbp_vacuum",
+      "name": "Vacuum pose",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine extended, waist drawn in.",
+      "head": "Head up.",
+      "arms_hands": "Hands behind the head.",
+      "legs_feet": "Feet apart.",
+      "balance": "Weight even."
+    },
+    {
+      "id": "bbp_classic_favourite",
+      "name": "Classic physique favourite",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Three-quarter to the viewer.",
+      "torso": "Spine rotated.",
+      "head": "Head turned.",
+      "arms_hands": "One arm raised overhead, other flexed.",
+      "legs_feet": "One knee bent.",
+      "balance": "Weight on one leg."
+    },
+    {
+      "id": "bbp_quarter_turn",
+      "name": "Quarter turn",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Side-on to the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head forward.",
+      "arms_hands": "Arms slightly out.",
+      "legs_feet": "Feet together.",
+      "balance": "Weight even."
+    },
+    {
+      "id": "bodybuilding_front_double_biceps",
+      "name": "Bodybuilding front double biceps",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, body square to the viewer.",
+      "torso": "Spine neutral; torso upright, chest expanded, back widened.",
+      "head": "Head level, chin up, gaze on the viewer.",
+      "arms_hands": "Both arms raised out to the sides, upper arms level with the shoulders, elbows bent so the fists sit beside the ears.",
+      "legs_feet": "Feet shoulder-width apart, one foot turned out, thighs tensed.",
+      "balance": "Weight even on both feet."
+    },
+    {
+      "id": "bodybuilding_side_chest",
+      "name": "Bodybuilding side chest",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, body side-on to the viewer, near shoulder forward.",
+      "torso": "Spine extended; chest pushed up and out toward the viewer.",
+      "head": "Head turned to face the viewer.",
+      "arms_hands": "Near arm bent at ninety degrees across the front; the far hand gripping the near wrist.",
+      "legs_feet": "Near leg bent with the heel raised and knee pressed toward the far knee.",
+      "balance": "Weight on the far foot."
+    },
+    {
+      "id": "bodybuilding_most_muscular",
+      "name": "Bodybuilding most muscular (crab)",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, body square to the viewer.",
+      "torso": "Spine flexed; torso leaning slightly forward, shoulders and chest crunched in.",
+      "head": "Head forward, chin down.",
+      "arms_hands": "Arms bent and curled down in front of the waist, fists together, knuckles facing each other.",
+      "legs_feet": "Feet shoulder-width apart, knees slightly bent.",
+      "balance": "Weight forward on the balls of the feet."
+    },
+    {
+      "id": "bodybuilding_rear_lat_spread",
+      "name": "Bodybuilding rear lat spread",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, back to the viewer.",
+      "torso": "Spine neutral; back flared wide, shoulder blades spread.",
+      "head": "Head level, facing away.",
+      "arms_hands": "Fists pressed at the waist, thumbs at the lower back, elbows pushed forward and out.",
+      "legs_feet": "One leg stepped back with that heel raised, calf flexed.",
+      "balance": "Weight on the front foot."
+    },
+    {
+      "id": "bikini_front_pose",
+      "name": "Physique competition front pose",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, body turned a little off square to the viewer.",
+      "torso": "Spine extended; torso upright, chest lifted, waist drawn in.",
+      "head": "Head tilted slightly, chin up, gaze on the viewer.",
+      "arms_hands": "One hand on the hip with the elbow out; the other arm extended slightly away from the side, fingers spread.",
+      "legs_feet": "One leg straight; the other foot placed forward and out to the side on the toes, knee turned in.",
+      "balance": "Weight on the straight leg."
+    },
+    {
+      "id": "bikini_back_pose",
+      "name": "Physique competition back pose",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, back to the viewer.",
+      "torso": "Spine extended; lower back arched, shoulders back.",
+      "head": "Head turned over one shoulder toward the viewer.",
+      "arms_hands": "Arms slightly away from the sides, hands open and fingers spread.",
+      "legs_feet": "Feet hip-width apart, one foot slightly back on the toes.",
+      "balance": "Weight on the flat foot."
+    }
+  ]
+}

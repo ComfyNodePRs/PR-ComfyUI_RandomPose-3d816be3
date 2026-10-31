@@ -1,0 +1,216 @@
+{
+  "id": "glamour_pinup",
+  "name": "Glamour and pin-up",
+  "poses": [
+    {
+      "id": "pinup_s_curve_hip",
+      "name": "S-curve hip pop",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, body three-quarter to the viewer.",
+      "torso": "Spine side-bent into an S-curve, one hip pushed far out.",
+      "head": "Head tilted toward the raised shoulder, gaze at the viewer.",
+      "arms_hands": "Hand on the raised hip; other arm curved up, fingers touching the back of the head.",
+      "legs_feet": "Weighted leg straight; other knee bent across in front, foot on the ball.",
+      "balance": "Weight on the straight leg."
+    },
+    {
+      "id": "pinup_over_shoulder_arched",
+      "name": "Over-the-shoulder look, back arched",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing with the back to the viewer.",
+      "torso": "Spine extended, lower back arched, upper torso rotated toward the viewer.",
+      "head": "Head turned over the shoulder, chin on it, gaze at the viewer.",
+      "arms_hands": "Near hand resting on the near hip; far arm relaxed.",
+      "legs_feet": "One knee bent with the heel raised; other leg straight.",
+      "balance": "Weight on the straight leg."
+    },
+    {
+      "id": "pinup_hand_through_hair",
+      "name": "Hand running through hair",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Standing, body three-quarter to the viewer.",
+      "torso": "Spine extended slightly, chest lifted.",
+      "head": "Head tilted back and to one side, eyes half closed.",
+      "arms_hands": "One hand pushing back from the forehead over the crown, fingers spread; other arm relaxed at the side.",
+      "legs_feet": "",
+      "balance": "Raised shoulder lifted."
+    },
+    {
+      "id": "pinup_reclining_knee_raised",
+      "name": "Reclining on the side, top knee raised",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Lying on one side, front facing the viewer.",
+      "torso": "Spine side-bent, waist curved.",
+      "head": "Crown points toward the propped elbow; face turns toward the viewer; chin level; neck follows the side-lying spine.",
+      "arms_hands": "Lower elbow on the floor, hand at the temple; upper hand resting on the raised knee.",
+      "legs_feet": "Lower leg straight; top knee bent and raised, top foot flat in front of the lower knee.",
+      "balance": "Weight on the lower hip and elbow."
+    },
+    {
+      "id": "pinup_prone_feet_up",
+      "name": "Lying on the stomach, feet kicked up, chin on hands",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Lying prone, head toward the viewer.",
+      "torso": "Spine extended, chest raised.",
+      "head": "Crown points toward the raised upper back; face turns toward the viewer; chin resting on the cupped hands; neck follows the gently extended prone spine.",
+      "arms_hands": "Elbows on the floor, hands cupped under the chin.",
+      "legs_feet": "Knees bent, lower legs raised, ankles crossed, toes pointed.",
+      "balance": "Weight on the elbows and hips."
+    },
+    {
+      "id": "pinup_kneel_arms_behind_head",
+      "name": "Kneeling, sitting back, arms behind the head",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Kneeling, body facing the viewer.",
+      "torso": "Spine extended, chest lifted.",
+      "head": "Head tilted, gaze at the viewer.",
+      "arms_hands": "Both hands behind the head, elbows open wide.",
+      "legs_feet": "Knees apart, buttocks resting on the heels.",
+      "balance": "Weight on the heels and knees."
+    },
+    {
+      "id": "pinup_chair_back_lean",
+      "name": "Leaning forward on a chair back",
+      "framing": "full_body",
+      "props": [
+        "chair"
+      ],
+      "orientation": "Standing behind a chair, body facing the viewer.",
+      "torso": "Spine flexed at the hips, torso leaning forward.",
+      "head": "Chin resting on the stacked hands, gaze at the viewer.",
+      "arms_hands": "Forearms crossed on the top of the chair back.",
+      "legs_feet": "Feet apart, one knee bent with the heel raised.",
+      "balance": "Weight on the forearms and straight leg."
+    },
+    {
+      "id": "pinup_bed_edge_lean_back",
+      "name": "Sitting on a bed edge, leaning back on the hands",
+      "framing": "full_body",
+      "props": [
+        "bed"
+      ],
+      "orientation": "Seated on a bed edge, body facing the viewer.",
+      "torso": "Spine extended, chest lifted.",
+      "head": "Head tilted back slightly, gaze at the viewer.",
+      "arms_hands": "Arms straight behind, hands flat on the bed.",
+      "legs_feet": "Legs crossed at the knee, top foot pointed.",
+      "balance": "Weight on the seat and hands."
+    },
+    {
+      "id": "pinup_classic_bent_knee",
+      "name": "Bent-knee stance, hand on hip",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, body three-quarter to the viewer.",
+      "torso": "Spine side-bent, hip pushed out.",
+      "head": "Head tilted, chin over the shoulder, gaze at the viewer.",
+      "arms_hands": "One hand on the hip; other hand raised with the fingertips at the chin.",
+      "legs_feet": "Weighted leg straight; other knee bent, foot kicked up behind, toes pointed.",
+      "balance": "Weight on the straight leg."
+    },
+    {
+      "id": "pinup_doorframe_lean",
+      "name": "Leaning in a doorframe, one leg bent",
+      "framing": "full_body",
+      "props": [
+        "doorframe"
+      ],
+      "orientation": "Leaning against a doorframe, body three-quarter to the viewer.",
+      "torso": "Spine side-bent toward the frame.",
+      "head": "Head resting against the frame, gaze at the viewer.",
+      "arms_hands": "Near arm raised, hand on the frame above the head; other hand on the hip.",
+      "legs_feet": "Outer leg straight; inner knee bent across, foot on the toes.",
+      "balance": "Weight on the straight leg and frame."
+    },
+    {
+      "id": "pinup_overhead_stretch",
+      "name": "Overhead stretch, arched spine",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, body side-on to the viewer.",
+      "torso": "Spine extended into an arch.",
+      "head": "Head tipped back, eyes closed.",
+      "arms_hands": "Both arms reaching straight overhead, fingers interlaced, palms up.",
+      "legs_feet": "Feet together on the balls, heels raised.",
+      "balance": "Weight on the balls of the feet."
+    },
+    {
+      "id": "pinup_lowered_shoulder_gaze",
+      "name": "Gaze over a lowered shoulder",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Body turned away, three-quarter back to the viewer.",
+      "torso": "Spine rotated, near shoulder dropped.",
+      "head": "Head turned back, chin over the lowered shoulder, eyes looking up at the viewer.",
+      "arms_hands": "Near arm relaxed down; far hand at the collarbone.",
+      "legs_feet": "",
+      "balance": "Near shoulder lower than the far one."
+    },
+    {
+      "id": "pinup_hands_on_knee_lean",
+      "name": "Hands on a bent knee, leaning forward",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, body three-quarter to the viewer.",
+      "torso": "Spine flexed at the hips, torso leaning forward.",
+      "head": "Head up, gaze at the viewer.",
+      "arms_hands": "Both hands stacked on the front knee, elbows straight.",
+      "legs_feet": "Front knee bent with the foot forward on the heel; rear leg straight.",
+      "balance": "Weight on the rear leg and hands."
+    },
+    {
+      "id": "pinup_wink_hand_on_hip",
+      "name": "Over-the-shoulder wink, hand on hip",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Turned away, back three-quarter to the viewer.",
+      "torso": "Spine rotated, upper torso turned back.",
+      "head": "Head turned over the shoulder, one eye closed in a wink.",
+      "arms_hands": "Hand on the hip, elbow out behind.",
+      "legs_feet": "",
+      "balance": "Near shoulder raised."
+    },
+    {
+      "id": "pinup_seated_legs_side",
+      "name": "Sitting with legs to one side, ankles crossed",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Seated on the floor, body facing the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head tilted, gaze at the viewer.",
+      "arms_hands": "One hand on the floor behind the hip; other hand resting on the knees.",
+      "legs_feet": "Knees together and bent, both legs swept to one side, ankles crossed.",
+      "balance": "Weight on one hip and the hand."
+    },
+    {
+      "id": "pinup_reaching_up",
+      "name": "Reaching up on tiptoe",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing on tiptoe, body three-quarter to the viewer.",
+      "torso": "Spine extended, torso stretched long.",
+      "head": "Head turned to the viewer.",
+      "arms_hands": "One arm reaching straight up; other hand at the chest.",
+      "legs_feet": "One leg straight on tiptoe; other knee bent, foot lifted behind.",
+      "balance": "Weight on the toes of the straight leg."
+    },
+    {
+      "id": "pinup_coy_finger_chin",
+      "name": "Coy finger to the chin",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Body three-quarter to the viewer.",
+      "torso": "Spine neutral, shoulders raised slightly.",
+      "head": "Head tilted, eyes looking up and to the side.",
+      "arms_hands": "Index finger touching the chin, other fingers curled; other arm across the waist.",
+      "legs_feet": "",
+      "balance": "Shoulders lifted."
+    }
+  ]
+}

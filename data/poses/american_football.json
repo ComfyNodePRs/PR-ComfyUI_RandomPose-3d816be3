@@ -1,0 +1,195 @@
+{
+  "id": "american_football",
+  "name": "American football",
+  "group": "sports",
+  "poses": [
+    {
+      "id": "af_qb_under_center",
+      "name": "Quarterback under center",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Crouched behind an implied center, side-on to the viewer.",
+      "torso": "Spine flexed forward from the hips, back flat, inclined about forty degrees.",
+      "head": "Head up, eyes scanning the defense.",
+      "arms_hands": "Hands under the implied center at crotch height: throwing hand on top, palm down, fingers spread; other hand below, palm up; heels of the hands touching, thumbs together; elbows slightly bent.",
+      "legs_feet": "Feet shoulder-width apart, toes forward, knees bent about forty-five degrees.",
+      "balance": "Weight on the balls of the feet."
+    },
+    {
+      "id": "af_qb_dropback",
+      "name": "Quarterback drop-back",
+      "framing": "full_body",
+      "props": [
+        "football"
+      ],
+      "orientation": "Dropping back, three-quarter to the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head turned downfield, eyes downfield.",
+      "arms_hands": "Ball held at chest height in both hands: throwing hand's fingertips across the laces, thumb under; other hand cupping the front of the ball; elbows bent close to the body.",
+      "legs_feet": "Front foot just pushed off, rear foot planting behind, knees bent about thirty degrees, hips turned sideways.",
+      "balance": "Weight on the rear foot."
+    },
+    {
+      "id": "af_qb_release",
+      "name": "Quarterback throwing release",
+      "framing": "full_body",
+      "props": [
+        "football"
+      ],
+      "orientation": "Side-on to the viewer, at release.",
+      "torso": "Spine rotated forward toward the target, torso tilted slightly forward.",
+      "head": "Head level, eyes on the target.",
+      "arms_hands": "Throwing arm extended forward and high above the shoulder, wrist flexing down, index finger the last contact as the ball leaves; other arm bent and pulled into the chest, elbow down.",
+      "legs_feet": "Front foot planted pointing at the target, knee slightly bent; rear leg extended, rear heel up, toes on the ground.",
+      "balance": "Weight on the front foot."
+    },
+    {
+      "id": "af_rb_carry",
+      "name": "Running back carrying high and tight",
+      "framing": "full_body",
+      "props": [
+        "football"
+      ],
+      "orientation": "Running, three-quarter to the viewer.",
+      "torso": "Spine flexed forward about twenty degrees.",
+      "head": "Head up, eyes forward.",
+      "arms_hands": "Ball high and tight: fingers spread over its front point, palm wrapped around it, forearm along its length, elbow squeezing the back point to the ribs; other arm pumping, elbow at ninety degrees, hand loosely closed.",
+      "legs_feet": "Mid-stride: drive knee raised to hip height; rear leg extending, pushing off the ball of the foot.",
+      "balance": "Weight forward over the stance foot."
+    },
+    {
+      "id": "af_stiff_arm",
+      "name": "Stiff arm",
+      "framing": "full_body",
+      "props": [
+        "football"
+      ],
+      "orientation": "Running, side-on to the viewer, fending an implied defender.",
+      "torso": "Spine flexed forward about twenty degrees, turned slightly toward the free arm.",
+      "head": "Head up, eyes forward.",
+      "arms_hands": "Free arm locked straight out to the side at shoulder height, palm flat and pushing, fingers spread up; ball high and tight in the other arm, fingers over its front point, elbow squeezing it to the ribs.",
+      "legs_feet": "Mid-stride: drive knee raised; rear leg pushing off behind.",
+      "balance": "Weight forward over the stance foot."
+    },
+    {
+      "id": "af_wr_over_shoulder",
+      "name": "Receiver catching over the shoulder",
+      "framing": "full_body",
+      "props": [
+        "football"
+      ],
+      "orientation": "Running away, three-quarter back to the viewer.",
+      "torso": "Spine rotated toward the catching shoulder, torso inclined slightly forward.",
+      "head": "Head turned back over the shoulder, eyes on the ball.",
+      "arms_hands": "Both arms extended up and forward past the shoulder, hands together, little fingers touching, palms up, fingers spread into a basket.",
+      "legs_feet": "Mid-stride: knee driving forward, rear leg pushing off behind.",
+      "balance": "Weight forward over the stance foot."
+    },
+    {
+      "id": "af_one_hand_catch",
+      "name": "One-handed catch at full stretch",
+      "framing": "full_body",
+      "props": [
+        "football"
+      ],
+      "orientation": "Airborne, side-on to the viewer, stretched toward the ball.",
+      "torso": "Spine extended, torso stretched long toward the catching hand.",
+      "head": "Head tipped up, eyes on the ball.",
+      "arms_hands": "Catching arm fully extended overhead and forward, fingers wrapped around the ball's far end, thumb behind it; other arm swung back and down, elbow slightly bent.",
+      "legs_feet": "Legs split in the air, takeoff leg trailing straight behind, other knee bent forward.",
+      "balance": "Body airborne, fully stretched."
+    },
+    {
+      "id": "af_three_point",
+      "name": "Lineman three-point stance",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Crouched, side-on to the viewer.",
+      "torso": "Spine neutral, back flat and parallel to the ground.",
+      "head": "Crown points forward beyond the down hand; face turns forward in profile to the viewer; chin slightly lifted; neck continues the flat back.",
+      "arms_hands": "Down hand on the ground just inside the shoulder line, knuckles or fingertips down, arm straight; other forearm resting across the thigh above the knee, hand loose.",
+      "legs_feet": "Feet shoulder-width apart, rear foot staggered back to the other's instep, heels slightly raised, knees bent about ninety degrees.",
+      "balance": "Weight on the balls of the feet, lightly on the down hand."
+    },
+    {
+      "id": "af_two_point",
+      "name": "Linebacker two-point stance",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Crouched, facing the viewer.",
+      "torso": "Spine neutral, back flat, inclined forward about forty-five degrees from the hips.",
+      "head": "Head up, eyes forward.",
+      "arms_hands": "Hands up in front of the chest, elbows bent about ninety degrees and in, palms forward, fingers spread.",
+      "legs_feet": "Feet just outside shoulder-width, toes forward, knees bent about forty-five degrees, heels light.",
+      "balance": "Weight on the balls of the feet."
+    },
+    {
+      "id": "af_field_goal",
+      "name": "Kicker field goal swing",
+      "framing": "full_body",
+      "props": [
+        "football"
+      ],
+      "orientation": "Side-on to the viewer, at the moment of strike.",
+      "torso": "Spine extended slightly, torso over the ball, hips opening toward the target.",
+      "head": "Head down, eyes on the point of contact.",
+      "arms_hands": "Arm opposite the kicking leg extended out to the side at shoulder height, hand open; kicking-side arm swung back, elbow bent.",
+      "legs_feet": "Plant foot flat beside and slightly behind the football, toes toward the target, knee bent about twenty degrees; kicking leg swinging up through contact, knee straightening, ankle locked, instep striking.",
+      "balance": "Weight on the plant foot."
+    },
+    {
+      "id": "af_punt",
+      "name": "Punter drop",
+      "framing": "full_body",
+      "props": [
+        "football"
+      ],
+      "orientation": "Side-on to the viewer, at contact.",
+      "torso": "Spine neutral, torso upright, leaning back slightly.",
+      "head": "Head down, eyes on the ball.",
+      "arms_hands": "Kicking-side hand just released the ball at waist height in front of the kicking leg, fingers open, arm extended; other arm out to the side at shoulder height.",
+      "legs_feet": "Plant foot flat, knee slightly bent; kicking leg swinging up through the ball at waist height, knee straight, toe pointed, ankle locked.",
+      "balance": "Weight on the plant foot."
+    },
+    {
+      "id": "af_tackle_form",
+      "name": "Tackle form",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Low drive, three-quarter to the viewer, contacting an implied ball carrier.",
+      "torso": "Spine neutral, back flat, inclined forward about forty-five degrees, chest up.",
+      "head": "Head up and to the side of the carrier, crown never leading, eyes on the target.",
+      "arms_hands": "Near shoulder making contact; arms rising from below and wrapping around the implied carrier, elbows bent, hands grabbing behind at hip height.",
+      "legs_feet": "Near foot stepped forward, knees bent about ninety degrees, hips sinking; rear foot driving on its ball.",
+      "balance": "Weight forward through the near shoulder."
+    },
+    {
+      "id": "af_td_spike",
+      "name": "Touchdown spike",
+      "framing": "full_body",
+      "props": [
+        "football"
+      ],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine flexed, torso bent forward over the ball.",
+      "head": "Crown points down toward the ball; face turns down toward the ball and viewer; chin tucked; neck follows the forward-bent spine.",
+      "arms_hands": "Throwing arm swung straight down beside the leg, hand open, fingers spread, ball just released toward the ground; other arm flung back and out.",
+      "legs_feet": "Feet wider than shoulder-width, knees bent about thirty degrees.",
+      "balance": "Weight forward on both feet."
+    },
+    {
+      "id": "af_heisman",
+      "name": "Heisman stiff-arm trophy pose",
+      "framing": "full_body",
+      "props": [
+        "football"
+      ],
+      "orientation": "Side-on to the viewer.",
+      "torso": "Spine neutral, torso upright, leaning slightly toward the stiff arm.",
+      "head": "Head turned toward the stiff arm, chin level.",
+      "arms_hands": "Stiff arm extended straight forward at shoulder height, palm out, fingers spread up; ball tucked against the ribs by the other arm, hand over its front point.",
+      "legs_feet": "Standing leg nearly straight; leg on the stiff-arm side raised forward, knee bent about ninety degrees, thigh near horizontal, foot hanging.",
+      "balance": "Weight on the standing leg."
+    }
+  ]
+}

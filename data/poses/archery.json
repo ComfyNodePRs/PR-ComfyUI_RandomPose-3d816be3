@@ -1,0 +1,187 @@
+{
+  "id": "archery",
+  "name": "Archery",
+  "group": "sports",
+  "poses": [
+    {
+      "id": "arch_stance_nock",
+      "name": "Stance and nock",
+      "framing": "full_body",
+      "props": [
+        "recurve bow",
+        "arrow"
+      ],
+      "orientation": "Side-on to the viewer, square to the target line.",
+      "torso": "Spine neutral, upright.",
+      "head": "Head turned toward the target.",
+      "arms_hands": "Bow held vertically, bow arm relaxed; draw hand clipping the arrow nock onto the string.",
+      "legs_feet": "Feet shoulder-width apart, straddling the line.",
+      "balance": "Weight even."
+    },
+    {
+      "id": "arch_setup",
+      "name": "Set-up, bow arm raised",
+      "framing": "full_body",
+      "props": [
+        "recurve bow",
+        "arrow"
+      ],
+      "orientation": "Side-on to the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head turned to the target.",
+      "arms_hands": "Bow arm raised to shoulder height, elbow rotated out of the string path; draw hand hooked on the string, three fingers.",
+      "legs_feet": "Feet shoulder-width apart.",
+      "balance": "Weight even."
+    },
+    {
+      "id": "arch_full_draw_recurve",
+      "name": "Full draw, recurve",
+      "framing": "full_body",
+      "props": [
+        "recurve bow",
+        "arrow"
+      ],
+      "orientation": "Side-on to the viewer.",
+      "torso": "Spine neutral, chest open.",
+      "head": "Head turned to the target, string touching the chin and nose.",
+      "arms_hands": "Bow arm straight at shoulder height, low-wrist grip; Mediterranean draw with the index finger above the nock and middle and ring fingers below; draw hand anchored under the jaw, draw elbow in line with the arrow.",
+      "legs_feet": "Feet shoulder-width apart.",
+      "balance": "Weight even."
+    },
+    {
+      "id": "arch_full_draw_compound",
+      "name": "Full draw, compound with a release aid",
+      "framing": "full_body",
+      "props": [
+        "compound bow",
+        "arrow",
+        "release aid"
+      ],
+      "orientation": "Side-on to the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head turned to the target, eye at the peep sight.",
+      "arms_hands": "Bow arm straight; draw hand holding a release aid anchored at the jaw.",
+      "legs_feet": "Feet shoulder-width apart.",
+      "balance": "Weight even."
+    },
+    {
+      "id": "arch_follow_through",
+      "name": "Release and follow-through",
+      "framing": "full_body",
+      "props": [
+        "recurve bow"
+      ],
+      "orientation": "Side-on to the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head turned to the target.",
+      "arms_hands": "Bow arm still extended; draw hand traveled back past the ear, fingers relaxed open.",
+      "legs_feet": "Feet planted.",
+      "balance": "Weight even."
+    },
+    {
+      "id": "arch_kneeling",
+      "name": "Kneeling shot",
+      "framing": "full_body",
+      "props": [
+        "recurve bow",
+        "arrow"
+      ],
+      "orientation": "Kneeling on one knee, side-on to the viewer.",
+      "torso": "Spine neutral, upright.",
+      "head": "Head turned to the target.",
+      "arms_hands": "Full draw with the bow arm extended.",
+      "legs_feet": "Front knee up, rear knee down.",
+      "balance": "Weight on the rear knee and front foot."
+    },
+    {
+      "id": "arch_kyudo_uchiokoshi",
+      "name": "Kyudo raising the bow",
+      "framing": "full_body",
+      "props": [
+        "yumi",
+        "arrow"
+      ],
+      "orientation": "Side-on to the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head turned to the target.",
+      "arms_hands": "Bow and arrow raised above the head with both arms.",
+      "legs_feet": "Feet wide apart.",
+      "balance": "Weight even."
+    },
+    {
+      "id": "arch_kyudo_kai",
+      "name": "Kyudo full draw",
+      "framing": "full_body",
+      "props": [
+        "yumi",
+        "arrow"
+      ],
+      "orientation": "Side-on to the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head turned to the target.",
+      "arms_hands": "Bow arm extended, arrow at mouth level, draw hand behind the ear.",
+      "legs_feet": "Feet wide apart.",
+      "balance": "Weight even."
+    },
+    {
+      "id": "arch_thumb_ring",
+      "name": "Thumb-ring draw",
+      "framing": "full_body",
+      "props": [
+        "recurve bow",
+        "arrow"
+      ],
+      "orientation": "Side-on to the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head turned to the target.",
+      "arms_hands": "Draw hand hooked on the string with the thumb, index finger locking over the thumb.",
+      "legs_feet": "Feet apart.",
+      "balance": "Weight even."
+    },
+    {
+      "id": "arch_high_angle",
+      "name": "Shooting at a high angle",
+      "framing": "full_body",
+      "props": [
+        "recurve bow",
+        "arrow"
+      ],
+      "orientation": "Side-on to the viewer.",
+      "torso": "Spine side-bent back.",
+      "head": "Head tipped up.",
+      "arms_hands": "Bow arm angled up forty-five degrees.",
+      "legs_feet": "Feet apart.",
+      "balance": "Weight on the rear foot."
+    },
+    {
+      "id": "arch_draw_from_quiver",
+      "name": "Drawing an arrow from a back quiver",
+      "framing": "upper_body",
+      "props": [
+        "recurve bow",
+        "arrow",
+        "quiver"
+      ],
+      "orientation": "Three-quarter to the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head turned forward.",
+      "arms_hands": "Draw hand reaching over the shoulder gripping an arrow; bow in the other hand.",
+      "legs_feet": "",
+      "balance": "Shoulders raised."
+    },
+    {
+      "id": "arch_crossbow",
+      "name": "Crossbow shouldered aim",
+      "framing": "upper_body",
+      "props": [
+        "crossbow"
+      ],
+      "orientation": "Side-on to the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Cheek on the stock, eye at the sight.",
+      "arms_hands": "Stock in the shoulder; support hand under the fore-end; trigger hand on the grip.",
+      "legs_feet": "",
+      "balance": "Shoulders level."
+    }
+  ]
+}

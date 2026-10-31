@@ -1,0 +1,162 @@
+{
+  "id": "business_headshot",
+  "name": "Business profile photo",
+  "poses": [
+    {
+      "id": "biz_square_hands_hips",
+      "name": "Square-on smile, hands at hips",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Head and shoulders face the viewer squarely.",
+      "torso": "Spine upright, chest open without a backward lean.",
+      "head": "Head level, eyes forward, mouth in a small smile.",
+      "arms_hands": "Both elbows angle outward, palms resting on the hips with thumbs hooked behind the waist.",
+      "legs_feet": "",
+      "balance": "Shoulders stay level and relaxed."
+    },
+    {
+      "id": "biz_three_quarter_open",
+      "name": "Three-quarter turn, open shoulders",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Torso turned three-quarter to the viewer, near shoulder slightly forward.",
+      "torso": "Spine upright, chest following the angled shoulders.",
+      "head": "Head turns back toward the viewer, chin level and eyes forward.",
+      "arms_hands": "Near forearm rests across the lower torso with an open hand; far arm hangs relaxed.",
+      "legs_feet": "",
+      "balance": "Near shoulder settles lower than the far shoulder."
+    },
+    {
+      "id": "biz_one_hand_pocket",
+      "name": "One hand in pocket, half-body pose",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Torso faces the viewer at a slight angle.",
+      "torso": "Spine upright with a small turn through the waist.",
+      "head": "Head turns toward the viewer, chin level.",
+      "arms_hands": "One elbow bends outward as that hand rests in a pocket opening; the other arm hangs free with an open hand.",
+      "legs_feet": "",
+      "balance": "Shoulder above the bent elbow lifts slightly."
+    },
+    {
+      "id": "biz_stool_forearms_knees",
+      "name": "Seated forward on stool, forearms on knees",
+      "framing": "full_body",
+      "props": ["stool"],
+      "orientation": "Seated on the front of a stool, body facing the viewer.",
+      "torso": "Spine long, torso hinged forward from the hips.",
+      "head": "Head level with the angled spine, eyes looking toward the viewer.",
+      "arms_hands": "Both forearms rest on the tops of the thighs near the knees, hands open and hanging between them.",
+      "legs_feet": "Knees apart and bent, both feet planted flat ahead of the stool.",
+      "balance": "Weight shared between the seat and both feet."
+    },
+    {
+      "id": "biz_desk_edge_lean",
+      "name": "Hands on desk edge, slight lean",
+      "framing": "upper_body",
+      "props": ["desk"],
+      "orientation": "Torso faces the viewer from a slight diagonal.",
+      "torso": "Spine straight, upper body leaning forward from the hips.",
+      "head": "Head lifted in line with the spine, eyes toward the viewer.",
+      "arms_hands": "Both arms extend down and forward, open hands braced shoulder-width apart on the edge of a desk.",
+      "legs_feet": "",
+      "balance": "Shoulders square over the braced hands."
+    },
+    {
+      "id": "biz_hands_clasped_waist",
+      "name": "Hands loosely clasped at waist",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Upper body faces the viewer squarely.",
+      "torso": "Spine upright, chest centered above the hips.",
+      "head": "Head level, eyes directed toward the viewer.",
+      "arms_hands": "Both elbows bend gently; fingers interlace loosely in front of the waist with thumbs resting on top.",
+      "legs_feet": "",
+      "balance": "Shoulders relaxed and level, with no forward hunch."
+    },
+    {
+      "id": "biz_adjusting_lapel",
+      "name": "One hand adjusting lapel",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Torso turns slightly away, near shoulder toward the viewer.",
+      "torso": "Spine upright, chest open and still.",
+      "head": "Head turns toward the viewer, chin level.",
+      "arms_hands": "Near elbow bends across the chest as thumb and fingertips pinch a jacket lapel; far arm hangs at the side.",
+      "legs_feet": "",
+      "balance": "Near shoulder rises slightly with the bent arm."
+    },
+    {
+      "id": "biz_adjusting_cuff",
+      "name": "Hands adjusting a cuff",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Upper body faces the viewer at a shallow angle.",
+      "torso": "Spine upright, chest centered over the waist.",
+      "head": "Head tips down slightly, eyes directed toward the hands.",
+      "arms_hands": "One forearm crosses the lower chest while the other hand pinches and straightens its cuff at the wrist.",
+      "legs_feet": "",
+      "balance": "Shoulders remain nearly level above the crossed forearms."
+    },
+    {
+      "id": "biz_standing_thinker",
+      "name": "Standing thinker, elbow supported",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Torso faces the viewer at a slight angle.",
+      "torso": "Spine upright with a small forward tilt at the neck.",
+      "head": "Chin rests on the knuckles of the raised hand, eyes looking slightly aside.",
+      "arms_hands": "One arm folds across the lower chest to support the opposite elbow; the raised hand forms a loose fist under the chin.",
+      "legs_feet": "",
+      "balance": "Shoulder under the supported elbow sits a little higher."
+    },
+    {
+      "id": "biz_table_hands_folded",
+      "name": "Seated at table, hands folded",
+      "framing": "upper_body",
+      "props": ["table"],
+      "orientation": "Seated with the upper body square to the viewer.",
+      "torso": "Spine upright, torso close to the table without leaning on it.",
+      "head": "Head level, eyes directed toward the viewer.",
+      "arms_hands": "Both forearms lie parallel on the table, fingers of one hand resting loosely over the other.",
+      "legs_feet": "",
+      "balance": "Shoulders even and relaxed above the forearms."
+    },
+    {
+      "id": "biz_laptop_hold",
+      "name": "Laptop held at mid-torso",
+      "framing": "upper_body",
+      "props": ["laptop"],
+      "orientation": "Torso faces the viewer squarely.",
+      "torso": "Spine upright, chest centered above the held object.",
+      "head": "Head level, eyes looking toward the viewer.",
+      "arms_hands": "Both elbows bend close to the ribs; one palm supports an open laptop from below while the other steadies its side.",
+      "legs_feet": "",
+      "balance": "Shoulders stay level while both arms support the laptop."
+    },
+    {
+      "id": "biz_staggered_hands_behind",
+      "name": "Staggered stance, hands behind back",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing three-quarter to the viewer, near shoulder slightly forward.",
+      "torso": "Spine upright, chest open above the hips.",
+      "head": "Head turns toward the viewer, chin level.",
+      "arms_hands": "Both arms reach behind the lower back, hands clasped loosely with fingers interlaced.",
+      "legs_feet": "Near foot half a step ahead of the far foot, both knees soft and both soles flat.",
+      "balance": "Weight centered between the staggered feet."
+    },
+    {
+      "id": "biz_sideways_chair",
+      "name": "Seated sideways on chair",
+      "framing": "full_body",
+      "props": ["chair"],
+      "orientation": "Seated sideways on a chair, torso turned toward the viewer.",
+      "torso": "Spine upright with a gentle twist through the waist.",
+      "head": "Head follows the turn toward the viewer, chin level.",
+      "arms_hands": "Near hand rests open on the chair seat beside the hip; far hand rests palm-down on the far thigh.",
+      "legs_feet": "Both knees bent together to one side, feet set apart on the floor with heels down.",
+      "balance": "Weight on the seat, steadied by both feet and the near hand."
+    }
+  ]
+}

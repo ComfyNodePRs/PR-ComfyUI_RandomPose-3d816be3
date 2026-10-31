@@ -1,0 +1,160 @@
+{
+  "id": "diving",
+  "name": "Diving",
+  "group": "sports",
+  "poses": [
+    {
+      "id": "dive_forward_hurdle",
+      "name": "Springboard forward approach hurdle",
+      "framing": "full_body",
+      "props": [
+        "springboard"
+      ],
+      "orientation": "Airborne above the springboard at the hurdle, side-on to the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head level, eyes on the end of the board.",
+      "arms_hands": "Both arms straight overhead, shoulder-width apart, fingers together.",
+      "legs_feet": "Hurdle leg raised with the thigh horizontal, knee bent about ninety degrees, toes pointed down; other leg straight below, toes pointed.",
+      "balance": "Body airborne at the top of the hurdle, about to land on both feet."
+    },
+    {
+      "id": "dive_backward_takeoff",
+      "name": "Backward takeoff stance",
+      "framing": "full_body",
+      "props": [
+        "springboard"
+      ],
+      "orientation": "Standing on the end of the board, back to the water, side-on to the viewer.",
+      "torso": "Spine neutral, body straight.",
+      "head": "Head erect, eyes forward.",
+      "arms_hands": "Arms straight at the sides, fingers together.",
+      "legs_feet": "Feet together, balls of the feet on the end, heels over the edge, legs straight.",
+      "balance": "Weight on the balls of the feet."
+    },
+    {
+      "id": "dive_armstand",
+      "name": "Armstand on the platform edge",
+      "framing": "full_body",
+      "props": [
+        "diving platform"
+      ],
+      "orientation": "Handstand at the front end of the platform, side-on to the viewer.",
+      "torso": "Spine neutral, body straight and vertical.",
+      "head": "Crown points straight down between the arms; face turns downward, upside down in profile to the viewer; chin slightly tucked; neck continues the straight inverted spine.",
+      "arms_hands": "Arms straight, palms press the front end of the platform shoulder-width apart, fingers curled over the edge.",
+      "legs_feet": "Legs straight together and vertical, toes pointed.",
+      "balance": "Weight on the hands, held steady."
+    },
+    {
+      "id": "dive_straight",
+      "name": "Straight position",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Mid-air in the straight position, side-on to the viewer.",
+      "torso": "Spine neutral, body straight.",
+      "head": "Head in line with the spine.",
+      "arms_hands": "Arms straight along the sides, hands against the thighs.",
+      "legs_feet": "Legs straight and together, no bend at the knees or hips, toes pointed.",
+      "balance": "Body in flight."
+    },
+    {
+      "id": "dive_pike",
+      "name": "Pike position",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Mid-air in the pike position, side-on to the viewer.",
+      "torso": "Spine flexed, body folded at the hips, chest close to the thighs.",
+      "head": "Crown points toward the folded knees; face turns toward the shins in profile to the viewer; chin tucked; neck rounds with the folded spine.",
+      "arms_hands": "Arms straight, hands holding the backs of the calves.",
+      "legs_feet": "Legs straight at the knees and together, feet together, toes pointed.",
+      "balance": "Body in flight."
+    },
+    {
+      "id": "dive_tuck",
+      "name": "Tuck position",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Mid-air in the tuck position, side-on to the viewer.",
+      "torso": "Spine flexed, body compact.",
+      "head": "Crown points inward toward the knees; face turns toward the shins in profile to the viewer; chin tucked; neck rounds with the compact spine.",
+      "arms_hands": "Hands on the shins below the knees, gripping them, elbows in.",
+      "legs_feet": "Knees and hips fully bent, knees pulled to the chest, knees and feet together, toes pointed.",
+      "balance": "Body in flight."
+    },
+    {
+      "id": "dive_free_twist",
+      "name": "Free position twist",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Mid-air, twisting, side-on to the viewer.",
+      "torso": "Spine neutral, body straight and rotating about its long axis.",
+      "head": "Crown points along the long axis of rotation; face turns forward in profile to the viewer; chin level; neck continues the straight rotating spine.",
+      "arms_hands": "Arms wrapped tight to the chest, elbows in, one hand crossed over the other at the sternum.",
+      "legs_feet": "Legs straight and together, toes pointed.",
+      "balance": "Body in flight."
+    },
+    {
+      "id": "dive_swan",
+      "name": "Swan dive layout",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Mid-air in a forward swan layout, side-on to the viewer.",
+      "torso": "Spine extended, chest open and arched.",
+      "head": "Crown points forward along the diving arc; face turns forward and down in profile to the viewer; chin slightly lifted; neck follows the extended spine.",
+      "arms_hands": "Arms straight and spread to the sides at shoulder height, slightly forward, palms down.",
+      "legs_feet": "Legs straight and together, toes pointed.",
+      "balance": "Body in flight."
+    },
+    {
+      "id": "dive_rip_entry",
+      "name": "Rip entry",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Vertical, head first, entering the water, side-on to the viewer.",
+      "torso": "Spine neutral, body straight.",
+      "head": "Head between the arms, ears covered by the upper arms.",
+      "arms_hands": "Arms stretched beyond the head in line with the body, one hand flat over the back of the other, palms facing the water, thumbs locked together.",
+      "legs_feet": "Legs straight and together, toes pointed.",
+      "balance": "Body entering the water vertically."
+    },
+    {
+      "id": "dive_cliff",
+      "name": "Cliff dive, arms out",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Mid-air in a high dive, side-on to the viewer, falling feet first.",
+      "torso": "Spine slightly extended, body near vertical.",
+      "head": "Head up, eyes on the horizon.",
+      "arms_hands": "Arms straight out to the sides at shoulder height, palms down, fingers together.",
+      "legs_feet": "Legs straight and together, toes pointed down.",
+      "balance": "Body falling feet first."
+    },
+    {
+      "id": "dive_scuba",
+      "name": "Scuba frog kick",
+      "framing": "full_body",
+      "props": [
+        "fins",
+        "scuba tank"
+      ],
+      "orientation": "Horizontal underwater, side-on to the viewer.",
+      "torso": "Spine slightly extended, body level.",
+      "head": "Crown points forward along the swimming path; face turns forward in profile to the viewer; chin slightly lifted; neck follows the horizontal spine.",
+      "arms_hands": "Arms tucked in, hands clasped in front of the waist, fingers interlaced.",
+      "legs_feet": "Knees bent about ninety degrees, lower legs raised behind, finned feet sweeping out and back in a frog kick.",
+      "balance": "Body neutrally buoyant and level."
+    },
+    {
+      "id": "dive_freedive",
+      "name": "Freediver descending head-first",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Vertical underwater, head down, side-on to the viewer.",
+      "torso": "Spine neutral, body streamlined.",
+      "head": "Crown points straight down into the water; face turns downward, upside down in profile to the viewer; chin slightly tucked; neck continues the straight descending spine.",
+      "arms_hands": "Arms straight along the sides, hands against the thighs.",
+      "legs_feet": "Legs straight and together, kicking from the hips with small knee bends, toes pointed.",
+      "balance": "Body descending head first."
+    }
+  ]
+}

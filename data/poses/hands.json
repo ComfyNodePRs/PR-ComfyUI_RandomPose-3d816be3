@@ -1,0 +1,128 @@
+{
+  "id": "hands",
+  "name": "Hands only",
+  "poses": [
+    {
+      "id": "hand_resting_flat",
+      "name": "Hand resting flat",
+      "framing": "hands",
+      "props": [],
+      "orientation": "Hand on a surface.",
+      "torso": "",
+      "head": "",
+      "arms_hands": "Palm down, fingers relaxed and slightly spread, thumb alongside.",
+      "legs_feet": "",
+      "balance": ""
+    },
+    {
+      "id": "hand_relaxed_curl",
+      "name": "Relaxed curled hand",
+      "framing": "hands",
+      "props": [],
+      "orientation": "Hand hanging.",
+      "torso": "",
+      "head": "",
+      "arms_hands": "Fingers curled loosely, thumb resting along the index finger.",
+      "legs_feet": "",
+      "balance": ""
+    },
+    {
+      "id": "hand_holding_hand_self",
+      "name": "Interlaced fingers, hands close-up",
+      "framing": "hands",
+      "props": [],
+      "orientation": "Both hands.",
+      "torso": "",
+      "head": "",
+      "arms_hands": "Ten fingers interlaced, thumbs crossed on top.",
+      "legs_feet": "",
+      "balance": ""
+    },
+    {
+      "id": "hand_steeple",
+      "name": "Steepled fingers, hands close-up",
+      "framing": "hands",
+      "props": [],
+      "orientation": "Both hands.",
+      "torso": "",
+      "head": "",
+      "arms_hands": "Fingertips of both hands touching, palms apart.",
+      "legs_feet": "",
+      "balance": ""
+    },
+    {
+      "id": "hand_pinch",
+      "name": "Pinch, hand close-up",
+      "framing": "hands",
+      "props": [],
+      "orientation": "One hand.",
+      "torso": "",
+      "head": "",
+      "arms_hands": "Thumb and index fingertips touching, other fingers curled.",
+      "legs_feet": "",
+      "balance": ""
+    },
+    {
+      "id": "hand_open_palm_up",
+      "name": "Open palm up",
+      "framing": "hands",
+      "props": [],
+      "orientation": "One hand.",
+      "torso": "",
+      "head": "",
+      "arms_hands": "Palm up and flat, all five fingers straight and together, thumb along the index finger.",
+      "legs_feet": "",
+      "balance": ""
+    },
+    {
+      "id": "hand_fist",
+      "name": "Fist",
+      "framing": "hands",
+      "props": [],
+      "orientation": "One hand.",
+      "torso": "",
+      "head": "",
+      "arms_hands": "Four fingers curled into the palm, thumb across the middle phalanges.",
+      "legs_feet": "",
+      "balance": ""
+    },
+    {
+      "id": "hand_point_index",
+      "name": "Pointing index finger",
+      "framing": "hands",
+      "props": [],
+      "orientation": "One hand.",
+      "torso": "",
+      "head": "",
+      "arms_hands": "Index straight, others curled, thumb over the middle finger.",
+      "legs_feet": "",
+      "balance": ""
+    },
+    {
+      "id": "hand_writing_grip",
+      "name": "Pen grip",
+      "framing": "hands",
+      "props": [
+        "pen"
+      ],
+      "orientation": "One hand.",
+      "torso": "",
+      "head": "",
+      "arms_hands": "Pen between the thumb and index, resting on the middle finger.",
+      "legs_feet": "",
+      "balance": ""
+    },
+    {
+      "id": "hand_cupped",
+      "name": "Cupped hand",
+      "framing": "hands",
+      "props": [],
+      "orientation": "One hand.",
+      "torso": "",
+      "head": "",
+      "arms_hands": "Palm up, fingers together and curled up at the tips to form a bowl, thumb raised along the index finger.",
+      "legs_feet": "",
+      "balance": ""
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "id": "cinematic_horror",
+  "name": "Cinematic: horror",
+  "group": "cinematic",
+  "poses": [
+    {
+      "id": "hor_peek_doorframe",
+      "name": "Frozen, peeking around a doorframe",
+      "framing": "upper_body",
+      "props": [
+        "doorframe"
+      ],
+      "orientation": "Half hidden.",
+      "torso": "Spine side-bent.",
+      "head": "One eye past the frame; neck follows the spinal curve.",
+      "arms_hands": "Near fingers curl around the doorframe edge with thumb opposing; far hand rests against the chest, elbow bent.",
+      "legs_feet": "",
+      "balance": "Near shoulder follows the side bend; torso stays mostly behind the doorframe."
+    },
+    {
+      "id": "hor_crawling_away",
+      "name": "Crawling away, looking back",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "On the back, pushing away.",
+      "torso": "Spine extended.",
+      "head": "Crown points back above the floor; face turns forward toward the threat and viewer; chin tucked; neck follows the raised upper spine.",
+      "arms_hands": "Palms press behind the hips, fingers pointing outward, elbows bent about 40 degrees.",
+      "legs_feet": "Both heels dig in with knees bent about 70 degrees, one leg reaching back between pushes.",
+      "balance": "Hands, heels, and seat alternate support; pelvis stays low."
+    },
+    {
+      "id": "hor_contorted_lean",
+      "name": "Contorted unnatural lean",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing.",
+      "torso": "Spine side-bent sharply; extreme flexibility intended.",
+      "head": "Head tilted ninety degrees; neck follows the spinal curve.",
+      "arms_hands": "Both arms dangle asymmetrically, elbows soft, palms inward, fingers loose.",
+      "legs_feet": "Feet stand wider than hips, knees bent about 20 degrees; outside foot moves under the leaning shoulder.",
+      "balance": "Outside foot takes most weight, keeping the extreme side bend over the support base."
+    },
+    {
+      "id": "hor_flashlight_search",
+      "name": "Searching with a flashlight",
+      "framing": "upper_body",
+      "props": [
+        "flashlight"
+      ],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine flexed.",
+      "head": "Eyes along the beam; neck follows the spinal curve.",
+      "arms_hands": "One hand wraps the flashlight barrel, thumb opposing fingers and wrist straight; other hand cups the first at the heel, elbows bent.",
+      "legs_feet": "",
+      "balance": "Both shoulders angle forward behind the raised hands."
+    },
+    {
+      "id": "hor_hand_on_shoulder_freeze",
+      "name": "Freezing, sensing behind",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral and rigid.",
+      "head": "Eyes sideways; neck follows the spinal curve.",
+      "arms_hands": "Near hand touches the opposite shoulder with spread fingertips; far arm hangs straight, fingers stiff.",
+      "legs_feet": "",
+      "balance": "Shoulders rise and freeze, one slightly ahead of the other."
+    },
+    {
+      "id": "hor_corner_cower",
+      "name": "Cowering in a corner",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Seated in a corner.",
+      "torso": "Spine flexed.",
+      "head": "Head tucked; neck follows the spinal curve.",
+      "arms_hands": "Forearms wrap around both shins, fingers interlaced in front of the knees.",
+      "legs_feet": "Hips on floor, knees flexed near the chest, heels flat and close together.",
+      "balance": "Seat and heels bear weight; back and one shoulder touch the corner lightly."
+    },
+    {
+      "id": "hor_backing_down_hall",
+      "name": "Backing down a hall",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Stepping backward.",
+      "torso": "Spine extended.",
+      "head": "Head forward; neck follows the spinal curve.",
+      "arms_hands": "Both hands lift palm out near shoulder height, elbows bent about 80 degrees, fingers spread.",
+      "legs_feet": "Rear foot steps back flat; lead knee bends 25 degrees, lead heel ready to lift.",
+      "balance": "Weight shifts to the rear foot while the lead toes steady retreat."
+    },
+    {
+      "id": "hor_hiding_breath",
+      "name": "Hiding, hand over the mouth",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine flexed.",
+      "head": "Eyes wide; neck follows the spinal curve.",
+      "arms_hands": "One hand covers the mouth with fingers together; other forearm crosses the lower ribs.",
+      "legs_feet": "",
+      "balance": "Shoulders curl forward and remain still over the hidden support below frame."
+    },
+    {
+      "id": "hor_scream_hands_face",
+      "name": "Screaming, hands on the face",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine extended.",
+      "head": "Mouth open; neck follows the spinal curve.",
+      "arms_hands": "Both palms touch the cheeks with fingers spread beside the eyes, elbows angled outward.",
+      "legs_feet": "",
+      "balance": "Shoulders lift and draw back as the head extends from the neck."
+    },
+    {
+      "id": "hor_running_stumble",
+      "name": "Running and stumbling",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Falling forward.",
+      "torso": "Spine flexed.",
+      "head": "Head up; neck follows the spinal curve.",
+      "arms_hands": "Both arms reach forward, elbows bent about 30 degrees, palms open to break a fall.",
+      "legs_feet": "Lead foot plants flat far ahead, knee buckling about 60 degrees; rear foot lifts behind.",
+      "balance": "Lead foot briefly carries weight, hands prepared for the next contact."
+    }
+  ]
+}

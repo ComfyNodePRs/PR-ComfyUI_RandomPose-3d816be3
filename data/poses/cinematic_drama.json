@@ -1,0 +1,135 @@
+{
+  "id": "cinematic_drama",
+  "name": "Cinematic: drama",
+  "group": "cinematic",
+  "poses": [
+    {
+      "id": "dra_rain_window",
+      "name": "Staring out a rain window, palm on the glass",
+      "framing": "upper_body",
+      "props": [
+        "window"
+      ],
+      "orientation": "Side-on to the viewer.",
+      "torso": "Spine flexed slightly.",
+      "head": "Head close to the glass; neck follows the spinal curve.",
+      "arms_hands": "Near palm rests flat on the window, fingers spread and wrist extended; far forearm folds across the waist.",
+      "legs_feet": "",
+      "balance": "Shoulders round toward the window; palm makes light contact without bearing body weight."
+    },
+    {
+      "id": "dra_collapse_knees",
+      "name": "Collapsing to the knees",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Dropping onto both knees.",
+      "torso": "Spine flexed.",
+      "head": "Head bowed; neck follows the spinal curve.",
+      "arms_hands": "Both arms fall beside the thighs, elbows soft, palms inward, fingers loose.",
+      "legs_feet": "Both knees touch down beneath the hips, shins and insteps flat, hips settling toward the heels.",
+      "balance": "Both knees and shins take weight as the descent ends."
+    },
+    {
+      "id": "dra_shock_hand_mouth",
+      "name": "Hand over the mouth in shock",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine extended slightly.",
+      "head": "Eyes wide; neck follows the spinal curve.",
+      "arms_hands": "One palm covers the mouth, fingers spread over cheek and thumb below the chin; other hand hangs open.",
+      "legs_feet": "",
+      "balance": "Shoulders lift toward the ears and draw back over the torso."
+    },
+    {
+      "id": "dra_turned_away_hunched",
+      "name": "Turned away, shoulders hunched",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Back to the viewer.",
+      "torso": "Spine flexed.",
+      "head": "Head bowed; neck follows the spinal curve.",
+      "arms_hands": "Forearms cross tightly over the chest, each hand gripping the opposite upper arm, elbows near the ribs.",
+      "legs_feet": "Feet stand a handspan apart, knees slightly bent, soles flat.",
+      "balance": "Both feet carry weight; shoulders curl forward without pulling the hips off base."
+    },
+    {
+      "id": "dra_clutching_letter",
+      "name": "Clutching a letter to the chest",
+      "framing": "upper_body",
+      "props": [
+        "letter"
+      ],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine flexed.",
+      "head": "Head bowed; neck follows the spinal curve.",
+      "arms_hands": "Both hands press the letter flat to the sternum, thumbs on the near edge and fingers around the far edge, wrists soft.",
+      "legs_feet": "",
+      "balance": "Shoulders round inward; hands hold the letter without supporting body weight."
+    },
+    {
+      "id": "dra_bed_edge_head_hands",
+      "name": "Bed edge, head in hands",
+      "framing": "full_body",
+      "props": [
+        "bed"
+      ],
+      "orientation": "Seated on a bed edge.",
+      "torso": "Spine flexed.",
+      "head": "Face in the hands; neck follows the spinal curve.",
+      "arms_hands": "Elbows rest on thighs above the knees; palms cup the cheeks, fingers spread across the temples.",
+      "legs_feet": "Hips sit on the bed edge, knees bent about 90 degrees, both feet flat beneath them.",
+      "balance": "Seat and both feet bear weight; elbows transfer some upper-body weight to the thighs."
+    },
+    {
+      "id": "dra_slow_walk_head_down",
+      "name": "Slow walk, head down",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Walking.",
+      "torso": "Spine flexed.",
+      "head": "Head down; neck follows the spinal curve.",
+      "arms_hands": "Arms hang beside the thighs with elbows soft, palms inward, fingers loose.",
+      "legs_feet": "Short lead step on a flat foot; rear heel lifts, knees soft.",
+      "balance": "Weight transfers slowly to the lead foot, trunk kept over the support foot."
+    },
+    {
+      "id": "dra_reaching_out",
+      "name": "Reaching out to someone leaving",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Leaning forward.",
+      "torso": "Spine flexed forward.",
+      "head": "Head up; neck follows the spinal curve.",
+      "arms_hands": "Lead arm reaches at shoulder height, elbow nearly straight, palm open; trailing arm extends back for balance.",
+      "legs_feet": "Lead foot plants a stride forward with knee bent 45 degrees; rear heel lifts, rear knee soft.",
+      "balance": "Lead foot bears most weight, rear toes stabilize the forward lean."
+    },
+    {
+      "id": "dra_back_slide_door",
+      "name": "Sliding down a closed door",
+      "framing": "full_body",
+      "props": [
+        "door"
+      ],
+      "orientation": "Back against a door, sinking.",
+      "torso": "Spine flexed.",
+      "head": "Head back against the door; neck follows the spinal curve.",
+      "arms_hands": "Both hands trail against the door at hip height, fingers relaxed, elbows bent.",
+      "legs_feet": "Knees bend to about 100 degrees as both feet walk forward flat, heels planted.",
+      "balance": "Back slides on the door; seat approaches floor while both feet bear part of the load."
+    },
+    {
+      "id": "dra_screaming_skyward",
+      "name": "Screaming at the sky",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Kneeling.",
+      "torso": "Spine extended.",
+      "head": "Head back, mouth open; neck follows the spinal curve.",
+      "arms_hands": "Both fists close beside the hips, thumbs outside the fingers, elbows bent about 20 degrees.",
+      "legs_feet": "Both knees and shins press the floor, insteps down, hips above heels.",
+      "balance": "Knees and shins bear weight; pelvis remains between them."
+    }
+  ]
+}

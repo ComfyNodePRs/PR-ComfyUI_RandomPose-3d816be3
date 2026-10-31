@@ -1,0 +1,131 @@
+{
+  "id": "cinematic_comedy",
+  "name": "Cinematic: comedy",
+  "group": "cinematic",
+  "poses": [
+    {
+      "id": "com_double_take",
+      "name": "Exaggerated double-take",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine extended back.",
+      "head": "Head snapped around; neck follows the spinal curve.",
+      "arms_hands": "Both forearms pause near the ribs, elbows bent 90 degrees; fingers half open.",
+      "legs_feet": "",
+      "balance": "Shoulders rotate after the head while the torso remains supported below frame."
+    },
+    {
+      "id": "com_slip_windmill",
+      "name": "Slipping, arms windmilling",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Falling backward.",
+      "torso": "Spine extended.",
+      "head": "Head back; neck follows the spinal curve.",
+      "arms_hands": "One arm swings overhead, the other sideways; elbows soft, palms open, fingers spread.",
+      "legs_feet": "One heel slides forward while the other foot lifts, both knees bent about 30 degrees.",
+      "balance": "Weight briefly leaves the sliding heel; back and seat approach the floor for the fall."
+    },
+    {
+      "id": "com_swoon",
+      "name": "Overly dramatic swoon",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Falling back.",
+      "torso": "Spine extended.",
+      "head": "Crown points back toward the floor; face turns upward and back in profile to the viewer; chin lifted; neck follows the upper-back arc.",
+      "arms_hands": "One hand rests back-of-hand to forehead, elbow wide; other arm reaches sideways with fingers spread.",
+      "legs_feet": "Front knee folds about 60 degrees; rear foot steps back flat to catch the descent.",
+      "balance": "Rear foot and bent knee take weight before the hip reaches the floor."
+    },
+    {
+      "id": "com_tiptoe_exit",
+      "name": "Tiptoeing away",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Tiptoeing.",
+      "torso": "Spine flexed.",
+      "head": "Head turned back; neck follows the spinal curve.",
+      "arms_hands": "Elbows bend about 80 degrees, hands held near the ribs, fingers loosely curled.",
+      "legs_feet": "Lead foot balances on the ball with heel raised; rear toes touch lightly, knees bent 20 degrees.",
+      "balance": "Weight stays over the lead forefoot, rear toes supplying a light second contact."
+    },
+    {
+      "id": "com_spit_take",
+      "name": "Spit-take",
+      "framing": "upper_body",
+      "props": [
+        "cup"
+      ],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine flexed forward.",
+      "head": "Head forward; neck follows the spinal curve.",
+      "arms_hands": "One hand wraps the cup with four fingers and opposing thumb, wrist upright; other palm lifts beside the chest.",
+      "legs_feet": "",
+      "balance": "Shoulders pitch forward together as the head moves ahead of the spine."
+    },
+    {
+      "id": "com_pratfall",
+      "name": "Pratfall",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Landing on the seat.",
+      "torso": "Spine flexed.",
+      "head": "Crown points forward over the chest; face turns forward in profile to the viewer; chin tucked; neck rounds with the upper spine.",
+      "arms_hands": "Arms reach sideways, elbows bent, palms press lightly beside the hips after the seat lands, fingers spread.",
+      "legs_feet": "Both hips flex about 90 degrees, knees bend, heels rise off the floor.",
+      "balance": "Seat bears the landing; palms touch down lightly after the seat."
+    },
+    {
+      "id": "com_freeze_caught",
+      "name": "Caught red-handed",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Frozen mid-step.",
+      "torso": "Spine neutral.",
+      "head": "Eyes wide; neck follows the spinal curve.",
+      "arms_hands": "Both elbows bend 90 degrees, palms face forward, fingers fully spread.",
+      "legs_feet": "One foot plants flat with knee soft; other knee lifts about 30 degrees, toes down.",
+      "balance": "Planted foot carries all weight, pelvis stacked over it."
+    },
+    {
+      "id": "com_air_guitar",
+      "name": "Air guitar",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing.",
+      "torso": "Spine extended.",
+      "head": "Head back; neck follows the spinal curve.",
+      "arms_hands": "Near hand curls around an imaginary neck, thumb behind and fingertips apart; far hand sweeps across the waist, wrist loose.",
+      "legs_feet": "Feet shoulder-width apart, knees bent 30 degrees, heels flat.",
+      "balance": "Both feet bear weight, with a small shift toward the sweeping arm."
+    },
+    {
+      "id": "com_victory_dance",
+      "name": "Silly victory dance",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing.",
+      "torso": "Spine flexed.",
+      "head": "Head bobbing; neck follows the spinal curve.",
+      "arms_hands": "Elbows bend about 90 degrees; one fist rises beside the shoulder while the other drops beside the hip.",
+      "legs_feet": "One knee lifts to waist height while the other bends 20 degrees over a flat foot.",
+      "balance": "Standing foot bears weight; arms counter the lifted leg."
+    },
+    {
+      "id": "com_hiding_badly",
+      "name": "Hiding badly behind a pole",
+      "framing": "full_body",
+      "props": [
+        "pole"
+      ],
+      "orientation": "Behind a thin pole.",
+      "torso": "Spine neutral.",
+      "head": "Head peeking; neck follows the spinal curve.",
+      "arms_hands": "Both palms press against opposite sides of the pole, fingers curved and thumbs opposing, elbows bent.",
+      "legs_feet": "Feet plant on either side of the pole, knees bent 20 degrees, toes visible beyond it.",
+      "balance": "Both feet carry weight; hands steady the torso against the pole."
+    }
+  ]
+}

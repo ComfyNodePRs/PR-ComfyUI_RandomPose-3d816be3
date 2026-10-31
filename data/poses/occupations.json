@@ -1,0 +1,202 @@
+{
+  "id": "occupations",
+  "name": "Occupations",
+  "group": "work",
+  "poses": [
+    {
+      "id": "occ_firefighter_hose",
+      "name": "Firefighter holding a hose",
+      "framing": "full_body",
+      "props": [
+        "fire hose"
+      ],
+      "orientation": "Standing in a staggered stance, fire hose aimed forward.",
+      "torso": "Spine neutral, torso leaning forward from the ankles.",
+      "head": "Head in line with the spine, gaze along the hose.",
+      "arms_hands": "Front hand wraps the fire hose nozzle with thumb opposed and wrist straight; rear hand wraps the hose farther back, elbow tucked. Both hands hold it close to the midline, nozzle angled slightly down.",
+      "legs_feet": "Lead foot flat ahead, rear foot flat back and to the side; both knees bent about twenty degrees.",
+      "balance": "Weight shared between both feet; the staggered stance counters rearward force."
+    },
+    {
+      "id": "occ_traffic_officer",
+      "name": "Directing traffic, hand raised",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing facing incoming movement, chest square.",
+      "torso": "Spine neutral and upright.",
+      "head": "Head turned toward the stopped direction, neck in line with the spine.",
+      "arms_hands": "Right arm extended forward at shoulder height, palm outward, fingers together and thumb beside the index finger. Left arm bent about ninety degrees, forearm sweeping sideways with open palm.",
+      "legs_feet": "Feet shoulder-width apart and flat, one foot slightly ahead; knees softly bent.",
+      "balance": "Weight shared over both feet."
+    },
+    {
+      "id": "occ_chef_plating",
+      "name": "Chef plating",
+      "framing": "upper_body",
+      "props": [
+        "plate",
+        "spoon"
+      ],
+      "orientation": "Three-quarter to the viewer, plate held near waist height.",
+      "torso": "Spine neutral with a slight hip hinge.",
+      "head": "Head inclined in line with the spine, eyes on the plate.",
+      "arms_hands": "Left hand supports the plate from beneath, thumb resting on its rim. Right thumb and index finger pinch the spoon handle, middle finger supports it, remaining fingers curled; right wrist tips slightly to guide the spoon over the plate.",
+      "legs_feet": "",
+      "balance": "Shoulders level, elbows kept close."
+    },
+    {
+      "id": "occ_barista",
+      "name": "Barista pulling espresso",
+      "framing": "upper_body",
+      "props": [
+        "espresso machine"
+      ],
+      "orientation": "Three-quarter to the espresso machine, working hand forward.",
+      "torso": "Spine neutral, slight hinge at the hips.",
+      "head": "Head inclined with the spine, gaze on the machine.",
+      "arms_hands": "Right hand wraps the espresso machine portafilter handle with thumb opposed, fingers curled, wrist straight; elbow bends about ninety degrees. Left hand steadies the machine at its side with fingers spread.",
+      "legs_feet": "",
+      "balance": "Shoulders level and close to the torso."
+    },
+    {
+      "id": "occ_waiter_tray",
+      "name": "Waiter carrying a tray on one palm",
+      "framing": "full_body",
+      "props": [
+        "tray"
+      ],
+      "orientation": "Walking three-quarter to the viewer, tray held level beside the shoulder.",
+      "torso": "Spine neutral and upright.",
+      "head": "Head level with the spine, gaze ahead.",
+      "arms_hands": "Left elbow bent about ninety degrees, open palm flat beneath the tray center, fingers spread and wrist straight. Right arm hangs free with open hand for counterbalance.",
+      "legs_feet": "Front foot flat, rear heel lifting; knees softly bent and hips level.",
+      "balance": "Weight transfers onto the front foot; tray weight passes through left forearm and shoulder."
+    },
+    {
+      "id": "occ_jackhammer",
+      "name": "Jackhammer",
+      "framing": "full_body",
+      "props": [
+        "jackhammer"
+      ],
+      "orientation": "Standing with jackhammer vertical between the feet.",
+      "torso": "Spine neutral, torso hinged slightly at the hips.",
+      "head": "Head in line with the spine, gaze down toward the point.",
+      "arms_hands": "Both hands wrap the jackhammer side handles, thumbs opposed, fingers curled and wrists straight; elbows bent about thirty degrees and held near the torso.",
+      "legs_feet": "Feet wider than hips, flat and clear of the tool point; knees bent about twenty degrees.",
+      "balance": "Both feet carry body weight; hands guide the tool downward without leaning onto it."
+    },
+    {
+      "id": "occ_teacher_board",
+      "name": "Writing on a board",
+      "framing": "full_body",
+      "props": [
+        "board",
+        "marker"
+      ],
+      "orientation": "Standing side-on to the board, writing shoulder nearest it.",
+      "torso": "Spine neutral and upright.",
+      "head": "Head turned toward the writing hand, neck aligned with the spine.",
+      "arms_hands": "Right elbow raised to shoulder height; thumb and index finger pinch the marker, middle finger supports it, others curl loosely, wrist straight. Marker tip touches the board. Left arm rests at the side with open hand.",
+      "legs_feet": "Feet shoulder-width apart and flat, near foot slightly ahead, knees soft.",
+      "balance": "Weight shared between both feet."
+    },
+    {
+      "id": "occ_office_phone",
+      "name": "Office worker on a phone at a desk",
+      "framing": "upper_body",
+      "props": [
+        "phone"
+      ],
+      "orientation": "Seated three-quarter to the viewer, upper arms near the torso.",
+      "torso": "Spine neutral, slight forward hip hinge.",
+      "head": "Head tilted toward the phone without bending the neck sharply.",
+      "arms_hands": "Left hand cups the phone at the ear, fingers curved around its edge, thumb behind it, wrist straight. Right forearm rests in front with open hand and relaxed fingers.",
+      "legs_feet": "",
+      "balance": "Shoulders level, elbows near the torso."
+    },
+    {
+      "id": "occ_lifeguard",
+      "name": "Lifeguard watching from a chair",
+      "framing": "full_body",
+      "props": [
+        "lifeguard chair"
+      ],
+      "orientation": "Seated high in a lifeguard chair, torso facing forward.",
+      "torso": "Spine neutral with a slight forward hinge at the hips.",
+      "head": "Head turned slightly across the field of view, neck aligned with the spine.",
+      "arms_hands": "Both forearms rest on the thighs, hands open with fingers relaxed and wrists straight.",
+      "legs_feet": "Both knees bent about ninety degrees, feet flat on the chair rung, thighs supported by the seat.",
+      "balance": "Seat bears most weight; feet on the rung steady the body."
+    },
+    {
+      "id": "occ_courier",
+      "name": "Courier carrying a parcel",
+      "framing": "full_body",
+      "props": [
+        "parcel"
+      ],
+      "orientation": "Walking three-quarter to the viewer, parcel held close to the chest.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head in line with the spine, gaze ahead.",
+      "arms_hands": "Both forearms cradle the parcel from below, elbows bent about ninety degrees; fingers curl around its lower edges, thumbs along its sides, wrists straight.",
+      "legs_feet": "Front foot flat, rear heel lifted, both knees softly bent.",
+      "balance": "Weight transfers onto the front foot; parcel weight stays close to the torso."
+    },
+    {
+      "id": "occ_hairdresser",
+      "name": "Hairdresser cutting hair",
+      "framing": "upper_body",
+      "props": [
+        "scissors",
+        "comb"
+      ],
+      "orientation": "Three-quarter to the viewer, both hands working at chest height.",
+      "torso": "Spine neutral with a slight hip hinge.",
+      "head": "Head inclined with the spine, gaze between the hands.",
+      "arms_hands": "Right thumb enters one scissors ring, ring finger the other, index and middle fingers steady the shank, little finger rests on the tang. Left thumb and fingers hold the comb across the working hand, wrist straight; elbows bent.",
+      "legs_feet": "",
+      "balance": "Shoulders level and relaxed."
+    },
+    {
+      "id": "occ_judge_gavel",
+      "name": "Judge with a gavel",
+      "framing": "upper_body",
+      "props": [
+        "gavel"
+      ],
+      "orientation": "Seated square to the viewer, working arm slightly forward.",
+      "torso": "Spine neutral and upright.",
+      "head": "Head level with the spine, gaze toward the raised hand.",
+      "arms_hands": "Right hand wraps the gavel handle near its end with thumb opposed and fingers curled, wrist straight; elbow bent about ninety degrees, gavel head raised above shoulder height. Left forearm rests low with open hand.",
+      "legs_feet": "",
+      "balance": "Shoulders level, right shoulder only slightly raised."
+    },
+    {
+      "id": "occ_news_presenter",
+      "name": "News presenter at a desk",
+      "framing": "upper_body",
+      "props": [
+        "desk"
+      ],
+      "orientation": "Seated square to the viewer behind the desk.",
+      "torso": "Spine neutral and upright.",
+      "head": "Head level with the spine, gaze forward.",
+      "arms_hands": "Both forearms rest on the desk, hands loosely clasped with fingers interlaced and thumbs on top; elbows bent about ninety degrees and wrists straight.",
+      "legs_feet": "",
+      "balance": "Shoulders level, desk supports the forearms."
+    },
+    {
+      "id": "occ_astronaut_float",
+      "name": "Astronaut floating",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Floating three-quarter to the viewer, body gently curled.",
+      "torso": "Spine neutral in a shallow curve, torso unsupported.",
+      "head": "Head aligned with the spine, gaze forward.",
+      "arms_hands": "Both elbows bent about forty-five degrees, arms held away from the ribs; hands open, fingers slightly curled, thumbs opposed.",
+      "legs_feet": "Both hips and knees bent about thirty degrees, feet relaxed with toes pointed slightly down and apart.",
+      "balance": "No support contact; limbs hover freely around the torso."
+    }
+  ]
+}

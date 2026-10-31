@@ -1,0 +1,214 @@
+{
+  "id": "locomotion",
+  "name": "Locomotion: walking, running, crawling",
+  "poses": [
+    {
+      "id": "walk_casual_stroll",
+      "name": "Casual stroll, mid-stride",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Walking, body three-quarter to the viewer.",
+      "torso": "Spine neutral, torso upright and relaxed.",
+      "head": "Head level, gaze ahead.",
+      "arms_hands": "Arms swinging loosely in opposition to the legs, elbows slightly bent, hands relaxed.",
+      "legs_feet": "Front heel striking with the knee almost straight; rear foot pushing off the toes, rear knee slightly bent.",
+      "balance": "Weight transferring from the rear foot to the front heel."
+    },
+    {
+      "id": "walk_power_walk",
+      "name": "Brisk power walk",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Walking fast, body side-on to the viewer.",
+      "torso": "Spine neutral, torso leaning forward about five degrees.",
+      "head": "Head level, eyes forward.",
+      "arms_hands": "Elbows bent ninety degrees, fists loose; the arm opposite the front leg swung forward to chest height, the other driven back past the hip.",
+      "legs_feet": "Long stride, front heel landing, rear foot pushing off the toes.",
+      "balance": "Weight driving forward."
+    },
+    {
+      "id": "walk_uphill",
+      "name": "Walking uphill, leaning into the slope",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Walking up an incline, body side-on to the viewer.",
+      "torso": "Spine neutral, torso inclined forward about twenty degrees from the hips.",
+      "head": "Head up, eyes on the path ahead.",
+      "arms_hands": "One hand pressing on the front thigh above the knee; other arm swinging back.",
+      "legs_feet": "Front knee bent about seventy degrees with the foot flat on the slope; rear leg straight, pushing off the toes.",
+      "balance": "Weight forward over the front foot."
+    },
+    {
+      "id": "walk_downstairs",
+      "name": "Walking down stairs",
+      "framing": "full_body",
+      "props": [
+        "stairs"
+      ],
+      "orientation": "Descending stairs, three-quarter to the viewer.",
+      "torso": "Spine neutral, torso upright, slight lean back.",
+      "head": "Head tilted down, eyes on the next step.",
+      "arms_hands": "One hand trailing along a handrail; the other arm relaxed at the side.",
+      "legs_feet": "Upper knee bent, upper foot flat on a step; lower leg reaching down, toes about to land on the step below.",
+      "balance": "Weight on the upper leg, lowering."
+    },
+    {
+      "id": "walk_tiptoe_sneak",
+      "name": "Tiptoeing, sneaking",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Creeping forward, body side-on to the viewer.",
+      "torso": "Spine flexed slightly, shoulders hunched up.",
+      "head": "Head forward and down, eyes darting ahead.",
+      "arms_hands": "Elbows bent and raised, hands held up near the chest with fingers spread.",
+      "legs_feet": "On the balls of both feet, heels raised high, front knee lifted and bent for a long careful step.",
+      "balance": "Weight on the ball of the rear foot."
+    },
+    {
+      "id": "walk_limping",
+      "name": "Limping",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Walking unevenly, three-quarter to the viewer.",
+      "torso": "Spine side-bent toward the strong leg, torso tilted.",
+      "head": "Head down, eyes on the ground.",
+      "arms_hands": "One hand pressing on the hurt thigh; other arm out to the side for balance.",
+      "legs_feet": "Strong leg planted and bearing weight; hurt leg barely touching down, knee bent, toes only.",
+      "balance": "Weight almost entirely on the strong leg."
+    },
+    {
+      "id": "walk_backwards_glance",
+      "name": "Walking backwards, glancing over the shoulder",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Stepping backward, body facing the viewer.",
+      "torso": "Spine rotated, torso turning toward one shoulder.",
+      "head": "Head turned over the shoulder, eyes looking behind.",
+      "arms_hands": "Arms slightly out from the sides, hands open for balance.",
+      "legs_feet": "Rear foot reaching back, toes touching down first; front foot flat.",
+      "balance": "Weight shifting backward."
+    },
+    {
+      "id": "run_jog_easy",
+      "name": "Easy jog",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Jogging, body side-on to the viewer.",
+      "torso": "Spine neutral, torso upright with a slight forward lean.",
+      "head": "Head level, gaze ahead.",
+      "arms_hands": "Elbows bent ninety degrees, hands loose at waist height, arms swinging opposite to the legs.",
+      "legs_feet": "Front foot landing under the hips, knee slightly bent; rear heel lifting behind.",
+      "balance": "Weight landing mid-foot."
+    },
+    {
+      "id": "run_sprint_drive",
+      "name": "Sprint, drive phase",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Sprinting, body side-on to the viewer.",
+      "torso": "Spine neutral, whole body leaning forward about forty-five degrees in a straight line from rear ankle to head.",
+      "head": "Head in line with the spine, eyes down the track.",
+      "arms_hands": "Elbows bent about ninety degrees, front hand driven up to face height, rear hand driven back past the hip.",
+      "legs_feet": "Front knee driven up to hip height, shin angled forward; rear leg fully extended pushing off the toes.",
+      "balance": "Weight driving through the ball of the rear foot."
+    },
+    {
+      "id": "run_flight_phase",
+      "name": "Running, flight phase, both feet off the ground",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Airborne mid-stride, body side-on to the viewer.",
+      "torso": "Spine neutral, torso upright with a slight forward lean.",
+      "head": "Head level, eyes forward.",
+      "arms_hands": "Arms pumping opposite to the legs, elbows bent ninety degrees.",
+      "legs_feet": "Front knee lifted forward, foot below the knee; rear leg trailing with the knee bent and heel kicked up; both feet off the ground.",
+      "balance": "Body suspended between strides."
+    },
+    {
+      "id": "run_looking_back",
+      "name": "Running while looking back",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Running away, body side-on to the viewer.",
+      "torso": "Spine rotated, shoulders turned back toward the chaser.",
+      "head": "Head turned over the shoulder, eyes behind.",
+      "arms_hands": "One arm swinging forward; the other flung back and out.",
+      "legs_feet": "Mid-stride, front foot landing, rear foot pushing off.",
+      "balance": "Weight forward and slightly off balance."
+    },
+    {
+      "id": "crawl_hands_knees",
+      "name": "Hands-and-knees crawl",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Crawling on all fours, body side-on to the viewer.",
+      "torso": "Spine neutral, back flat.",
+      "head": "Crown points forward along the level back; face angles ahead and down in profile to the viewer, chin slightly lifted, neck aligned with the spine.",
+      "arms_hands": "One hand reaches forward; the other palm presses flat under the shoulder, fingers spread forward, straight arm bearing weight.",
+      "legs_feet": "The knee opposite the reaching hand sliding forward; other knee planted, tops of the feet on the floor.",
+      "balance": "Weight on the planted hand and planted knee."
+    },
+    {
+      "id": "crawl_army_belly",
+      "name": "Army belly crawl",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Lying flat, crawling forward, side-on to the viewer.",
+      "torso": "Spine neutral, torso on the ground.",
+      "head": "Crown points forward along the floor; face angles forward in profile to the viewer, chin just off the ground, neck gently extended from the spine.",
+      "arms_hands": "One forearm reaching ahead, elbow digging in; other forearm back beside the chest.",
+      "legs_feet": "The leg opposite the forward arm drawn up with the knee out to the side; other leg straight behind.",
+      "balance": "Weight on the forearms, belly, and inner knee."
+    },
+    {
+      "id": "crawl_bear",
+      "name": "Bear crawl",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "On hands and feet, knees off the ground, side-on to the viewer.",
+      "torso": "Spine neutral, back flat and parallel to the floor.",
+      "head": "Crown points forward along the level back; face angles ahead and down in profile to the viewer, chin slightly lifted, neck aligned with the spine.",
+      "arms_hands": "One arm reaches forward; the other palm presses flat under the shoulder, fingers spread forward, straight arm bearing weight.",
+      "legs_feet": "Knees bent about ninety degrees hovering above the floor, opposite foot stepping forward with the reaching hand.",
+      "balance": "Weight on the planted hand and planted foot."
+    },
+    {
+      "id": "crawl_crab_walk",
+      "name": "Crab walk",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Belly facing up, hips lifted, side-on to the viewer.",
+      "torso": "Spine neutral, torso nearly parallel to the floor.",
+      "head": "Crown points back over the lifted torso; face angles toward the feet in profile to the viewer, chin tucked, neck aligned with the spine.",
+      "arms_hands": "Arms straight behind, palms pressing flat with fingers pointing toward the feet, bearing weight through both arms.",
+      "legs_feet": "Knees bent ninety degrees, feet flat on the floor in front.",
+      "balance": "Weight on hands and feet."
+    },
+    {
+      "id": "crawl_up_slope",
+      "name": "Scrambling up a slope on all fours",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Climbing a steep incline, body side-on to the viewer.",
+      "torso": "Spine flexed slightly, torso close to the slope.",
+      "head": "Crown points uphill along the back; face angles toward the top of the slope in profile to the viewer, chin slightly lifted, neck aligned with the spine.",
+      "arms_hands": "One hand reaches high and grips the ground; the other palm presses into the slope below the shoulder, fingers spread, arm bearing weight.",
+      "legs_feet": "Opposite knee bent with the foot planted high; other leg extended behind, pushing off the toes.",
+      "balance": "Weight on the planted hand and both feet."
+    },
+    {
+      "id": "walk_stairs_up",
+      "name": "Climbing stairs two at a time",
+      "framing": "full_body",
+      "props": [
+        "stairs"
+      ],
+      "orientation": "Ascending stairs, side-on to the viewer.",
+      "torso": "Spine neutral, torso leaning forward about fifteen degrees.",
+      "head": "Head up, eyes on the stairs ahead.",
+      "arms_hands": "Arms swinging opposite to the legs.",
+      "legs_feet": "Front foot planted two steps up, knee bent about ninety degrees; rear leg extended, pushing off the toes.",
+      "balance": "Weight moving onto the front foot."
+    }
+  ]
+}

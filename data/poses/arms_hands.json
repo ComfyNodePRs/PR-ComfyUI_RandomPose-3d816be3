@@ -1,0 +1,128 @@
+{
+  "id": "arms_hands",
+  "name": "Arms and hands only",
+  "poses": [
+    {
+      "id": "ah_arms_crossed",
+      "name": "Arms crossed",
+      "framing": "arms_hands",
+      "props": [],
+      "orientation": "Arms in front of the chest.",
+      "torso": "",
+      "head": "",
+      "arms_hands": "Forearms folded across the chest, each hand tucked against the opposite upper arm.",
+      "legs_feet": "",
+      "balance": ""
+    },
+    {
+      "id": "ah_hands_on_hips",
+      "name": "Hands on hips",
+      "framing": "arms_hands",
+      "props": [],
+      "orientation": "Arms at the sides.",
+      "torso": "",
+      "head": "",
+      "arms_hands": "Both hands on the hips, fingers forward, elbows out.",
+      "legs_feet": "",
+      "balance": ""
+    },
+    {
+      "id": "ah_arms_raised_v",
+      "name": "Arms raised in a V, arms only",
+      "framing": "arms_hands",
+      "props": [],
+      "orientation": "Arms overhead.",
+      "torso": "",
+      "head": "",
+      "arms_hands": "Both arms straight up and out, fingers spread.",
+      "legs_feet": "",
+      "balance": ""
+    },
+    {
+      "id": "ah_arms_behind_head",
+      "name": "Hands behind the head",
+      "framing": "arms_hands",
+      "props": [],
+      "orientation": "Arms raised.",
+      "torso": "",
+      "head": "",
+      "arms_hands": "Fingers interlaced behind the head, elbows wide.",
+      "legs_feet": "",
+      "balance": ""
+    },
+    {
+      "id": "ah_one_arm_reach",
+      "name": "One arm reaching forward",
+      "framing": "arms_hands",
+      "props": [],
+      "orientation": "Arm forward.",
+      "torso": "",
+      "head": "",
+      "arms_hands": "One arm extended straight forward at shoulder height, fingers spread.",
+      "legs_feet": "",
+      "balance": ""
+    },
+    {
+      "id": "ah_hands_clasped_front",
+      "name": "Hands clasped low in front",
+      "framing": "arms_hands",
+      "props": [],
+      "orientation": "Arms hanging.",
+      "torso": "",
+      "head": "",
+      "arms_hands": "Fingers interlaced in front of the hips.",
+      "legs_feet": "",
+      "balance": ""
+    },
+    {
+      "id": "ah_arms_hug_self",
+      "name": "Arms hugging the torso",
+      "framing": "arms_hands",
+      "props": [],
+      "orientation": "Arms wrapped.",
+      "torso": "",
+      "head": "",
+      "arms_hands": "Each hand holding the opposite upper arm.",
+      "legs_feet": "",
+      "balance": ""
+    },
+    {
+      "id": "ah_arms_t",
+      "name": "Arms out in a T",
+      "framing": "arms_hands",
+      "props": [],
+      "orientation": "Arms horizontal.",
+      "torso": "",
+      "head": "",
+      "arms_hands": "Both arms straight out at shoulder height, palms down.",
+      "legs_feet": "",
+      "balance": ""
+    },
+    {
+      "id": "ah_flex_biceps",
+      "name": "Flexing a biceps",
+      "framing": "arms_hands",
+      "props": [],
+      "orientation": "Arm raised.",
+      "torso": "",
+      "head": "",
+      "arms_hands": "One upper arm horizontal, elbow bent, fist beside the head.",
+      "legs_feet": "",
+      "balance": ""
+    },
+    {
+      "id": "ah_elbow_on_table",
+      "name": "Elbow on a table, chin on fist",
+      "framing": "arms_hands",
+      "props": [
+        "table"
+      ],
+      "orientation": "Arm on a table.",
+      "torso": "",
+      "head": "",
+      "arms_hands": "Forearm vertical, fist under the chin.",
+      "legs_feet": "",
+      "balance": ""
+    }
+  ]
+}

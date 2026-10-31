@@ -1,0 +1,147 @@
+{
+  "id": "volleyball",
+  "name": "Volleyball",
+  "group": "sports",
+  "poses": [
+    {
+      "id": "vb_ready",
+      "name": "Ready position",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral, torso inclined forward about thirty degrees from the hips.",
+      "head": "Head up, eyes forward.",
+      "arms_hands": "Arms in front at waist height, elbows bent about ninety degrees, hands apart and open, palms facing each other, fingers relaxed.",
+      "legs_feet": "Feet wider than shoulders, one foot slightly ahead, knees bent about sixty degrees and in front of the toes, heels light.",
+      "balance": "Weight forward on the balls of the feet."
+    },
+    {
+      "id": "vb_forearm_pass",
+      "name": "Forearm pass (dig)",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Facing the viewer, square to the target.",
+      "torso": "Spine neutral, torso inclined forward about thirty degrees, shoulders over the knees.",
+      "head": "Head still, eyes on the forearms.",
+      "arms_hands": "Arms straight and together below the waist, elbows locked, forming a flat platform angled toward the target; one hand's fingers laid across the other's, thumbs side by side pointing down.",
+      "legs_feet": "Feet wider than shoulders, one foot slightly ahead, knees bent about sixty degrees.",
+      "balance": "Weight forward on the balls of the feet."
+    },
+    {
+      "id": "vb_overhead_set",
+      "name": "Overhead set",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Facing the viewer, square to the target.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head tipped back, eyes up through the window.",
+      "arms_hands": "Hands above the forehead a ball's width apart, fingers spread and curved, thumbs and index fingers forming a triangle window, thumbs pointing toward the eyes; wrists cocked back; elbows bent about ninety degrees, out at shoulder width.",
+      "legs_feet": "Feet shoulder-width apart, one foot slightly ahead, knees bent about forty-five degrees.",
+      "balance": "Weight even, rising onto the balls of the feet."
+    },
+    {
+      "id": "vb_spike_approach",
+      "name": "Spike approach, final plant",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Side-on to the viewer, at the final plant.",
+      "torso": "Spine flexed forward about forty-five degrees, chest over the knees.",
+      "head": "Head up, eyes on the ball above.",
+      "arms_hands": "Both arms swung straight back behind the hips, elbows straight, palms facing back.",
+      "legs_feet": "Both feet planted close together, heels down first, toes angled slightly across; knees bent about ninety degrees, hips back.",
+      "balance": "Weight loading on both heels, rolling forward to jump."
+    },
+    {
+      "id": "vb_spike_swing",
+      "name": "Spike arm swing at the peak",
+      "framing": "full_body",
+      "props": [
+        "ball"
+      ],
+      "orientation": "Airborne, side-on to the viewer.",
+      "torso": "Spine extended into an arch, torso rotated away from the net, hitting shoulder drawn back.",
+      "head": "Head up, eyes on the ball.",
+      "arms_hands": "Hitting arm drawn back with the elbow high above shoulder height, hand behind the head, palm open; non-hitting arm extended up toward the ball, index finger pointing.",
+      "legs_feet": "Knees bent about forty-five degrees, legs slightly apart, toes pointed down.",
+      "balance": "Body at the peak of the jump."
+    },
+    {
+      "id": "vb_block",
+      "name": "Overhead block jump",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Airborne, facing the viewer.",
+      "torso": "Spine neutral, torso vertical with a slight pike from the hips, core braced.",
+      "head": "Head up, eyes forward between the arms.",
+      "arms_hands": "Both arms straight up and reaching forward forward, hands a ball's width apart, fingers spread wide and stiff, thumbs up, wrists firm.",
+      "legs_feet": "Legs straight below, feet together, toes pointed down.",
+      "balance": "Body at the peak of the jump."
+    },
+    {
+      "id": "vb_jump_serve_contact",
+      "name": "Jump serve contact",
+      "framing": "full_body",
+      "props": [
+        "ball"
+      ],
+      "orientation": "Airborne, side-on to the viewer.",
+      "torso": "Spine flexing forward out of an arch, torso rotating toward the net.",
+      "head": "Head up, eyes on the ball.",
+      "arms_hands": "Hitting arm fully extended above and in front of the hitting shoulder, open palm striking the ball, fingers together, wrist snapping forward; other arm pulled down beside the waist.",
+      "legs_feet": "Legs trailing behind and below, knees slightly bent, toes pointed.",
+      "balance": "Body airborne, moving forward."
+    },
+    {
+      "id": "vb_float_serve",
+      "name": "Float serve",
+      "framing": "full_body",
+      "props": [
+        "ball"
+      ],
+      "orientation": "Standing, side-on to the viewer.",
+      "torso": "Spine neutral, torso upright, hitting shoulder rotated back.",
+      "head": "Head up, eyes on the ball.",
+      "arms_hands": "Tossing arm extended forward at shoulder height, hand open below the ball just released in front of the hitting shoulder; hitting arm drawn back, elbow high at ear level, palm open and forward, wrist firm.",
+      "legs_feet": "Feet hip-width apart, foot opposite the hitting arm forward and pointing at the target, knees slightly bent.",
+      "balance": "Weight on the back foot."
+    },
+    {
+      "id": "vb_pancake",
+      "name": "Diving dig, pancake",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Prone, sliding forward, side-on to the viewer.",
+      "torso": "Spine extended, chest low to the floor.",
+      "head": "Crown points toward the reaching hand ahead; face lifts in profile to the viewer, chin off the floor and neck following the extended spine, eyes on the hand.",
+      "arms_hands": "Reaching arm extended forward, hand flat on the floor palm down, fingers together; other arm bent beside the chest, palm down, cushioning the slide.",
+      "legs_feet": "Legs extended behind, slightly apart, knees nearly straight, toes on the floor.",
+      "balance": "Weight on the chest, abdomen, and the cushioning hand."
+    },
+    {
+      "id": "vb_celebration",
+      "name": "Celebration jump",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Airborne, facing the viewer.",
+      "torso": "Spine extended, chest lifted.",
+      "head": "Head back, mouth open shouting.",
+      "arms_hands": "Both arms raised overhead, elbows slightly bent, fists clenched with thumbs outside the fingers.",
+      "legs_feet": "Knees bent about ninety degrees, feet tucked behind, toes pointed down.",
+      "balance": "Body mid-air."
+    },
+    {
+      "id": "vb_toss_jump_serve",
+      "name": "Jump serve toss",
+      "framing": "full_body",
+      "props": [
+        "ball"
+      ],
+      "orientation": "Side-on to the viewer, stepping into the approach.",
+      "torso": "Spine neutral, torso upright, inclined slightly forward.",
+      "head": "Head up, eyes on the ball.",
+      "arms_hands": "Tossing arm fully extended up and forward, hand open, palm up, fingers spread, ball just released above it; other arm swinging back, elbow slightly bent.",
+      "legs_feet": "Front foot stepping forward, knee bent about thirty degrees; rear foot pushing off its ball.",
+      "balance": "Weight moving forward onto the front foot."
+    }
+  ]
+}

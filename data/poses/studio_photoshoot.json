@@ -1,0 +1,178 @@
+{
+  "id": "studio_photoshoot",
+  "name": "Professional photoshoot",
+  "poses": [
+    {
+      "id": "shoot_apple_box_forward",
+      "name": "Apple-box sit, knees apart",
+      "framing": "full_body",
+      "props": [
+        "apple box"
+      ],
+      "orientation": "Seated on an apple box, body facing the viewer.",
+      "torso": "Spine upright, torso set slightly behind the knees.",
+      "head": "Head level, gaze toward the viewer.",
+      "arms_hands": "Both arms reach down beside the hips, palms pressing the side edges of the apple box with fingers curled underneath.",
+      "legs_feet": "Knees open wider than the hips, both feet planted flat and angled slightly outward.",
+      "balance": "Weight on the seat and both feet, hands bracing lightly at the sides."
+    },
+    {
+      "id": "shoot_floor_open_v",
+      "name": "Floor sit, legs open in a V",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Seated on the floor, body facing the viewer.",
+      "torso": "Spine leaning back slightly with the chest lifted.",
+      "head": "Head level above the tilted torso, eyes toward the viewer.",
+      "arms_hands": "Both arms extend behind the hips, palms flat on the floor with fingers pointing outward.",
+      "legs_feet": "Both legs stretch forward in a wide V, knees straight and heels resting on the floor.",
+      "balance": "Weight divided between the seat, both heels, and both hands."
+    },
+    {
+      "id": "shoot_one_knee_forearms_thigh",
+      "name": "One-knee kneel, forearms on thigh",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Kneeling at a three-quarter angle to the viewer.",
+      "torso": "Spine long, torso angled forward over the raised knee.",
+      "head": "Head lifted in line with the spine, eyes toward the viewer.",
+      "arms_hands": "Both forearms lie across the top of the forward thigh, hands open with fingers relaxed beyond the knee.",
+      "legs_feet": "Near knee bent in front with foot flat; far knee and shin rest on the floor, far foot extended behind.",
+      "balance": "Weight on the far shin and forward foot."
+    },
+    {
+      "id": "shoot_palm_on_crown",
+      "name": "Palm across crown of head",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Torso faces the viewer from a slight diagonal.",
+      "torso": "Spine upright with a small side bend beneath the raised arm.",
+      "head": "Head tilts toward the raised elbow, eyes directed aside.",
+      "arms_hands": "Near arm crosses over the head, palm spread flat across the crown; far arm hangs straight with an open hand.",
+      "legs_feet": "",
+      "balance": "Raised shoulder lifts while the opposite shoulder stays low."
+    },
+    {
+      "id": "shoot_both_hands_frame_face",
+      "name": "Both hands framing the face",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Head and shoulders face the viewer squarely.",
+      "torso": "Spine upright, chest centered beneath the head.",
+      "head": "Chin level, eyes forward between the raised hands.",
+      "arms_hands": "Both elbows bend outward, open palms beside the cheeks, fingertips pointing upward without touching the face.",
+      "legs_feet": "",
+      "balance": "Shoulders level beneath the raised elbows."
+    },
+    {
+      "id": "shoot_laugh_hand_abdomen",
+      "name": "Laughing with hand at abdomen",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Upper body turns three-quarter to the viewer.",
+      "torso": "Spine bends slightly forward through the ribs.",
+      "head": "Head tips back with mouth open in a laugh, eyes narrowed.",
+      "arms_hands": "One palm rests lightly across the abdomen; the other hand hangs open beside the torso.",
+      "legs_feet": "",
+      "balance": "Shoulders lift unevenly with the forward bend."
+    },
+    {
+      "id": "shoot_cross_frame_walk",
+      "name": "Side-on stride across the frame",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Walking side-on across the viewer's field, torso in profile.",
+      "torso": "Spine upright over the stepping hips, chest aligned with the travel direction.",
+      "head": "Head level, eyes looking in the travel direction.",
+      "arms_hands": "Near arm swings forward with an open hand; far arm swings back with its hand relaxed.",
+      "legs_feet": "Front leg reaches forward with heel about to touch down; rear leg extends behind with heel lifted and toes still on the floor.",
+      "balance": "Weight shifting from rear toes toward the forward heel."
+    },
+    {
+      "id": "shoot_palms_wall_lean",
+      "name": "Both palms braced on wall",
+      "framing": "full_body",
+      "props": [
+        "wall"
+      ],
+      "orientation": "Standing side-on, body leaning toward a wall.",
+      "torso": "Spine straight, torso tilted forward from the ankles.",
+      "head": "Head level with the angled spine, gaze toward the wall.",
+      "arms_hands": "Both arms extend forward at shoulder height, palms flat against the wall with fingers spread.",
+      "legs_feet": "Both legs straight, feet hip-width apart and flat on the floor behind the shoulders.",
+      "balance": "Weight shared between both feet and both braced palms."
+    },
+    {
+      "id": "shoot_one_knee_crouch",
+      "name": "One-knee crouch, fingertips down",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Crouched three-quarter to the viewer, chest over the forward thigh.",
+      "torso": "Spine angled forward but long, hips low.",
+      "head": "Head lifted to look toward the viewer.",
+      "arms_hands": "Near hand touches the floor on its fingertips beside the forward foot; far hand rests open on the far thigh.",
+      "legs_feet": "Near knee deeply bent over a flat foot; far knee hovers above the floor with far toes planted behind.",
+      "balance": "Weight on both feet with light support from the near fingertips."
+    },
+    {
+      "id": "shoot_prone_forearms_forward",
+      "name": "Prone, forearms propped forward",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Lying face down with the body angled toward the viewer.",
+      "torso": "Chest raised gently from the floor, abdomen and hips grounded.",
+      "head": "Crown points toward the viewer along the prone body; face lifts toward the viewer, chin level and neck following the raised upper spine, eyes ahead.",
+      "arms_hands": "Both elbows rest ahead of the shoulders, forearms parallel on the floor, open hands flat with fingers forward.",
+      "legs_feet": "Both legs extend straight behind, knees and tops of both feet resting on the floor.",
+      "balance": "Weight spread across the forearms, abdomen, hips, and legs."
+    },
+    {
+      "id": "shoot_side_lying_long",
+      "name": "Side-lying with both legs extended",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Lying on one side, body lengthwise to the viewer.",
+      "torso": "Spine straight, lower side of the ribs resting on the floor.",
+      "head": "Crown points along the length of the body; face turns toward the viewer, chin neutral and neck aligned with the side-lying spine, eyes forward.",
+      "arms_hands": "Lower forearm lies forward under the head with its palm flat; upper arm rests along the torso, hand open on the hip.",
+      "legs_feet": "Both legs extend straight in one line, ankles stacked and both feet relaxed.",
+      "balance": "Weight along the lower shoulder, ribs, hip, and outer leg."
+    },
+    {
+      "id": "shoot_tucked_jump",
+      "name": "Tucked-knee jump",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Airborne with the chest facing the viewer.",
+      "torso": "Spine curled slightly forward over the lifted thighs.",
+      "head": "Head level enough to look toward the viewer.",
+      "arms_hands": "Both elbows bend outward beside the ribs, open hands hovering near the knees with fingers spread.",
+      "legs_feet": "Both knees draw up toward the chest, lower legs folded beneath them, both feet clear of the floor.",
+      "balance": "Body suspended around the tucked hips."
+    },
+    {
+      "id": "shoot_floor_cross_legged",
+      "name": "Cross-legged floor sit, hands at ankles",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Seated on the floor facing the viewer.",
+      "torso": "Spine upright, chest centered above the crossed legs.",
+      "head": "Head tilted slightly to one side, eyes toward the viewer.",
+      "arms_hands": "Both arms angle down between the knees, hands resting open around the opposite ankles.",
+      "legs_feet": "Both knees bend outward, shins crossed in front, each foot tucked beneath the opposite calf.",
+      "balance": "Weight centered on the seat, knees relaxed outward."
+    },
+    {
+      "id": "shoot_back_hands_nape",
+      "name": "Back view, hands at nape",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing with the back square to the viewer.",
+      "torso": "Spine upright, shoulder blades drawn slightly together.",
+      "head": "Head facing away, chin level above the neck.",
+      "arms_hands": "Both elbows point outward, fingers of both hands interlaced at the back of the neck.",
+      "legs_feet": "Both legs straight but relaxed, feet shoulder-width apart with heels flat.",
+      "balance": "Weight shared evenly between both feet."
+    }
+  ]
+}

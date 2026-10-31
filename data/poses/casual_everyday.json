@@ -1,0 +1,94 @@
+{
+  "id": "casual_everyday",
+  "name": "Casual everyday",
+  "poses": [
+    {
+      "id": "casual_relaxed_weight_shift",
+      "name": "Relaxed standing, weight on one leg",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, body three-quarter to the viewer.",
+      "torso": "Spine side-bent slightly, hip of the weighted leg higher.",
+      "head": "Head level, gaze at the viewer.",
+      "arms_hands": "Both arms hanging loosely at the sides, hands open.",
+      "legs_feet": "Weighted leg straight; other knee relaxed and bent slightly, foot resting flat a little forward.",
+      "balance": "Weight mostly on the straight leg."
+    },
+    {
+      "id": "casual_thumbs_hooked_front",
+      "name": "Standing, hands tucked at the front hips",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, body square to the viewer.",
+      "torso": "Spine neutral, shoulders slightly hunched.",
+      "head": "Head tilted, gaze at the viewer.",
+      "arms_hands": "Hands tucked flat against the front of the hips, fingers pointing down, thumbs hooked forward, elbows bent out slightly.",
+      "legs_feet": "Feet hip-width apart, knees soft.",
+      "balance": "Weight even."
+    },
+    {
+      "id": "casual_wall_shoulder_lean",
+      "name": "Leaning a shoulder on a wall",
+      "framing": "full_body",
+      "props": [
+        "wall"
+      ],
+      "orientation": "Leaning sideways against a wall, body three-quarter to the viewer.",
+      "torso": "Spine side-bent toward the wall, near shoulder resting on it.",
+      "head": "Head upright, gaze at the viewer.",
+      "arms_hands": "Arms crossed loosely across the chest.",
+      "legs_feet": "Feet a step away from the wall, outer ankle crossed over the inner one.",
+      "balance": "Weight shared by the inner foot and the wall."
+    },
+    {
+      "id": "casual_walking",
+      "name": "Natural walking, mid-stride",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Walking, side-on to the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head level, gaze ahead.",
+      "arms_hands": "Arms swinging gently opposite to the legs.",
+      "legs_feet": "Front heel landing, rear heel lifting.",
+      "balance": "Weight moving forward."
+    },
+    {
+      "id": "casual_shading_eyes",
+      "name": "Shading the eyes, looking into the distance",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, three-quarter to the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head raised slightly, eyes squinting into the distance.",
+      "arms_hands": "One hand flat above the brow, palm down, fingers together; other arm relaxed.",
+      "legs_feet": "Feet apart, weight shifted forward.",
+      "balance": "Weight on the front foot."
+    },
+    {
+      "id": "casual_overhead_stretch",
+      "name": "Standing overhead stretch",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, body facing the viewer.",
+      "torso": "Spine extended, torso stretched tall.",
+      "head": "Head tipped back slightly, eyes closed.",
+      "arms_hands": "Arms straight overhead, fingers interlaced, palms turned up.",
+      "legs_feet": "Feet hip-width apart, heels raised slightly.",
+      "balance": "Weight on the balls of the feet."
+    },
+    {
+      "id": "casual_railing_lean",
+      "name": "Leaning on a railing with the forearms",
+      "framing": "full_body",
+      "props": [
+        "railing"
+      ],
+      "orientation": "Leaning forward on a railing, side-on to the viewer.",
+      "torso": "Spine flexed slightly at the hips.",
+      "head": "Head turned toward the view beyond the railing.",
+      "arms_hands": "Forearms resting on the top rail, hands loosely clasped.",
+      "legs_feet": "Feet apart, one ankle crossed behind the other on the toes.",
+      "balance": "Weight on the forearms and standing foot."
+    }
+  ]
+}

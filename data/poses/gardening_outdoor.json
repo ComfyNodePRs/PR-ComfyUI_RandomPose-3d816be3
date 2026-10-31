@@ -1,0 +1,289 @@
+{
+  "id": "gardening_outdoor",
+  "name": "Gardening and outdoor work",
+  "group": "work",
+  "poses": [
+    {
+      "id": "gard_weeding",
+      "name": "Weeding on the knees",
+      "framing": "full_body",
+      "props": [
+        "weed"
+      ],
+      "orientation": "Kneeling, side-on to the viewer.",
+      "torso": "Spine flexed forward.",
+      "head": "Head down.",
+      "arms_hands": "One hand gripping a weed at the base pulling up; other hand flat on the ground.",
+      "legs_feet": "Both knees down.",
+      "balance": "Weight on the knees and hand."
+    },
+    {
+      "id": "gard_secateurs",
+      "name": "Pruning with secateurs at eye level",
+      "framing": "upper_body",
+      "props": [
+        "secateurs",
+        "branch"
+      ],
+      "orientation": "Facing a shrub.",
+      "torso": "Spine neutral.",
+      "head": "Eyes on the stem.",
+      "arms_hands": "Secateurs squeezed in one hand; other hand holding the branch.",
+      "legs_feet": "",
+      "balance": "Shoulders level."
+    },
+    {
+      "id": "gard_hedge_trim",
+      "name": "Hedge trimming, arms extended",
+      "framing": "full_body",
+      "props": [
+        "hedge trimmer"
+      ],
+      "orientation": "Standing.",
+      "torso": "Spine neutral.",
+      "head": "Eyes on the hedge.",
+      "arms_hands": "Both arms extended holding the trimmer level.",
+      "legs_feet": "Feet apart.",
+      "balance": "Weight even."
+    },
+    {
+      "id": "gard_hose",
+      "name": "Watering with a hose, thumb over the nozzle",
+      "framing": "upper_body",
+      "props": [
+        "garden hose"
+      ],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Eyes on the spray.",
+      "arms_hands": "Hose end held, thumb pressed over the opening.",
+      "legs_feet": "",
+      "balance": "Shoulders relaxed."
+    },
+    {
+      "id": "gard_harvest_ladder",
+      "name": "Picking fruit overhead from a ladder",
+      "framing": "full_body",
+      "props": [
+        "ladder"
+      ],
+      "orientation": "Standing on a ladder.",
+      "torso": "Spine extended.",
+      "head": "Head up.",
+      "arms_hands": "One arm reaching overhead; other hand on the ladder.",
+      "legs_feet": "Feet on a rung.",
+      "balance": "Weight on the feet."
+    },
+    {
+      "id": "gard_sack_shoulder",
+      "name": "Carrying a sack over the shoulder",
+      "framing": "full_body",
+      "props": [
+        "sack"
+      ],
+      "orientation": "Walking.",
+      "torso": "Spine flexed slightly.",
+      "head": "Head turned away from the sack.",
+      "arms_hands": "Sack on one shoulder, hand gripping its neck.",
+      "legs_feet": "Mid-stride.",
+      "balance": "Weight forward."
+    },
+    {
+      "id": "gard_axe_top",
+      "name": "Splitting firewood, axe at the top",
+      "framing": "full_body",
+      "props": [
+        "axe",
+        "chopping block"
+      ],
+      "orientation": "Standing.",
+      "torso": "Spine extended.",
+      "head": "Eyes on the log.",
+      "arms_hands": "Axe raised overhead, both hands near the end.",
+      "legs_feet": "Feet apart, knees soft.",
+      "balance": "Weight even."
+    },
+    {
+      "id": "gard_axe_impact",
+      "name": "Splitting firewood, axe at impact",
+      "framing": "full_body",
+      "props": [
+        "axe",
+        "chopping block",
+        "log"
+      ],
+      "orientation": "Standing.",
+      "torso": "Spine flexed, hinged at the hips.",
+      "head": "Eyes on the log.",
+      "arms_hands": "Arms extended down, hands together at the handle end.",
+      "legs_feet": "Knees bent.",
+      "balance": "Weight even."
+    },
+    {
+      "id": "gard_stack_logs",
+      "name": "Stacking logs",
+      "framing": "full_body",
+      "props": [
+        "logs"
+      ],
+      "orientation": "Squatting, back neutral.",
+      "torso": "Spine neutral.",
+      "head": "Head forward.",
+      "arms_hands": "Log held in both hands at the chest.",
+      "legs_feet": "Knees bent.",
+      "balance": "Weight on the heels."
+    },
+    {
+      "id": "gard_chainsaw",
+      "name": "Chainsaw cutting stance",
+      "framing": "full_body",
+      "props": [
+        "chainsaw"
+      ],
+      "orientation": "Standing.",
+      "torso": "Spine neutral.",
+      "head": "Eyes on the cut.",
+      "arms_hands": "Left hand on the front handle, right hand on the rear handle.",
+      "legs_feet": "Feet wide, knees bent.",
+      "balance": "Weight even."
+    },
+    {
+      "id": "gard_shovel_snow",
+      "name": "Shoveling snow, lift",
+      "framing": "full_body",
+      "props": [
+        "snow shovel"
+      ],
+      "orientation": "Squatting, back neutral.",
+      "torso": "Spine neutral.",
+      "head": "Head forward.",
+      "arms_hands": "Hands apart on the shaft, blade loaded.",
+      "legs_feet": "Knees bent.",
+      "balance": "Weight on the legs."
+    },
+    {
+      "id": "gard_post_driver",
+      "name": "Fence post driver overhead",
+      "framing": "full_body",
+      "props": [
+        "post driver"
+      ],
+      "orientation": "Standing.",
+      "torso": "Spine extended.",
+      "head": "Head up.",
+      "arms_hands": "Driver raised overhead in both hands.",
+      "legs_feet": "Feet wide.",
+      "balance": "Weight even."
+    },
+    {
+      "id": "gard_hay_lift",
+      "name": "Hay bale lift, knees bent",
+      "framing": "full_body",
+      "props": [
+        "hay bale"
+      ],
+      "orientation": "Squatting.",
+      "torso": "Spine neutral.",
+      "head": "Head forward.",
+      "arms_hands": "Hands gripping the twine.",
+      "legs_feet": "Knees bent.",
+      "balance": "Weight on the legs."
+    },
+    {
+      "id": "gard_milking_stool",
+      "name": "Milking stool crouch",
+      "framing": "full_body",
+      "props": [
+        "milking stool"
+      ],
+      "orientation": "Seated low.",
+      "torso": "Spine flexed forward.",
+      "head": "Head forward.",
+      "arms_hands": "Hands forward.",
+      "legs_feet": "Knees apart.",
+      "balance": "Weight on the stool."
+    },
+    {
+      "id": "trade_dig",
+      "name": "Gardening, digging",
+      "framing": "full_body",
+      "props": [
+        "spade"
+      ],
+      "orientation": "Standing.",
+      "torso": "Spine flexed.",
+      "head": "Head down.",
+      "arms_hands": "Hands on the spade handle.",
+      "legs_feet": "One foot on the blade.",
+      "balance": "Weight on the blade."
+    },
+    {
+      "id": "trade_planting",
+      "name": "Gardening, kneeling planting",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Kneeling.",
+      "torso": "Spine flexed.",
+      "head": "Head down.",
+      "arms_hands": "Both hands pressing soil around a seedling at ground level, thumbs together.",
+      "legs_feet": "Knees down.",
+      "balance": "Weight forward."
+    },
+    {
+      "id": "trade_wheelbarrow",
+      "name": "Pushing a wheelbarrow",
+      "framing": "full_body",
+      "props": [
+        "wheelbarrow"
+      ],
+      "orientation": "Walking.",
+      "torso": "Spine neutral, inclined forward about fifteen degrees, back flat.",
+      "head": "Head up.",
+      "arms_hands": "Arms straight down, hands gripping both wheelbarrow handles at hip height, knuckles forward.",
+      "legs_feet": "Mid-stride.",
+      "balance": "Weight forward."
+    },
+    {
+      "id": "chore_rake",
+      "name": "Raking leaves",
+      "framing": "full_body",
+      "props": [
+        "rake"
+      ],
+      "orientation": "Standing.",
+      "torso": "Spine flexed.",
+      "head": "Head down.",
+      "arms_hands": "Hands apart on the rake handle.",
+      "legs_feet": "Feet apart.",
+      "balance": "Weight even."
+    },
+    {
+      "id": "chore_mow",
+      "name": "Pushing a lawn mower",
+      "framing": "full_body",
+      "props": [
+        "lawn mower"
+      ],
+      "orientation": "Walking.",
+      "torso": "Spine flexed forward.",
+      "head": "Head forward.",
+      "arms_hands": "Both hands gripping a horizontal mower bar at waist height, elbows slightly bent, pushing.",
+      "legs_feet": "Long walking stride behind the mower, rear foot pushing off.",
+      "balance": "Weight forward."
+    },
+    {
+      "id": "occ_farmer_bale",
+      "name": "Carrying a hay bale",
+      "framing": "full_body",
+      "props": [
+        "hay bale"
+      ],
+      "orientation": "Walking.",
+      "torso": "Spine extended.",
+      "head": "Head forward.",
+      "arms_hands": "Bale held at the chest.",
+      "legs_feet": "Mid-stride.",
+      "balance": "Weight back."
+    }
+  ]
+}

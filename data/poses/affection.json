@@ -1,0 +1,202 @@
+{
+  "id": "affection",
+  "name": "Affection: solo kissing and hugging",
+  "poses": [
+    {
+      "id": "aff_blow_kiss",
+      "name": "Blowing a kiss from the palm",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head tilted forward, lips puckered.",
+      "arms_hands": "One hand flat in front of the lips, palm up, fingers together; other arm relaxed.",
+      "legs_feet": "",
+      "balance": "Shoulders level."
+    },
+    {
+      "id": "aff_kiss_fingertips",
+      "name": "Kissing the fingertips",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head tilted, eyes closed, lips pressed to the fingertips.",
+      "arms_hands": "One hand at the lips, all fingertips pinched together with the thumb, wrist bent.",
+      "legs_feet": "",
+      "balance": "Shoulders level."
+    },
+    {
+      "id": "aff_pucker_lean_in",
+      "name": "Puckered lips, leaning in",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer, leaning forward.",
+      "torso": "Spine flexed slightly forward.",
+      "head": "Head pushed forward, eyes closed, lips puckered.",
+      "arms_hands": "Hands clasped behind the back.",
+      "legs_feet": "",
+      "balance": "Weight forward."
+    },
+    {
+      "id": "aff_kiss_trophy",
+      "name": "Kissing a trophy",
+      "framing": "upper_body",
+      "props": [
+        "trophy"
+      ],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head tilted, lips pressed to the trophy, eyes closed.",
+      "arms_hands": "Trophy held at face height in both hands, one at the base and one at a handle.",
+      "legs_feet": "",
+      "balance": "Shoulders raised."
+    },
+    {
+      "id": "aff_kiss_ring_hand",
+      "name": "Kissing a ring on the hand",
+      "framing": "upper_body",
+      "props": [
+        "ring"
+      ],
+      "orientation": "Three-quarter to the viewer.",
+      "torso": "Spine flexed slightly.",
+      "head": "Head bowed, lips to the back of the hand.",
+      "arms_hands": "One hand raised to the lips, back of the hand toward the face, fingers relaxed; other hand supporting the wrist.",
+      "legs_feet": "",
+      "balance": "Shoulders soft."
+    },
+    {
+      "id": "aff_air_kiss_side",
+      "name": "Air kiss to the side",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Three-quarter to the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head turned to one side, lips puckered, cheek forward.",
+      "arms_hands": "Hands relaxed at the sides.",
+      "legs_feet": "",
+      "balance": "Shoulders level."
+    },
+    {
+      "id": "aff_kiss_pet",
+      "name": "Kissing a pet held in the arms",
+      "framing": "upper_body",
+      "props": [
+        "small dog"
+      ],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head tilted, lips pressed to the top of the pet's head, eyes closed.",
+      "arms_hands": "Pet cradled against the chest, one arm under its body, other hand on its back.",
+      "legs_feet": "",
+      "balance": "Shoulders soft."
+    },
+    {
+      "id": "aff_kiss_letter",
+      "name": "Kissing a letter",
+      "framing": "upper_body",
+      "props": [
+        "letter"
+      ],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head bowed, lips on the paper, eyes closed.",
+      "arms_hands": "Letter held in both hands at the lips, fingers on the edges.",
+      "legs_feet": "",
+      "balance": "Shoulders soft."
+    },
+    {
+      "id": "aff_self_hug",
+      "name": "Hugging oneself",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine flexed slightly, shoulders rounded.",
+      "head": "Head tilted, eyes closed.",
+      "arms_hands": "Arms crossed and wrapped around the torso, hands holding the opposite upper arms.",
+      "legs_feet": "",
+      "balance": "Shoulders drawn in."
+    },
+    {
+      "id": "aff_arms_open_hug",
+      "name": "Arms open wide, ready for a hug",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, facing the viewer.",
+      "torso": "Spine extended, chest open.",
+      "head": "Head tilted, smile.",
+      "arms_hands": "Arms spread wide to the sides at chest height, palms forward.",
+      "legs_feet": "Feet apart, stepping forward.",
+      "balance": "Weight forward."
+    },
+    {
+      "id": "aff_hug_pillow",
+      "name": "Lying down hugging a pillow",
+      "framing": "full_body",
+      "props": [
+        "pillow"
+      ],
+      "orientation": "Lying on one side, front facing the viewer.",
+      "torso": "Spine flexed slightly.",
+      "head": "Crown points toward the pillow; face turns toward the viewer, cheek on the pillow; chin slightly tucked; neck follows the side-lying spine.",
+      "arms_hands": "Both arms wrapped around a pillow held against the chest.",
+      "legs_feet": "Knees bent, upper knee over the pillow.",
+      "balance": "Weight on the lower side."
+    },
+    {
+      "id": "aff_hug_pet",
+      "name": "Hugging a large dog",
+      "framing": "full_body",
+      "props": [
+        "large dog"
+      ],
+      "orientation": "Kneeling, three-quarter to the viewer.",
+      "torso": "Spine flexed, leaning into the dog.",
+      "head": "Cheek pressed against the dog's neck.",
+      "arms_hands": "Both arms wrapped around the dog's neck.",
+      "legs_feet": "Both knees on the ground.",
+      "balance": "Weight leaning into the dog."
+    },
+    {
+      "id": "aff_hug_tree",
+      "name": "Hugging a tree trunk",
+      "framing": "full_body",
+      "props": [
+        "tree trunk"
+      ],
+      "orientation": "Standing against a tree, side-on to the viewer.",
+      "torso": "Spine neutral, chest pressed to the trunk.",
+      "head": "Cheek on the bark, eyes closed.",
+      "arms_hands": "Both arms wrapped around the trunk.",
+      "legs_feet": "Feet close to the base.",
+      "balance": "Weight leaning into the tree."
+    },
+    {
+      "id": "aff_hug_plush",
+      "name": "Hugging a plush toy",
+      "framing": "upper_body",
+      "props": [
+        "plush toy"
+      ],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine flexed slightly.",
+      "head": "Chin resting on the top of the plush toy.",
+      "arms_hands": "Both arms wrapped around the toy, squeezing it to the chest.",
+      "legs_feet": "",
+      "balance": "Shoulders raised."
+    },
+    {
+      "id": "aff_embrace_implied",
+      "name": "Embracing an implied person",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Three-quarter to the viewer.",
+      "torso": "Spine neutral, chest open.",
+      "head": "Head turned to one side and tilted down, cheek resting as if on a shoulder.",
+      "arms_hands": "Arms raised to shoulder height and rounded forward, hands curved as if around a back.",
+      "legs_feet": "",
+      "balance": "Weight forward."
+    }
+  ]
+}

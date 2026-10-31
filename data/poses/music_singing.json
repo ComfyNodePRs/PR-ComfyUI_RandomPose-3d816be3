@@ -1,0 +1,164 @@
+{
+  "id": "music_singing",
+  "name": "Music: singing",
+  "group": "music",
+  "poses": [
+    {
+      "id": "sing_mic_two_hand",
+      "name": "Handheld mic, two hands, eyes closed",
+      "framing": "upper_body",
+      "props": [
+        "microphone"
+      ],
+      "orientation": "Facing three-quarter to the viewer.",
+      "torso": "Spine neutral with a small forward hinge from the hips.",
+      "head": "Head follows the spine, eyes closed and mouth close to the microphone.",
+      "arms_hands": "One hand wraps the microphone barrel with thumb opposite four curled fingers, wrist straight; other hand cups below it with fingers around the first hand and thumb across the barrel, elbows bent near ninety degrees.",
+      "legs_feet": "",
+      "balance": "Shoulders low, elbows held away from the chest."
+    },
+    {
+      "id": "sing_mic_stand_tilt",
+      "name": "Gripping a tilted mic stand",
+      "framing": "full_body",
+      "props": [
+        "microphone stand"
+      ],
+      "orientation": "Standing three-quarter to the viewer, microphone stand leaning toward the body.",
+      "torso": "Spine neutral, torso leaning back slightly from the hips.",
+      "head": "Head follows the spine, mouth near the top of the stand.",
+      "arms_hands": "Leading hand wraps the stand below the microphone with thumb opposed to four fingers; other hand grips lower on the shaft, both wrists straight and elbows bent.",
+      "legs_feet": "Lead foot forward, rear foot a broad step back, both knees softly bent and soles flat.",
+      "balance": "Weight mainly on the rear foot; both feet counter the tilted stand."
+    },
+    {
+      "id": "sing_belting",
+      "name": "Belting, chest open",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral, ribs free to expand without a back arch.",
+      "head": "Head balanced above the spine, jaw open and chin level.",
+      "arms_hands": "Both arms open about forty-five degrees from the ribs, elbows softly bent, palms forward and fingers relaxed.",
+      "legs_feet": "",
+      "balance": "Shoulders low and level."
+    },
+    {
+      "id": "sing_choir",
+      "name": "Choir stance",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing facing the viewer.",
+      "torso": "Spine neutral, ribs stacked over the pelvis.",
+      "head": "Head balanced over the spine, chin level and mouth open.",
+      "arms_hands": "Both elbows loose at the sides, hands gently clasped below the waist with fingers interlaced and wrists straight.",
+      "legs_feet": "Feet hip-width apart, knees unlocked about ten degrees, both soles flat.",
+      "balance": "Weight shared through both mid-feet."
+    },
+    {
+      "id": "sing_opera",
+      "name": "Opera, arms spread",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing three-quarter to the viewer.",
+      "torso": "Spine neutral, chest lifted without arching the lower back.",
+      "head": "Head follows the spine, chin level and mouth open.",
+      "arms_hands": "Both arms open forward and outward at chest height, elbows bent about twenty degrees, palms up, fingers gently separated and curved.",
+      "legs_feet": "Lead foot half a step forward, knees soft and both soles flat.",
+      "balance": "Weight shared between the feet."
+    },
+    {
+      "id": "sing_rap",
+      "name": "Rapper gesturing",
+      "framing": "upper_body",
+      "props": [
+        "microphone"
+      ],
+      "orientation": "Facing three-quarter to the viewer.",
+      "torso": "Spine neutral, small forward hinge at the hips.",
+      "head": "Head follows the spine, mouth near the microphone.",
+      "arms_hands": "One hand wraps the microphone barrel, thumb opposite four curled fingers, wrist straight and elbow bent; free elbow bends about ninety degrees, palm forward, index extended toward the viewer while thumb and other fingers curl.",
+      "legs_feet": "",
+      "balance": "Shoulders low, free arm reaching without twisting the neck."
+    },
+    {
+      "id": "sing_stool",
+      "name": "Singing seated on a stool",
+      "framing": "full_body",
+      "props": [
+        "stool",
+        "microphone stand"
+      ],
+      "orientation": "Seated three-quarter to the viewer on the stool beside the microphone stand.",
+      "torso": "Spine neutral with a small hinge toward the microphone stand.",
+      "head": "Head follows the spine, mouth near the top of the stand.",
+      "arms_hands": "One hand rests palm down on a thigh, fingers separated; other loosely grips the stand below its top, thumb opposing four curled fingers, wrist straight.",
+      "legs_feet": "One knee bent about ninety degrees with foot on a stool rung, other leg lowered with foot flat.",
+      "balance": "Pelvis bears weight on the stool; grounded foot steadies the body."
+    },
+    {
+      "id": "sing_crooner",
+      "name": "Crooner lean",
+      "framing": "full_body",
+      "props": [
+        "microphone stand"
+      ],
+      "orientation": "Standing three-quarter to the viewer beside the microphone stand.",
+      "torso": "Spine neutral with a slight side lean from the hips.",
+      "head": "Head tilts gently with the spine, mouth near the top of the stand.",
+      "arms_hands": "Near hand wraps the stand at chest height, thumb opposed to four curled fingers; far arm hangs with open fingers and neutral wrist.",
+      "legs_feet": "Feet a little apart, near knee bent slightly, far leg straight, both soles flat.",
+      "balance": "Most weight stays on the far foot; hand steadies but does not bear body weight."
+    },
+    {
+      "id": "sing_acappella",
+      "name": "A cappella, hand on chest",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral, ribs stacked over the pelvis.",
+      "head": "Head balanced above the spine, chin level and mouth open.",
+      "arms_hands": "One palm rests flat against the upper chest with fingers spread and wrist neutral; opposite arm hangs loose, elbow soft and hand open.",
+      "legs_feet": "",
+      "balance": "Shoulders low and level."
+    },
+    {
+      "id": "sing_cupped_ear",
+      "name": "Hand cupped over one ear",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing three-quarter to the viewer.",
+      "torso": "Spine neutral, chest lifted without arching.",
+      "head": "Head tipped slightly toward the raised hand, neck long, mouth open.",
+      "arms_hands": "One elbow bent about ninety degrees, palm cupped behind the ear without pressing it, thumb below and four fingers curved above; other arm hangs loose with open hand.",
+      "legs_feet": "",
+      "balance": "Shoulders relaxed, raised elbow below shoulder height."
+    },
+    {
+      "id": "sing_pointing_up_high_note",
+      "name": "High note, pointing up",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing three-quarter to the viewer.",
+      "torso": "Spine neutral, chest open without a lower-back arch.",
+      "head": "Head follows the spine, chin lifted only slightly, mouth open.",
+      "arms_hands": "One arm raised diagonally, elbow nearly straight, index finger extended up, middle, ring and little fingers curled under the thumb; other arm hangs at the side, palm open.",
+      "legs_feet": "",
+      "balance": "Shoulders down, raised arm supported without twisting the torso."
+    },
+    {
+      "id": "sing_kneeling_ballad",
+      "name": "Kneeling ballad",
+      "framing": "full_body",
+      "props": [
+        "microphone"
+      ],
+      "orientation": "Kneeling three-quarter to the viewer on one knee.",
+      "torso": "Spine neutral with a small forward hip hinge.",
+      "head": "Head tips down with the spine, mouth near the microphone.",
+      "arms_hands": "One elbow bent about ninety degrees, hand wrapped around the microphone barrel, thumb opposite four curled fingers, wrist straight; free palm rests on the raised thigh, fingers spread.",
+      "legs_feet": "Rear knee and shin contact the ground, rear toes tucked; front knee near ninety degrees above a flat foot.",
+      "balance": "Weight shared between rear knee and front foot."
+    }
+  ]
+}

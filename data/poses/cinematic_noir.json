@@ -1,0 +1,144 @@
+{
+  "id": "cinematic_noir",
+  "name": "Cinematic: noir",
+  "group": "cinematic",
+  "poses": [
+    {
+      "id": "noir_doorway_shadow",
+      "name": "Leaning in a doorway shadow",
+      "framing": "full_body",
+      "props": [
+        "doorway"
+      ],
+      "orientation": "Leaning.",
+      "torso": "Spine neutral.",
+      "head": "Chin tucked, shoulders hunched; neck follows the spinal curve.",
+      "arms_hands": "Forearms cross at chest height, hands tucked under the opposite upper arms, elbows bent.",
+      "legs_feet": "Ankles cross loosely, front toe down and rear foot flat.",
+      "balance": "Rear foot bears weight; one shoulder touches the doorway edge."
+    },
+    {
+      "id": "noir_lamp_post",
+      "name": "Under a lamp post",
+      "framing": "full_body",
+      "props": [
+        "lamp post"
+      ],
+      "orientation": "Leaning.",
+      "torso": "Spine neutral.",
+      "head": "Head down; neck follows the spinal curve.",
+      "arms_hands": "Both hands rest open at the front of the hips, elbows bent slightly.",
+      "legs_feet": "Ankles cross, one foot flat and the other resting on its toe.",
+      "balance": "Flat foot and a shoulder against the lamp post share weight."
+    },
+    {
+      "id": "noir_lighting_up",
+      "name": "Cupping a match",
+      "framing": "upper_body",
+      "props": [
+        "match"
+      ],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine flexed.",
+      "head": "Head down; neck follows the spinal curve.",
+      "arms_hands": "One hand pinches the match between thumb and index finger, other fingers curled; other palm cups around it, fingers together, wrists near the mouth.",
+      "legs_feet": "",
+      "balance": "Shoulders round forward around the hands."
+    },
+    {
+      "id": "noir_desk_feet_up",
+      "name": "Detective, feet on the desk",
+      "framing": "full_body",
+      "props": [
+        "desk",
+        "chair"
+      ],
+      "orientation": "Reclined.",
+      "torso": "Spine neutral against the chair back, chest reclined.",
+      "head": "Head down; neck follows the spinal curve.",
+      "arms_hands": "Forearms fold across the chest, hands tucked at opposite elbows.",
+      "legs_feet": "Hips remain on the chair; both knees bend about 20 degrees, heels rest on the desk edge.",
+      "balance": "Chair seat supports the pelvis; desk supports both heels."
+    },
+    {
+      "id": "noir_blinds",
+      "name": "Peering through blinds",
+      "framing": "upper_body",
+      "props": [
+        "window blinds"
+      ],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Eyes through the slats; neck follows the spinal curve.",
+      "arms_hands": "Near index and middle fingertips lift one blind slat while thumb braces below; far hand holds the adjacent slat, wrists flexed.",
+      "legs_feet": "",
+      "balance": "Shoulders lean slightly toward the window blinds without loading the fingers."
+    },
+    {
+      "id": "noir_walking_hunched",
+      "name": "Walking hunched in rain",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Walking with a compact, forward-leaning silhouette.",
+      "torso": "Spine flexed.",
+      "head": "Chin tucked; neck follows the spinal curve.",
+      "arms_hands": "Hands hang near the front hips, fingers loosely curled, elbows close to the ribs.",
+      "legs_feet": "Lead foot plants flat; rear heel rises, knees bent about 15 degrees.",
+      "balance": "Weight travels over the lead foot, shoulders ahead of the hips."
+    },
+    {
+      "id": "noir_over_shoulder",
+      "name": "Glancing over the shoulder",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Turned away.",
+      "torso": "Spine rotated.",
+      "head": "Head turned; neck follows the spinal curve.",
+      "arms_hands": "Near arm hangs at the side, far hand touches the opposite elbow across the waist.",
+      "legs_feet": "",
+      "balance": "Shoulders rotate about 30 degrees beneath the further head turn."
+    },
+    {
+      "id": "noir_phone_booth",
+      "name": "Phone booth call",
+      "framing": "upper_body",
+      "props": [
+        "phone"
+      ],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head tilted; neck follows the spinal curve.",
+      "arms_hands": "One hand wraps the phone receiver, thumb behind and fingers across its front, wrist neutral; other hand rests at the hip.",
+      "legs_feet": "",
+      "balance": "Shoulders slope toward the receiver without bearing weight on it."
+    },
+    {
+      "id": "noir_femme_doorframe",
+      "name": "Silhouette in a doorframe",
+      "framing": "full_body",
+      "props": [
+        "doorframe"
+      ],
+      "orientation": "Standing.",
+      "torso": "Spine side-bent.",
+      "head": "Head turned; neck follows the spinal curve.",
+      "arms_hands": "Near palm rests against the doorframe above shoulder height, fingers spread, elbow bent; far hand hangs open.",
+      "legs_feet": "Near foot carries weight flat; far knee bends and its toe touches behind.",
+      "balance": "Near foot bears most weight; doorframe hand steadies the side bend."
+    },
+    {
+      "id": "noir_bar_stool",
+      "name": "Bar stool brooding",
+      "framing": "full_body",
+      "props": [
+        "bar stool"
+      ],
+      "orientation": "Seated.",
+      "torso": "Spine flexed.",
+      "head": "Head down; neck follows the spinal curve.",
+      "arms_hands": "Both forearms rest in front at waist height, elbows bent; hands loosely clasped.",
+      "legs_feet": "Hips on the bar stool; one foot on the rung with knee bent 90 degrees, other foot rests lower.",
+      "balance": "Seat bears most weight; rung supports the raised foot."
+    }
+  ]
+}

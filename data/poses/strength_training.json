@@ -1,0 +1,438 @@
+{
+  "id": "strength_training",
+  "name": "Strength training",
+  "poses": [
+    {
+      "id": "gym_back_squat_bottom",
+      "name": "Barbell back squat, bottom position",
+      "framing": "full_body",
+      "props": [
+        "barbell"
+      ],
+      "orientation": "Squatting, body side-on to the viewer.",
+      "torso": "Spine neutral; torso inclined forward about forty-five degrees, back straight, chest up.",
+      "head": "Head neutral in line with the spine, gaze forward and slightly down.",
+      "arms_hands": "Barbell resting across the upper back; hands gripping it just outside the shoulders, elbows pointing down and back.",
+      "legs_feet": "Feet slightly wider than shoulders, toes out; hips below knee level, knees tracking over the toes, heels flat.",
+      "balance": "Weight centered over mid-foot."
+    },
+    {
+      "id": "gym_deadlift_start",
+      "name": "Conventional deadlift, start position",
+      "framing": "full_body",
+      "props": [
+        "barbell"
+      ],
+      "orientation": "Bent over a barbell, body side-on to the viewer.",
+      "torso": "Spine neutral; back flat, torso angled about forty-five degrees, shoulders just in front of the bar.",
+      "head": "Head neutral, gaze at the floor a short way ahead.",
+      "arms_hands": "Arms straight and vertical, hands gripping the bar just outside the legs, knuckles forward.",
+      "legs_feet": "Feet hip-width apart under the bar, shins touching it, knees bent, hips above the knees.",
+      "balance": "Weight over mid-foot."
+    },
+    {
+      "id": "gym_bench_press_bottom",
+      "name": "Bench press, bar at the chest",
+      "framing": "full_body",
+      "props": [
+        "barbell",
+        "flat bench"
+      ],
+      "orientation": "Lying on the back on a flat bench, body side-on to the viewer.",
+      "torso": "Spine extended; upper back on the bench, slight arch in the lower back, chest high.",
+      "head": "Crown points along the bench; face points up in profile, chin tucked and neck aligned, eyes on the bar.",
+      "arms_hands": "Bar touching the lower chest; hands gripping it wider than the shoulders, fingers wrapped and thumbs opposed, forearms vertical, elbows angled out about forty-five degrees.",
+      "legs_feet": "Feet flat on the floor either side of the bench, knees bent at ninety degrees.",
+      "balance": "Weight on the upper back and feet."
+    },
+    {
+      "id": "gym_overhead_press_lockout",
+      "name": "Standing overhead press, lockout",
+      "framing": "full_body",
+      "props": [
+        "barbell"
+      ],
+      "orientation": "Standing, body side-on to the viewer.",
+      "torso": "Spine neutral; torso upright, core braced.",
+      "head": "Head pushed slightly forward through the arms, gaze ahead.",
+      "arms_hands": "Arms locked straight overhead holding the barbell, bar directly above the shoulders and mid-foot.",
+      "legs_feet": "Feet hip-width apart, knees straight.",
+      "balance": "Weight even over mid-foot."
+    },
+    {
+      "id": "gym_forward_lunge_bottom",
+      "name": "Forward lunge, bottom position",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Lunging, body side-on to the viewer.",
+      "torso": "Spine neutral; torso upright over the hips.",
+      "head": "Head level, gaze forward.",
+      "arms_hands": "Arms straight down at the sides, hands relaxed.",
+      "legs_feet": "Front knee bent at ninety degrees over the ankle; back knee just above the floor, back heel raised.",
+      "balance": "Weight split between both feet."
+    },
+    {
+      "id": "gym_high_plank",
+      "name": "High plank",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Face down, body side-on to the viewer, straight line from head to heels.",
+      "torso": "Spine neutral; torso rigid, hips level with the shoulders.",
+      "head": "Crown points forward along the straight body; face angles down in profile to the viewer, chin slightly tucked and neck aligned with the spine.",
+      "arms_hands": "Arms straight, hands flat under the shoulders.",
+      "legs_feet": "Legs straight, feet hip-width apart, toes tucked under.",
+      "balance": "Weight on the hands and toes."
+    },
+    {
+      "id": "gym_pull_up_top",
+      "name": "Pull-up, top position",
+      "framing": "full_body",
+      "props": [
+        "pull-up bar"
+      ],
+      "orientation": "Hanging from a bar, body facing the viewer.",
+      "torso": "Spine extended; torso vertical, chest lifted to the bar.",
+      "head": "Crown points up above the bar; face points toward the viewer, chin just above the bar and neck aligned with the lifted spine.",
+      "arms_hands": "Hands gripping the bar overhand slightly wider than the shoulders, fingers wrapped and thumbs opposed; elbows bent fully and pulled down to the sides.",
+      "legs_feet": "Legs hanging straight, ankles crossed behind.",
+      "balance": "Full weight hanging from the hands."
+    },
+    {
+      "id": "gym_bicep_curl_top",
+      "name": "Dumbbell bicep curl, top",
+      "framing": "full_body",
+      "props": [
+        "dumbbells"
+      ],
+      "orientation": "Standing, body facing the viewer.",
+      "torso": "Spine neutral; torso upright, shoulders back.",
+      "head": "Head level, gaze forward.",
+      "arms_hands": "Upper arms pinned to the sides, elbows fully bent, dumbbells raised to shoulder height, palms facing the shoulders.",
+      "legs_feet": "Feet hip-width apart, knees soft.",
+      "balance": "Weight even on both feet."
+    },
+    {
+      "id": "gym_kettlebell_swing_top",
+      "name": "Kettlebell swing, top",
+      "framing": "full_body",
+      "props": [
+        "kettlebell"
+      ],
+      "orientation": "Standing tall, body side-on to the viewer.",
+      "torso": "Spine extended; torso upright, hips fully extended.",
+      "head": "Head neutral, gaze forward.",
+      "arms_hands": "Arms straight out in front at chest height, both hands gripping the kettlebell handle.",
+      "legs_feet": "Feet slightly wider than the hips, knees locked.",
+      "balance": "Weight on the whole foot."
+    },
+    {
+      "id": "gym_bent_over_row",
+      "name": "Bent-over barbell row",
+      "framing": "full_body",
+      "props": [
+        "barbell"
+      ],
+      "orientation": "Hinged forward, body side-on to the viewer.",
+      "torso": "Spine neutral; back flat, torso about forty-five degrees from horizontal.",
+      "head": "Head neutral, gaze at the floor ahead.",
+      "arms_hands": "Barbell pulled to the lower ribs, hands overhand, elbows driven back past the torso.",
+      "legs_feet": "Feet hip-width apart, knees softly bent.",
+      "balance": "Weight over mid-foot."
+    },
+    {
+      "id": "gym_push_up_bottom",
+      "name": "Push-up, bottom",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Face down, body side-on to the viewer, straight line from head to heels.",
+      "torso": "Spine neutral; chest just above the floor.",
+      "head": "Crown points forward along the straight body; face angles down in profile to the viewer, chin slightly tucked and neck aligned with the spine.",
+      "arms_hands": "Elbows bent at forty-five degrees from the ribs, hands flat beside the chest.",
+      "legs_feet": "Legs straight, toes tucked under.",
+      "balance": "Weight on the hands and toes."
+    },
+    {
+      "id": "gym_farmers_carry",
+      "name": "Farmer's carry",
+      "framing": "full_body",
+      "props": [
+        "dumbbells"
+      ],
+      "orientation": "Walking toward the viewer.",
+      "torso": "Spine neutral; torso upright, shoulders pulled back and down.",
+      "head": "Head level, gaze forward.",
+      "arms_hands": "Arms straight at the sides, a heavy dumbbell gripped in each hand.",
+      "legs_feet": "Short stride, one foot landing ahead of the other.",
+      "balance": "Weight centered, shoulders level."
+    },
+    {
+      "id": "gym_battle_ropes",
+      "name": "Battle rope waves",
+      "framing": "full_body",
+      "props": [
+        "battle ropes"
+      ],
+      "orientation": "Half squat, body facing the viewer.",
+      "torso": "Spine neutral; torso leaning forward slightly, back flat.",
+      "head": "Head level, gaze at the ropes.",
+      "arms_hands": "One rope end gripped in each hand at hip height, one arm raised and the other lowered mid-wave.",
+      "legs_feet": "Feet wider than shoulders, knees bent.",
+      "balance": "Weight low and centered."
+    },
+    {
+      "id": "gym_hanging_knee_raise",
+      "name": "Hanging knee raise",
+      "framing": "full_body",
+      "props": [
+        "pull-up bar"
+      ],
+      "orientation": "Hanging from a bar, body side-on to the viewer.",
+      "torso": "Spine flexed; torso vertical, pelvis curled up.",
+      "head": "Crown points upward toward the bar; face shows in profile to the viewer, chin neutral and neck aligned with the vertical spine, eyes forward.",
+      "arms_hands": "Arms straight overhead, hands gripping the bar overhand, fingers wrapped and thumbs opposed, wrists straight.",
+      "legs_feet": "Knees raised to hip height, bent at ninety degrees, feet together.",
+      "balance": "Full weight hanging from the hands."
+    },
+    {
+      "id": "st_front_squat_rack",
+      "name": "Front squat, rack position",
+      "framing": "full_body",
+      "props": [
+        "barbell"
+      ],
+      "orientation": "Standing, side-on to the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head neutral, eyes forward.",
+      "arms_hands": "Bar resting on the front of the shoulders, fingertips under the bar, elbows raised high and pointing forward.",
+      "legs_feet": "Feet shoulder-width apart, knees straight.",
+      "balance": "Weight over mid-foot."
+    },
+    {
+      "id": "st_deadlift_lockout",
+      "name": "Deadlift lockout",
+      "framing": "full_body",
+      "props": [
+        "barbell"
+      ],
+      "orientation": "Standing, side-on to the viewer.",
+      "torso": "Spine neutral, hips fully extended.",
+      "head": "Head neutral, eyes forward.",
+      "arms_hands": "Arms straight down, bar against the upper thighs, overhand grip.",
+      "legs_feet": "Feet hip-width apart, knees locked.",
+      "balance": "Weight over mid-foot."
+    },
+    {
+      "id": "st_sumo_deadlift",
+      "name": "Sumo deadlift start",
+      "framing": "full_body",
+      "props": [
+        "barbell"
+      ],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral, torso more upright than conventional.",
+      "head": "Eyes forward and down.",
+      "arms_hands": "Arms straight, hands inside the knees gripping the bar.",
+      "legs_feet": "Feet very wide, toes out, knees pushed out over the toes.",
+      "balance": "Weight over mid-foot."
+    },
+    {
+      "id": "st_rdl",
+      "name": "Romanian deadlift hinge",
+      "framing": "full_body",
+      "props": [
+        "barbell"
+      ],
+      "orientation": "Side-on to the viewer.",
+      "torso": "Spine neutral, hips hinged back, torso near forty-five degrees.",
+      "head": "Head in line with the spine.",
+      "arms_hands": "Arms straight, bar at the knees.",
+      "legs_feet": "Knees softly bent about fifteen degrees, shins vertical.",
+      "balance": "Weight on the heels."
+    },
+    {
+      "id": "st_bench_lockout",
+      "name": "Bench press lockout",
+      "framing": "full_body",
+      "props": [
+        "barbell",
+        "flat bench"
+      ],
+      "orientation": "Lying on a bench, side-on to the viewer.",
+      "torso": "Spine neutral, slight lower-back arch.",
+      "head": "Crown points along the bench away from the torso; face points up in profile to the viewer, chin slightly tucked and neck resting in line with the spine.",
+      "arms_hands": "Arms locked straight, bar above the shoulders.",
+      "legs_feet": "Feet flat on the floor.",
+      "balance": "Weight on the upper back and feet."
+    },
+    {
+      "id": "st_incline_db_press",
+      "name": "Incline dumbbell press",
+      "framing": "full_body",
+      "props": [
+        "dumbbells",
+        "incline bench"
+      ],
+      "orientation": "Reclined on an incline bench.",
+      "torso": "Spine neutral against the bench.",
+      "head": "Crown points up along the incline bench; face angles upward in profile to the viewer, chin slightly tucked and neck resting in line with the spine.",
+      "arms_hands": "Dumbbells pressed up above the chest, arms straight.",
+      "legs_feet": "Feet flat on the floor.",
+      "balance": "Weight on the bench and feet."
+    },
+    {
+      "id": "st_chin_up",
+      "name": "Chin-up top",
+      "framing": "full_body",
+      "props": [
+        "pull-up bar"
+      ],
+      "orientation": "Hanging, facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Crown points up above the bar; face points toward the viewer, chin above the bar and neck aligned with the vertical spine.",
+      "arms_hands": "Underhand grip shoulder-width apart, fingers wrapped around the bar and thumbs opposed, wrists straight, elbows fully bent.",
+      "legs_feet": "Both legs hanging straight below the hips, knees extended, feet together with toes pointed down.",
+      "balance": "Weight on the hands."
+    },
+    {
+      "id": "st_dip_bottom",
+      "name": "Dip bottom",
+      "framing": "full_body",
+      "props": [
+        "parallel bars"
+      ],
+      "orientation": "Supported between bars.",
+      "torso": "Spine flexed slightly forward.",
+      "head": "Crown points upward above the bars; face angles slightly down in three-quarter view to the viewer, chin tucked and neck following the forward-leaning spine.",
+      "arms_hands": "Elbows bent ninety degrees, palms pressing the bars with fingers curled around the handles and wrists straight.",
+      "legs_feet": "Knees bent, ankles crossed.",
+      "balance": "Weight on the hands."
+    },
+    {
+      "id": "st_hammer_curl",
+      "name": "Hammer curl",
+      "framing": "upper_body",
+      "props": [
+        "dumbbells"
+      ],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head level.",
+      "arms_hands": "One dumbbell curled up with a neutral grip, thumb on top; other arm straight.",
+      "legs_feet": "",
+      "balance": "Shoulders level."
+    },
+    {
+      "id": "st_triceps_overhead",
+      "name": "Overhead triceps extension",
+      "framing": "upper_body",
+      "props": [
+        "dumbbell"
+      ],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head forward of the arms.",
+      "arms_hands": "Both hands holding one dumbbell behind the head, elbows pointing up.",
+      "legs_feet": "",
+      "balance": "Shoulders level."
+    },
+    {
+      "id": "st_lateral_raise",
+      "name": "Lateral raise",
+      "framing": "upper_body",
+      "props": [
+        "dumbbells"
+      ],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head level.",
+      "arms_hands": "Arms raised to the sides at shoulder height, elbows slightly bent.",
+      "legs_feet": "",
+      "balance": "Shoulders level."
+    },
+    {
+      "id": "st_turkish_getup",
+      "name": "Turkish get-up mid-phase",
+      "framing": "full_body",
+      "props": [
+        "kettlebell"
+      ],
+      "orientation": "Half kneeling.",
+      "torso": "Spine neutral.",
+      "head": "Eyes on the kettlebell.",
+      "arms_hands": "One arm locked overhead with the kettlebell; other hand on the floor.",
+      "legs_feet": "One knee down, other foot flat.",
+      "balance": "Weight on the hand, knee, and foot."
+    },
+    {
+      "id": "st_clean_catch",
+      "name": "Clean catch, rack position",
+      "framing": "full_body",
+      "props": [
+        "barbell"
+      ],
+      "orientation": "Front squat bottom, side-on to the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Eyes forward.",
+      "arms_hands": "Bar on the front of the shoulders, elbows high.",
+      "legs_feet": "Knees fully bent.",
+      "balance": "Weight on the heels."
+    },
+    {
+      "id": "st_snatch_ohs",
+      "name": "Snatch catch, overhead squat",
+      "framing": "full_body",
+      "props": [
+        "barbell"
+      ],
+      "orientation": "Deep squat, facing the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head forward of the arms.",
+      "arms_hands": "Arms locked overhead, wide grip.",
+      "legs_feet": "Knees fully bent, heels flat.",
+      "balance": "Weight over mid-foot."
+    },
+    {
+      "id": "st_hip_thrust",
+      "name": "Hip thrust top",
+      "framing": "full_body",
+      "props": [
+        "barbell",
+        "flat bench"
+      ],
+      "orientation": "Upper back on a bench, side-on to the viewer.",
+      "torso": "Spine neutral, hips extended.",
+      "head": "Crown points back along the bench; face angles toward the knees in profile to the viewer, chin tucked and neck following the lifted torso.",
+      "arms_hands": "Hands hold the bar over the hips, fingers wrapped and thumbs opposed.",
+      "legs_feet": "Knees bent ninety degrees, feet flat.",
+      "balance": "Weight on the feet and upper back."
+    },
+    {
+      "id": "st_cable_fly",
+      "name": "Cable fly",
+      "framing": "upper_body",
+      "props": [
+        "cable machine"
+      ],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine flexed slightly forward.",
+      "head": "Head level.",
+      "arms_hands": "Arms arcing forward, hands meeting in front of the chest.",
+      "legs_feet": "",
+      "balance": "Shoulders drawn forward with the hands."
+    },
+    {
+      "id": "st_leg_press",
+      "name": "Leg press",
+      "framing": "full_body",
+      "props": [
+        "leg press machine"
+      ],
+      "orientation": "Reclined in a sled.",
+      "torso": "Spine neutral against the pad.",
+      "head": "Crown points up along the reclined pad; face angles toward the platform in profile to the viewer, chin neutral and neck resting in line with the spine.",
+      "arms_hands": "Hands on the handles.",
+      "legs_feet": "Feet on the platform, knees bent ninety degrees.",
+      "balance": "Weight on the back."
+    }
+  ]
+}

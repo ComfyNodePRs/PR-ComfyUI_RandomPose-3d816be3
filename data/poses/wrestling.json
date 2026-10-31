@@ -1,0 +1,200 @@
+{
+  "id": "wrestling",
+  "name": "Wrestling",
+  "poses": [
+    {
+      "id": "wr_neutral",
+      "name": "Neutral stance",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Left side leads toward a standing opponent's empty space.",
+      "torso": "Spine neutral in a forward hip hinge.",
+      "head": "Head follows spine, chin tucked, eyes ahead.",
+      "arms_hands": "Elbows bent near ninety degrees, both hands open at chest height, fingers spread and palms facing the empty space.",
+      "legs_feet": "Left foot forward, right foot back and offset, knees bent about forty degrees, heels light.",
+      "balance": "Weight shared over the balls of both feet."
+    },
+    {
+      "id": "wr_level_change",
+      "name": "Level change",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Facing a standing opponent's empty space, lowering beneath it.",
+      "torso": "Spine neutral; hips drop vertically rather than the waist folding.",
+      "head": "Head stays in line with spine, eyes ahead.",
+      "arms_hands": "Both elbows bent, hands open just ahead of the shoulders, fingers spread.",
+      "legs_feet": "Feet staggered, knees bend about seventy degrees while both soles remain grounded.",
+      "balance": "Weight stays centered between the feet."
+    },
+    {
+      "id": "wr_double_leg",
+      "name": "Double-leg shot",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Left knee drops into the empty space of an opponent's two legs.",
+      "torso": "Spine neutral and inclined forward from the hips.",
+      "head": "Head follows spine beside the implied hip, gaze forward.",
+      "arms_hands": "Both arms reach around the outsides of implied thighs, fingers curled inward, elbows tight to the ribs.",
+      "legs_feet": "Left knee contacts the floor beneath the chest, right foot plants beside it with knee bent about ninety degrees.",
+      "balance": "Weight bears on left knee and right foot, then drives through the right sole."
+    },
+    {
+      "id": "wr_single_leg",
+      "name": "Single-leg grab",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Crouched beside the empty space of an opponent's left leg.",
+      "torso": "Spine neutral in a deep hip hinge.",
+      "head": "Head follows spine outside the implied hip, neck neutral.",
+      "arms_hands": "Both forearms wrap the implied lower thigh, hands clasp with fingers interlocked and thumbs outside, elbows tucked.",
+      "legs_feet": "Right foot plants forward with knee bent about ninety degrees; left knee touches the floor behind.",
+      "balance": "Weight bears on right foot and left knee."
+    },
+    {
+      "id": "wr_ref_bottom",
+      "name": "Referee's position, bottom",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "On hands and knees, facing the viewer three-quarter.",
+      "torso": "Spine neutral, hips over knees and shoulders over wrists.",
+      "head": "Head in line with spine, gaze to the floor ahead.",
+      "arms_hands": "Both palms flat shoulder-width apart, fingers spread forward, elbows softly bent.",
+      "legs_feet": "Knees under hips, bent about ninety degrees; shins and toes contact the floor.",
+      "balance": "Weight shared by palms, knees, shins and toes."
+    },
+    {
+      "id": "wr_ref_top",
+      "name": "Referee's position, top",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Kneeling beside the empty space of an opponent on hands and knees.",
+      "torso": "Spine neutral in a slight forward hinge.",
+      "head": "Head follows spine, gaze toward the implied shoulders.",
+      "arms_hands": "Right arm reaches around implied waist space, palm inward; left hand cups implied near elbow, fingers curled and thumb opposed.",
+      "legs_feet": "Right knee on the floor near implied hips; left foot planted with knee bent about ninety degrees.",
+      "balance": "Weight bears on right knee and left foot; arms make light contact only."
+    },
+    {
+      "id": "wr_neck_bridge",
+      "name": "Bridge on the head and feet",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Arched backward on head and feet.",
+      "torso": "Spine strongly extended in a controlled arch.",
+      "head": "Crown points toward the floor beyond the planted feet; face turns upside down toward the viewer, chin raised with the arch and neck extended in line with the spine, back of the head bearing weight.",
+      "arms_hands": "Both elbows bend beside the ribs, open hands hover near the floor for balance without bearing weight.",
+      "legs_feet": "Feet shoulder-width and flat, knees bent about seventy degrees; hips lifted above shoulders.",
+      "balance": "Weight bears through both soles and the back of the head; neck load is substantial."
+    },
+    {
+      "id": "wr_over_under",
+      "name": "Greco-Roman over-under clinch",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Chest facing an opponent's empty upper-body space.",
+      "torso": "Spine neutral with chest inclined forward slightly.",
+      "head": "Head in line with spine beside the implied head space.",
+      "arms_hands": "Right arm passes over an implied shoulder, left arm under the opposite armpit; hands clasp behind implied back, fingers interlocked, elbows bent.",
+      "legs_feet": "",
+      "balance": "Shoulders level, pressure directed forward through the chest."
+    },
+    {
+      "id": "wr_suplex",
+      "name": "Suplex arch",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing behind an opponent's empty waist space at the start of a suplex arch.",
+      "torso": "Spine extends backward from the hips as the chest rises; no airborne pause is claimed.",
+      "head": "Crown points back along the rising chest; face angles upward in profile to the viewer, chin raised and neck following the standing back arch.",
+      "arms_hands": "Both arms wrap implied waist space, hands clasp with fingers interlocked and thumbs outside, elbows tight.",
+      "legs_feet": "Both feet planted shoulder-width, knees bent about sixty degrees and extending as heels press down.",
+      "balance": "Weight bears on both feet; the implied load stays close to the hips."
+    },
+    {
+      "id": "wr_victory",
+      "name": "Victory, arm raised",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing square to the viewer.",
+      "torso": "Spine neutral and upright.",
+      "head": "Head follows spine, chin slightly lifted, eyes forward.",
+      "arms_hands": "Right arm reaches overhead, elbow straight, fist closed with thumb outside; left arm hangs loose, hand open.",
+      "legs_feet": "Feet shoulder-width apart, knees softly bent, both soles flat.",
+      "balance": "Weight even across both feet."
+    },
+    {
+      "id": "wr_turnbuckle_flex",
+      "name": "Flexing on a turnbuckle",
+      "framing": "full_body",
+      "props": [
+        "turnbuckle"
+      ],
+      "orientation": "Standing on the lower pad of a turnbuckle, facing the viewer.",
+      "torso": "Spine neutral, hips centered between both feet.",
+      "head": "Head over spine, gaze forward.",
+      "arms_hands": "Both elbows bend near ninety degrees at shoulder height, fists beside the head with thumbs outside curled fingers.",
+      "legs_feet": "Feet apart on the turnbuckle pad, knees bent about twenty degrees.",
+      "balance": "Weight bears through both feet on the turnbuckle pad."
+    },
+    {
+      "id": "wr_elbow_drop",
+      "name": "Flying elbow drop",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Airborne with the left elbow angled toward an opponent's empty chest space.",
+      "torso": "Spine flexed slightly, torso facing down.",
+      "head": "Crown points toward the landing space ahead; face angles down in profile to the viewer, chin tucked and neck aligned with the horizontal torso.",
+      "arms_hands": "Left elbow points below the chest; right arm opens sideways, fingers spread and wrist neutral.",
+      "legs_feet": "Both legs trail behind with knees bent about thirty degrees and feet clear of the floor.",
+      "balance": "Body is airborne; no contact point until the landing."
+    },
+    {
+      "id": "wr_clothesline",
+      "name": "Clothesline",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Running across an opponent's empty neck-height space.",
+      "torso": "Spine neutral with a slight forward lean.",
+      "head": "Head follows spine, eyes along the extended arm.",
+      "arms_hands": "Right arm extends across the empty upper-chest space at shoulder height, elbow softly bent, palm open; left arm counters behind.",
+      "legs_feet": "Left foot plants forward, left knee bent about forty degrees; right foot trails with heel raised.",
+      "balance": "Weight bears on the left foot during the stride."
+    },
+    {
+      "id": "wr_crossbody",
+      "name": "Leaping crossbody",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Airborne horizontally across an opponent's empty torso space.",
+      "torso": "Spine neutral with chest facing down.",
+      "head": "Crown points toward the landing space ahead; face angles down in profile to the viewer, chin tucked slightly and neck aligned with the horizontal torso.",
+      "arms_hands": "Both arms spread at shoulder height, elbows soft, hands open and fingers spread.",
+      "legs_feet": "Both legs extend behind with knees soft, feet clear of the floor.",
+      "balance": "Body is airborne; no ground contact before landing."
+    },
+    {
+      "id": "wr_taunt",
+      "name": "Hand cupped behind ear",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing square to the viewer.",
+      "torso": "Spine slightly extended as the chest lifts.",
+      "head": "Head tilts toward the cupped hand, following the upper spine.",
+      "arms_hands": "Right elbow bends, right palm cups behind the ear with fingers together; left fist rests on the left hip, thumb outside curled fingers.",
+      "legs_feet": "Feet shoulder-width apart, knees softly bent, both soles flat.",
+      "balance": "Weight even across both feet."
+    },
+    {
+      "id": "wr_pin_cover",
+      "name": "Pinfall cover",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Lying crosswise over an opponent's empty chest space.",
+      "torso": "Spine neutral with chest angled down into the empty space.",
+      "head": "Crown points toward the implied shoulders; face angles down in profile to the viewer, chin tucked slightly and neck aligned with the leaning spine.",
+      "arms_hands": "Left arm hooks around an implied far leg, hand clasping own forearm; right palm posts near implied shoulder, fingers spread.",
+      "legs_feet": "Left knee bent beside implied ribs, right leg extended back with toes grounded.",
+      "balance": "Weight bears through left knee, right toes and right palm; chest pressure targets empty torso space."
+    }
+  ]
+}

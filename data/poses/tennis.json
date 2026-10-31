@@ -1,0 +1,218 @@
+{
+  "id": "tennis",
+  "name": "Tennis",
+  "group": "sports",
+  "poses": [
+    {
+      "id": "ten_split_step",
+      "name": "Ready position, split-step",
+      "framing": "full_body",
+      "props": [
+        "tennis racket"
+      ],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine flexed slightly.",
+      "head": "Eyes forward.",
+      "arms_hands": "Racket held in front at waist height, racket hand on the grip, other hand cradling the throat.",
+      "legs_feet": "Feet wider than shoulders, knees bent, heels raised.",
+      "balance": "Weight on the balls of the feet."
+    },
+    {
+      "id": "ten_serve_stance",
+      "name": "Serve stance",
+      "framing": "full_body",
+      "props": [
+        "tennis racket",
+        "tennis ball"
+      ],
+      "orientation": "Side-on to the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Eyes forward toward the target.",
+      "arms_hands": "Continental grip on the racket, racket tip pointing forward at waist height; tossing hand holding the ball against the strings.",
+      "legs_feet": "Front foot angled forward, back foot nearly perpendicular to it.",
+      "balance": "Weight on the front foot."
+    },
+    {
+      "id": "ten_trophy",
+      "name": "Serve trophy position",
+      "framing": "full_body",
+      "props": [
+        "tennis racket"
+      ],
+      "orientation": "Side-on to the viewer.",
+      "torso": "Spine extended and side-bent, shoulders tilted up toward the ball.",
+      "head": "Head up, eyes on the ball.",
+      "arms_hands": "Tossing arm fully extended up; racket arm bent about ninety degrees at shoulder height, racket head pointing up behind the head.",
+      "legs_feet": "Both knees bent, front foot planted flat, rear foot planted behind with heel light.",
+      "balance": "Weight on the front foot."
+    },
+    {
+      "id": "ten_serve_contact",
+      "name": "Serve contact at full reach",
+      "framing": "full_body",
+      "props": [
+        "tennis racket"
+      ],
+      "orientation": "Airborne, three-quarter to the viewer.",
+      "torso": "Spine extended, body in a straight line.",
+      "head": "Eyes on the contact point.",
+      "arms_hands": "Racket arm fully extended above the head; tossing arm pulled down to the chest.",
+      "legs_feet": "Legs straight, feet off the ground.",
+      "balance": "Body at full reach."
+    },
+    {
+      "id": "ten_serve_finish",
+      "name": "Serve follow-through",
+      "framing": "full_body",
+      "props": [
+        "tennis racket"
+      ],
+      "orientation": "Landing, facing the viewer.",
+      "torso": "Spine flexed forward.",
+      "head": "Eyes forward.",
+      "arms_hands": "Racket swung across and down to the opposite side of the body.",
+      "legs_feet": "Landing on the front foot, back leg kicking up.",
+      "balance": "Weight on the front foot."
+    },
+    {
+      "id": "ten_forehand_unit_turn",
+      "name": "Forehand unit turn",
+      "framing": "full_body",
+      "props": [
+        "tennis racket"
+      ],
+      "orientation": "Side-on to the viewer.",
+      "torso": "Spine rotated, shoulders turned sideways.",
+      "head": "Eyes on the ball.",
+      "arms_hands": "Semi-western grip, racket back at shoulder height; other hand pointing at the ball.",
+      "legs_feet": "Feet apart, knees bent.",
+      "balance": "Weight on the back foot."
+    },
+    {
+      "id": "ten_forehand_contact",
+      "name": "Forehand contact",
+      "framing": "full_body",
+      "props": [
+        "tennis racket"
+      ],
+      "orientation": "Facing the net, three-quarter to the viewer.",
+      "torso": "Spine rotated forward.",
+      "head": "Eyes on the contact point.",
+      "arms_hands": "Racket arm extended in front at waist height, strings vertical; other arm across the body.",
+      "legs_feet": "Feet apart, knees bent.",
+      "balance": "Weight moving forward."
+    },
+    {
+      "id": "ten_forehand_finish",
+      "name": "Forehand follow-through over the shoulder",
+      "framing": "full_body",
+      "props": [
+        "tennis racket"
+      ],
+      "orientation": "Facing the net, three-quarter to the viewer.",
+      "torso": "Spine rotated.",
+      "head": "Eyes forward.",
+      "arms_hands": "Racket finished over the opposite shoulder, elbow pointing forward; other hand catching the throat.",
+      "legs_feet": "Rear foot on the toes.",
+      "balance": "Weight on the front foot."
+    },
+    {
+      "id": "ten_one_handed_backhand",
+      "name": "One-handed backhand contact",
+      "framing": "full_body",
+      "props": [
+        "tennis racket"
+      ],
+      "orientation": "Side-on to the viewer, back shoulder toward the net.",
+      "torso": "Spine rotated.",
+      "head": "Eyes on the contact point.",
+      "arms_hands": "Eastern backhand grip, racket arm straight in front of the front hip; other arm extended back.",
+      "legs_feet": "Front foot stepped across, knees bent.",
+      "balance": "Weight on the front foot."
+    },
+    {
+      "id": "ten_two_handed_backhand",
+      "name": "Two-handed backhand contact",
+      "framing": "full_body",
+      "props": [
+        "tennis racket"
+      ],
+      "orientation": "Side-on to the viewer.",
+      "torso": "Spine rotated.",
+      "head": "Eyes on the contact point.",
+      "arms_hands": "Both hands on the grip, arms extended in front at waist height.",
+      "legs_feet": "Feet apart, knees bent.",
+      "balance": "Weight on the front foot."
+    },
+    {
+      "id": "ten_volley",
+      "name": "Volley at the net",
+      "framing": "full_body",
+      "props": [
+        "tennis racket"
+      ],
+      "orientation": "Facing the viewer at the net.",
+      "torso": "Spine flexed slightly.",
+      "head": "Eyes on the ball.",
+      "arms_hands": "Continental grip, racket head above the wrist, short punch forward.",
+      "legs_feet": "Front foot stepping forward, knees bent.",
+      "balance": "Weight forward."
+    },
+    {
+      "id": "ten_overhead_smash",
+      "name": "Overhead smash",
+      "framing": "full_body",
+      "props": [
+        "tennis racket"
+      ],
+      "orientation": "Side-on to the viewer.",
+      "torso": "Spine extended.",
+      "head": "Eyes up on the ball.",
+      "arms_hands": "Racket arm cocked behind the head; other arm pointing up at the ball.",
+      "legs_feet": "Back foot planted, front foot lifting.",
+      "balance": "Weight on the back foot."
+    },
+    {
+      "id": "ten_low_slice",
+      "name": "Low slice backhand",
+      "framing": "full_body",
+      "props": [
+        "tennis racket"
+      ],
+      "orientation": "Side-on to the viewer.",
+      "torso": "Spine flexed.",
+      "head": "Eyes on the ball.",
+      "arms_hands": "Racket face open, swinging high to low under the ball.",
+      "legs_feet": "Deep lunge, back knee near the court.",
+      "balance": "Weight on the front foot."
+    },
+    {
+      "id": "ten_open_stance_slide",
+      "name": "Open-stance sliding forehand",
+      "framing": "full_body",
+      "props": [
+        "tennis racket"
+      ],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine rotated.",
+      "head": "Eyes on the ball.",
+      "arms_hands": "Racket arm swinging across at waist height.",
+      "legs_feet": "Outside foot sliding wide, knee bent deeply; other leg extended.",
+      "balance": "Weight on the sliding leg."
+    },
+    {
+      "id": "ten_fist_celebration",
+      "name": "Fist celebration",
+      "framing": "full_body",
+      "props": [
+        "tennis racket"
+      ],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine flexed.",
+      "head": "Head forward, mouth open.",
+      "arms_hands": "Non-racket fist clenched at chest height; racket hanging in the other hand.",
+      "legs_feet": "Feet wide, knees bent.",
+      "balance": "Weight low."
+    }
+  ]
+}

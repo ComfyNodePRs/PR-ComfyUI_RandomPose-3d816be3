@@ -1,0 +1,109 @@
+{
+  "id": "mood_lonely",
+  "name": "Mood: lonely",
+  "group": "mood",
+  "poses": [
+    {
+      "id": "lonely_sitting_alone_bench",
+      "name": "Sitting alone on a bench",
+      "framing": "full_body",
+      "props": [
+        "bench"
+      ],
+      "orientation": "Seated at one end of a bench, side-on to the viewer.",
+      "torso": "Spine flexed.",
+      "head": "Head down.",
+      "arms_hands": "Hands clasped between the knees.",
+      "legs_feet": "Feet together.",
+      "balance": "Weight on the seat."
+    },
+    {
+      "id": "lonely_staring_window",
+      "name": "Forehead to a window",
+      "framing": "upper_body",
+      "props": [
+        "window"
+      ],
+      "orientation": "Side-on to the viewer.",
+      "torso": "Spine flexed slightly.",
+      "head": "Forehead resting on the glass, eyes open.",
+      "arms_hands": "One palm flat on the glass.",
+      "legs_feet": "",
+      "balance": "Shoulders pitched forward toward the glass."
+    },
+    {
+      "id": "lonely_hugging_knees_corner",
+      "name": "Hugging the knees in a corner",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Sitting in a corner, facing the viewer.",
+      "torso": "Spine flexed.",
+      "head": "Crown points forward above the drawn knees; face angles down toward the viewer, chin resting on the knees, neck rounded with the spine, gaze unfocused.",
+      "arms_hands": "Arms around the shins.",
+      "legs_feet": "Knees drawn up.",
+      "balance": "Weight on the sit bones."
+    },
+    {
+      "id": "lonely_walking_away",
+      "name": "Walking away alone",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Walking away from the viewer.",
+      "torso": "Spine flexed slightly.",
+      "head": "Head down.",
+      "arms_hands": "Arms hanging.",
+      "legs_feet": "Slow stride.",
+      "balance": "Weight forward."
+    },
+    {
+      "id": "lonely_lying_staring_up",
+      "name": "Lying, staring at the ceiling",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Lying on the back, side-on to the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Crown points away along the floor; face angles up in profile to the viewer, chin neutral, neck aligned with the spine, eyes on the ceiling.",
+      "arms_hands": "Hands resting on the stomach.",
+      "legs_feet": "Legs straight.",
+      "balance": "Whole body still."
+    },
+    {
+      "id": "lonely_standing_back_to_viewer",
+      "name": "Standing with the back to the viewer",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing with the back to the viewer.",
+      "torso": "Spine flexed slightly.",
+      "head": "Head bowed.",
+      "arms_hands": "Arms limp, hands loosely hanging, fingers slightly curled.",
+      "legs_feet": "Feet together.",
+      "balance": "Weight even."
+    },
+    {
+      "id": "lonely_holding_photo",
+      "name": "Looking at a photo",
+      "framing": "upper_body",
+      "props": [
+        "photograph"
+      ],
+      "orientation": "Seated, three-quarter to the viewer.",
+      "torso": "Spine flexed.",
+      "head": "Head bowed toward the photo.",
+      "arms_hands": "Photo held in both hands in the lap.",
+      "legs_feet": "",
+      "balance": "Shoulders dropped."
+    },
+    {
+      "id": "lonely_self_hold_arms",
+      "name": "Holding the upper arms",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine flexed.",
+      "head": "Head down.",
+      "arms_hands": "Each hand holding the opposite upper arm.",
+      "legs_feet": "",
+      "balance": "Shoulders drawn in."
+    }
+  ]
+}

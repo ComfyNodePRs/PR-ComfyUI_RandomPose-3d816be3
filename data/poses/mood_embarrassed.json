@@ -1,0 +1,103 @@
+{
+  "id": "mood_embarrassed",
+  "name": "Mood: embarrassed",
+  "group": "mood",
+  "poses": [
+    {
+      "id": "emb_hand_over_eyes",
+      "name": "Hand over the eyes",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine flexed slightly.",
+      "head": "Head turned down and to the side, mouth in a pained grin.",
+      "arms_hands": "One palm covering both eyes, fingers together across the brow; other arm hugging the waist.",
+      "legs_feet": "",
+      "balance": "Shoulders raised."
+    },
+    {
+      "id": "emb_rubbing_back_of_head",
+      "name": "Rubbing the back of the head",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine flexed slightly.",
+      "head": "Head tilted, sheepish grin.",
+      "arms_hands": "One hand rubbing the back of the head, elbow raised.",
+      "legs_feet": "",
+      "balance": "Shoulders raised."
+    },
+    {
+      "id": "emb_turned_away_face_hidden",
+      "name": "Turned away, face hidden",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, turned away from the viewer.",
+      "torso": "Spine flexed.",
+      "head": "Head bowed, face hidden.",
+      "arms_hands": "Both hands covering the face.",
+      "legs_feet": "Knees together.",
+      "balance": "Weight even."
+    },
+    {
+      "id": "emb_covering_mouth_giggle",
+      "name": "Covering a giggle",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Three-quarter to the viewer.",
+      "torso": "Spine flexed slightly.",
+      "head": "Head down, eyes squeezed.",
+      "arms_hands": "Fingertips over the mouth.",
+      "legs_feet": "",
+      "balance": "Shoulders raised."
+    },
+    {
+      "id": "emb_gaze_averted_smile",
+      "name": "Gaze averted, tight smile",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine flexed slightly.",
+      "head": "Head turned down and away, tight smile.",
+      "arms_hands": "Hands clasped in front.",
+      "legs_feet": "",
+      "balance": "Shoulders raised."
+    },
+    {
+      "id": "emb_hiding_behind_hands_peek",
+      "name": "Hiding behind the hands",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine flexed.",
+      "head": "Eyes peeking over the fingertips.",
+      "arms_hands": "Both hands over the nose and mouth.",
+      "legs_feet": "",
+      "balance": "Shoulders raised."
+    },
+    {
+      "id": "emb_shrinking_down",
+      "name": "Shrinking down",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, facing the viewer.",
+      "torso": "Spine flexed, shoulders up to the ears.",
+      "head": "Head pulled down.",
+      "arms_hands": "Arms tight to the sides.",
+      "legs_feet": "Knees bent slightly.",
+      "balance": "Weight low."
+    },
+    {
+      "id": "emb_hand_on_cheek_wince",
+      "name": "Hand on the cheek, wincing",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine flexed slightly.",
+      "head": "Eyes squeezed, teeth showing in a wince.",
+      "arms_hands": "One palm on the cheek.",
+      "legs_feet": "",
+      "balance": "Shoulders raised."
+    }
+  ]
+}

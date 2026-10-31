@@ -1,0 +1,133 @@
+{
+  "id": "cinematic_romance",
+  "name": "Cinematic: romance (solo)",
+  "group": "cinematic",
+  "poses": [
+    {
+      "id": "rom_waiting_hands_clasped",
+      "name": "Waiting with anticipation",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing.",
+      "torso": "Spine neutral.",
+      "head": "Head up; neck follows the spinal curve.",
+      "arms_hands": "Fingers interlace lightly at the sternum, thumbs crossing, wrists straight, elbows tucked.",
+      "legs_feet": "Feet a handspan apart, both heels raised, knees soft.",
+      "balance": "Weight balanced across both forefeet, shoulders over the base."
+    },
+    {
+      "id": "rom_longing_look_back",
+      "name": "Looking back longingly",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Turned away.",
+      "torso": "Spine rotates gently through the upper back while pelvis continues facing away.",
+      "head": "Head turned back over the shoulder; neck follows the spinal curve.",
+      "arms_hands": "Both arms hang beside the torso, elbows soft, hands open.",
+      "legs_feet": "",
+      "balance": "Shoulders rotate partway back while the neck completes the turn."
+    },
+    {
+      "id": "rom_running_arms_open",
+      "name": "Running toward an implied partner, arms opening",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Running.",
+      "torso": "Spine extended.",
+      "head": "Head up; neck follows the spinal curve.",
+      "arms_hands": "Both arms open outward at shoulder height, elbows soft, palms forward, fingers spread.",
+      "legs_feet": "Lead foot lands flat ahead with knee bent; rear heel lifts and knee extends.",
+      "balance": "Lead foot takes weight as the torso arrives above it."
+    },
+    {
+      "id": "rom_hand_on_heart_sigh",
+      "name": "Hand on the heart, sighing",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine extends gently through the upper back, lifting the chest without arching the lower back.",
+      "head": "Eyes closed; neck follows the spinal curve.",
+      "arms_hands": "Near palm lies over the upper chest, fingers together; far arm hangs relaxed.",
+      "legs_feet": "",
+      "balance": "Shoulders descend and open as the chest lifts."
+    },
+    {
+      "id": "rom_dancing_alone",
+      "name": "Dancing alone",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Turning.",
+      "torso": "Spine extended.",
+      "head": "Head tilted; neck follows the spinal curve.",
+      "arms_hands": "Lead arm rounds at shoulder height with elbow bent 90 degrees, palm facing inward; trailing arm rounds at waist height, fingers softly curved.",
+      "legs_feet": "Lead foot slides sideways on the ball, knee soft; rear foot remains flat under the pelvis.",
+      "balance": "Weight shifts onto the sliding foot once it lands."
+    },
+    {
+      "id": "rom_window_seat",
+      "name": "Window seat daydream",
+      "framing": "full_body",
+      "props": [
+        "window seat"
+      ],
+      "orientation": "Seated.",
+      "torso": "Spine neutral.",
+      "head": "Head tilts sideways over one shoulder; neck follows the upright spine.",
+      "arms_hands": "Hands rest loosely in the lap, one palm over the other, elbows against the ribs.",
+      "legs_feet": "Hips sit on the window seat, knees bent and drawn sideways, both feet resting on its surface.",
+      "balance": "Seat bears weight through the hips and outer thighs."
+    },
+    {
+      "id": "rom_twirl",
+      "name": "Twirling",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Spinning.",
+      "torso": "Spine extended.",
+      "head": "Head back; neck follows the spinal curve.",
+      "arms_hands": "Arms extend to shoulder height, elbows soft, palms down, fingers long.",
+      "legs_feet": "Standing foot turns on the ball, knee soft; free knee bends about 90 degrees beside it.",
+      "balance": "Standing forefoot bears weight, pelvis stacked above it."
+    },
+    {
+      "id": "rom_flower_smell",
+      "name": "Smelling a flower",
+      "framing": "upper_body",
+      "props": [
+        "flower"
+      ],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Eyes closed; neck follows the spinal curve.",
+      "arms_hands": "One hand pinches the flower stem between thumb and index with other fingers curled; other arm hangs loose, wrist neutral.",
+      "legs_feet": "",
+      "balance": "Shoulders stay level while the flower is held near the face."
+    },
+    {
+      "id": "rom_rain_arms_out",
+      "name": "Arms out in the rain",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing.",
+      "torso": "Spine extended.",
+      "head": "Face tipped up, eyes closed, mouth slightly open; neck follows the spinal curve.",
+      "arms_hands": "Both arms open low, elbows slightly bent, palms up and fingers relaxed.",
+      "legs_feet": "Feet plant wider than hips, knees soft, heels grounded.",
+      "balance": "Weight shared by both feet, pelvis centered between them."
+    },
+    {
+      "id": "rom_letter_reading",
+      "name": "Reading a love letter",
+      "framing": "upper_body",
+      "props": [
+        "letter"
+      ],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine flexed.",
+      "head": "Head down; neck follows the spinal curve.",
+      "arms_hands": "Both hands pinch the letter at opposite upper corners, thumbs behind and index fingers in front, wrists straight.",
+      "legs_feet": "",
+      "balance": "Shoulders round slightly to bring the letter below eye level."
+    }
+  ]
+}

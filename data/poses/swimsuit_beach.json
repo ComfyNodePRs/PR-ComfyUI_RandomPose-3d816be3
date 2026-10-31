@@ -1,0 +1,154 @@
+{
+  "id": "swimsuit_beach",
+  "name": "Swimsuit and beach model",
+  "poses": [
+    {
+      "id": "beach_waterline_hip_pop",
+      "name": "Standing with a hip pop",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, body three-quarter to the viewer.",
+      "torso": "Spine side-bent, hip of the weighted leg pushed out.",
+      "head": "Head tilted, gaze at the viewer.",
+      "arms_hands": "One hand on the raised hip; other arm relaxed at the side.",
+      "legs_feet": "Weighted leg straight; other knee bent forward, foot on the ball.",
+      "balance": "Weight on the straight leg."
+    },
+    {
+      "id": "beach_walking_out_of_surf",
+      "name": "Walking forward with a high knee",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Walking toward the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head level, gaze forward.",
+      "arms_hands": "Arms swinging slightly out from the sides for balance.",
+      "legs_feet": "Front knee lifted high, foot stepping forward; rear leg straightens with the heel raised.",
+      "balance": "Weight shifting forward."
+    },
+    {
+      "id": "beach_kneel_sit_back",
+      "name": "Kneeling, sitting back on heels",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Kneeling, body facing the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head tilted, gaze at the viewer.",
+      "arms_hands": "Hands resting on the thighs.",
+      "legs_feet": "Knees apart, buttocks resting on the heels, tops of the feet flat.",
+      "balance": "Weight on the heels."
+    },
+    {
+      "id": "beach_side_propped_elbow",
+      "name": "Lying on the side, propped on an elbow",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Lying on one side, front facing the viewer.",
+      "torso": "Spine side-bent slightly, waist curved.",
+      "head": "Crown points along the side-lying body; face turns toward the viewer, chin neutral and neck following the side bend, eyes forward.",
+      "arms_hands": "Lower elbow on the ground under the shoulder; upper hand resting on the upper hip.",
+      "legs_feet": "Legs extended, top knee bent forward over the lower leg.",
+      "balance": "Weight on the lower hip and elbow."
+    },
+    {
+      "id": "beach_sit_legs_out_lean_back",
+      "name": "Sitting, legs extended, leaning back",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Sitting, body side-on to the viewer.",
+      "torso": "Spine extended slightly, chest open.",
+      "head": "Head tipped back, face upward.",
+      "arms_hands": "Arms straight behind, hands flat on the ground.",
+      "legs_feet": "Legs straight out, one knee raised slightly.",
+      "balance": "Weight on the seat and hands."
+    },
+    {
+      "id": "beach_arms_gathering_hair",
+      "name": "Arms raised behind the head",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Standing, body three-quarter to the viewer.",
+      "torso": "Spine extended slightly, chest lifted.",
+      "head": "Head tilted slightly, gaze to the side.",
+      "arms_hands": "Both arms raised, hands gathered behind the head, elbows pointing out and up.",
+      "legs_feet": "",
+      "balance": "Shoulders raised with the arms."
+    },
+    {
+      "id": "beach_look_over_shoulder_shore",
+      "name": "Looking over the shoulder toward the shoreline",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing with the back to the viewer.",
+      "torso": "Spine rotated, upper torso turned back.",
+      "head": "Head turned over one shoulder, eyes on the viewer.",
+      "arms_hands": "Arms relaxed at the sides.",
+      "legs_feet": "Feet apart, one heel raised.",
+      "balance": "Weight on the flat foot."
+    },
+    {
+      "id": "beach_pool_edge_feet_in_water",
+      "name": "Sitting at a pool edge, feet in the water",
+      "framing": "full_body",
+      "props": [
+        "pool edge"
+      ],
+      "orientation": "Seated on a pool edge, body facing the viewer.",
+      "torso": "Spine neutral, torso leaning back slightly.",
+      "head": "Head tilted, gaze at the viewer.",
+      "arms_hands": "Hands flat on the edge behind the hips.",
+      "legs_feet": "Lower legs hanging into the water, knees bent at the edge.",
+      "balance": "Weight on the seat and hands."
+    },
+    {
+      "id": "beach_lounger_knee_raised",
+      "name": "Reclining on a lounger, knee raised",
+      "framing": "full_body",
+      "props": [
+        "sun lounger"
+      ],
+      "orientation": "Reclining on a lounger, side-on to the viewer.",
+      "torso": "Spine neutral, back on the raised backrest.",
+      "head": "Crown points along the lounger backrest; face turns toward the viewer, chin neutral and neck resting in line with the reclined spine.",
+      "arms_hands": "One arm bent behind the head; other arm along the lounger.",
+      "legs_feet": "Near leg straight; far knee raised, foot flat.",
+      "balance": "Weight on the back and seat."
+    },
+    {
+      "id": "beach_prone_on_sand_chin_hands",
+      "name": "Lying prone, chin on hands",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Lying prone, head toward the viewer.",
+      "torso": "Spine extended, chest raised.",
+      "head": "Crown points back along the prone body; face turns toward the viewer, chin resting on the hands and neck following the lifted upper spine.",
+      "arms_hands": "Elbows on the ground, hands cupped under the chin.",
+      "legs_feet": "Legs extended behind, one knee bent with the foot raised.",
+      "balance": "Weight on the elbows and hips."
+    },
+    {
+      "id": "beach_crouch_trace_sand",
+      "name": "Crouching, tracing the ground",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Crouching, three-quarter to the viewer.",
+      "torso": "Spine flexed, torso leaning over the knees.",
+      "head": "Head turned to the viewer, chin over the shoulder.",
+      "arms_hands": "One hand tracing the ground; other forearm resting on the knee.",
+      "legs_feet": "Knees fully bent, heels raised.",
+      "balance": "Weight on the balls of the feet."
+    },
+    {
+      "id": "beach_walking_along_shore",
+      "name": "Walking side-on, head turned",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Walking, side-on to the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head turned toward the viewer.",
+      "arms_hands": "Arms swinging loosely, near hand brushing the thigh.",
+      "legs_feet": "Front foot landing, rear heel lifting.",
+      "balance": "Weight shifting forward."
+    }
+  ]
+}

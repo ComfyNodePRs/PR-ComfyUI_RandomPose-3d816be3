@@ -1,0 +1,119 @@
+{
+  "id": "held_weapons",
+  "name": "Held weapons",
+  "poses": [
+    {
+      "id": "hw_longsword_guard",
+      "name": "Longsword two-handed guard",
+      "framing": "full_body",
+      "props": [
+        "longsword"
+      ],
+      "orientation": "Left foot leads, body bladed three-quarter to the viewer.",
+      "torso": "Spine neutral and upright, shoulders relaxed.",
+      "head": "Head follows spine, gaze along the blade.",
+      "arms_hands": "Right hand wraps the longsword grip below the guard, left hand wraps the pommel end, thumbs opposed and wrists straight; blade angles forward and slightly upward at chest height.",
+      "legs_feet": "Left knee bent about thirty degrees, right foot behind and angled out, both soles flat.",
+      "balance": "Weight shared across both feet."
+    },
+    {
+      "id": "hw_sword_shield",
+      "name": "Sword and shield",
+      "framing": "full_body",
+      "props": [
+        "sword",
+        "shield"
+      ],
+      "orientation": "Left foot leads, shield side forward.",
+      "torso": "Spine neutral, torso slightly bladed.",
+      "head": "Head aligns with spine and peers above the shield rim.",
+      "arms_hands": "Left forearm passes through shield straps, left hand grips its inner handle with fingers and thumb; right hand wraps the sword hilt, wrist straight, blade angled up beside the right shoulder.",
+      "legs_feet": "Left knee bent about forty degrees, right foot planted behind with knee soft.",
+      "balance": "Weight slightly forward on the left sole."
+    },
+    {
+      "id": "hw_rifle_shoulder",
+      "name": "Rifle shouldered, standing",
+      "framing": "full_body",
+      "props": [
+        "rifle"
+      ],
+      "orientation": "Left side leads in a standing, shouldered rifle position.",
+      "torso": "Spine neutral with a slight forward hip hinge.",
+      "head": "Head tilts slightly to the stock while neck stays aligned with spine; gaze along the barrel.",
+      "arms_hands": "Right hand wraps the rifle stock grip, thumb opposed; right trigger finger stays straight along the frame outside the guard. Left hand supports the fore-end from below, fingers wrapped, wrists straight; butt rests against right shoulder.",
+      "legs_feet": "Feet shoulder-width and staggered, knees softly bent, both soles flat.",
+      "balance": "Weight shared across both feet."
+    },
+    {
+      "id": "hw_pistol_two_hand",
+      "name": "Pistol two-handed grip",
+      "framing": "upper_body",
+      "props": [
+        "pistol"
+      ],
+      "orientation": "Facing slightly left with both shoulders toward the pistol's aim line.",
+      "torso": "Spine neutral and upright, shoulders set without hunching.",
+      "head": "Head aligned with spine, eyes along the sights.",
+      "arms_hands": "Right hand wraps the pistol grip with middle, ring and little fingers, thumb high; right index finger stays straight along the frame outside the guard. Left palm fills the exposed grip side, left fingers wrap over right fingers, thumbs point forward, wrists straight.",
+      "legs_feet": "",
+      "balance": "Shoulders level; both arms extend with soft elbows."
+    },
+    {
+      "id": "hw_axe_two_hand",
+      "name": "Two-handed axe",
+      "framing": "full_body",
+      "props": [
+        "axe"
+      ],
+      "orientation": "Left foot leads, body three-quarter to the viewer.",
+      "torso": "Spine neutral, shoulders turned toward the rear hand.",
+      "head": "Head follows spine, gaze toward the axe head.",
+      "arms_hands": "Right hand wraps the axe handle below the head, left hand wraps the butt, thumbs opposed and wrists straight; haft angles across the body from left hip toward right shoulder.",
+      "legs_feet": "Feet wider than shoulders, left knee bent about forty degrees, right knee soft, both soles flat.",
+      "balance": "Weight even across both feet."
+    },
+    {
+      "id": "hw_shield_brace",
+      "name": "Shield braced",
+      "framing": "full_body",
+      "props": [
+        "shield"
+      ],
+      "orientation": "Crouched with left side forward.",
+      "torso": "Spine neutral in a forward hip hinge.",
+      "head": "Head follows spine, gaze above the shield rim.",
+      "arms_hands": "Left forearm passes through shield straps and left hand wraps its handle, thumb opposed; right palm presses the inner shield rim with fingers spread, elbows bent and wrists straight.",
+      "legs_feet": "Left knee bent about eighty degrees, right foot behind and flat with knee bent about forty degrees.",
+      "balance": "Weight bears mostly through left foot, with right foot bracing behind."
+    },
+    {
+      "id": "hw_spear_overhand",
+      "name": "Overhand spear",
+      "framing": "full_body",
+      "props": [
+        "spear"
+      ],
+      "orientation": "Left foot leads toward the target, right shoulder drawn back.",
+      "torso": "Spine neutral, torso rotated right in preparation to throw.",
+      "head": "Head follows the rotated spine, eyes along the spear point.",
+      "arms_hands": "Right hand wraps spear shaft at balance point, fingers and thumb opposed, wrist straight; spear angles forward above right shoulder. Left arm points toward the target, hand open and fingers together.",
+      "legs_feet": "Left knee bent about forty degrees, right foot behind with heel light.",
+      "balance": "Weight starts on right foot, left foot planted to receive it."
+    },
+    {
+      "id": "hw_throwing_knife",
+      "name": "Throwing a knife",
+      "framing": "full_body",
+      "props": [
+        "knife"
+      ],
+      "orientation": "Left foot leads at the moment before a knife release.",
+      "torso": "Spine neutral as torso rotates toward the target.",
+      "head": "Head follows torso, eyes toward the release path.",
+      "arms_hands": "Right fingers wrap the knife handle with thumb opposed, wrist straight; right elbow extends forward from shoulder height. Left hand opens near the chest, fingers spread clear of the throwing path.",
+      "legs_feet": "Left knee bends about fifty degrees, right foot back with heel light.",
+      "balance": "Weight shifts onto the planted left foot."
+    }
+  ]
+}

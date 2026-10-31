@@ -1,0 +1,119 @@
+{
+  "id": "photography",
+  "name": "Photography",
+  "group": "activities",
+  "poses": [
+    {
+      "id": "photo_camera_eye",
+      "name": "Camera to the eye",
+      "framing": "upper_body",
+      "props": [
+        "camera"
+      ],
+      "orientation": "Facing three-quarter to the viewer, camera held at eye height.",
+      "torso": "Spine neutral, chest turned slightly toward the camera.",
+      "head": "Head balanced above the spine, one eye at the viewfinder, other eye relaxed.",
+      "arms_hands": "Right thumb behind the camera and index fingertip on the shutter, middle, ring and little fingers around the grip; left palm under the lens, thumb on one side and four fingers around the other, both wrists straight and elbows tucked.",
+      "legs_feet": "",
+      "balance": "Shoulders low and level."
+    },
+    {
+      "id": "photo_crouch_shoot",
+      "name": "Crouched shooting",
+      "framing": "full_body",
+      "props": [
+        "camera"
+      ],
+      "orientation": "Half kneeling three-quarter to the viewer, camera at eye height.",
+      "torso": "Spine neutral with a slight forward hinge from the hips.",
+      "head": "Head follows the spine, one eye at the viewfinder.",
+      "arms_hands": "Right thumb behind the camera, index on the shutter and other fingers around the grip; left palm beneath the lens, thumb opposed to four fingers around it, wrists straight and elbows tucked.",
+      "legs_feet": "Rear knee and shin contact the ground, rear toes tucked; front knee about ninety degrees over a flat foot.",
+      "balance": "Weight shared between rear knee and front foot; raised elbow can rest lightly on the front thigh."
+    },
+    {
+      "id": "photo_prone_shoot",
+      "name": "Prone shooting low",
+      "framing": "full_body",
+      "props": [
+        "camera"
+      ],
+      "orientation": "Prone three-quarter to the viewer, camera held just above the ground.",
+      "torso": "Spine neutral with mild upper-back extension, chest resting lightly down.",
+      "head": "Crown points forward; face meets the viewfinder, chin lifted, neck following the back in three-quarter view to the viewer.",
+      "arms_hands": "Both elbows contact the ground; right thumb behind the camera, index on shutter and three fingers around grip; left palm cradles the lens with thumb and four fingers around it, wrists straight.",
+      "legs_feet": "Both legs extend behind with knees softly bent, thighs and shins grounded, feet turned outward and relaxed.",
+      "balance": "Weight spreads across chest, forearms, pelvis and legs, not elbows alone."
+    },
+    {
+      "id": "photo_overhead",
+      "name": "Shooting overhead",
+      "framing": "full_body",
+      "props": [
+        "camera"
+      ],
+      "orientation": "Standing three-quarter to the viewer, camera held above the head.",
+      "torso": "Spine neutral, ribs stacked over the pelvis.",
+      "head": "Head tipped slightly back from the spine, eyes toward the camera screen.",
+      "arms_hands": "Both arms reach overhead with elbows softly bent; right thumb behind the camera, index on shutter and three fingers around grip, left palm under the lens with thumb and fingers opposed, both wrists straight and screen angled down.",
+      "legs_feet": "Feet wider than hips, knees soft, both soles flat.",
+      "balance": "Weight shared across both mid-feet beneath the raised camera."
+    },
+    {
+      "id": "photo_tripod",
+      "name": "At a tripod",
+      "framing": "full_body",
+      "props": [
+        "camera",
+        "tripod"
+      ],
+      "orientation": "Standing behind the tripod, three-quarter to the viewer.",
+      "torso": "Spine neutral with a small hip hinge toward the camera.",
+      "head": "Head follows the spine, one eye near the viewfinder.",
+      "arms_hands": "One hand steadies the camera: thumb behind and four fingers around the grip; other thumb and index pinch a tripod adjustment knob, middle finger braces beneath, ring and little fingers curl, both wrists near straight.",
+      "legs_feet": "Feet hip-width apart, knees soft and both soles flat.",
+      "balance": "Weight shared through both feet; tripod carries the camera weight."
+    },
+    {
+      "id": "photo_checking_screen",
+      "name": "Checking the screen",
+      "framing": "upper_body",
+      "props": [
+        "camera"
+      ],
+      "orientation": "Facing three-quarter to the viewer, camera at lower chest height.",
+      "torso": "Spine neutral with a small forward hinge from the hips.",
+      "head": "Head tips down with the spine, eyes on the camera screen.",
+      "arms_hands": "Right thumb moves over the camera controls, index curled beside the shutter, middle, ring and little fingers around the grip; left palm supports the lens beneath, thumb opposed to four curled fingers, wrists neutral.",
+      "legs_feet": "",
+      "balance": "Shoulders low, elbows near the ribs."
+    },
+    {
+      "id": "photo_lens_change",
+      "name": "Changing a lens",
+      "framing": "upper_body",
+      "props": [
+        "camera",
+        "lens"
+      ],
+      "orientation": "Facing three-quarter to the viewer, camera body held close to the chest.",
+      "torso": "Spine neutral with a small forward hinge from the hips.",
+      "head": "Head tips down with the spine toward the camera mount.",
+      "arms_hands": "One hand wraps the camera grip, thumb behind and index, middle, ring and little fingers around it; other hand cups the lens barrel, thumb opposite four fingers, rotating it toward the camera mount with wrist near straight.",
+      "legs_feet": "",
+      "balance": "Shoulders low; elbows near the ribs support both objects."
+    },
+    {
+      "id": "photo_framing_hands",
+      "name": "Framing with the hands",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing three-quarter to the viewer.",
+      "torso": "Spine neutral, chest upright.",
+      "head": "Head balanced over the spine, one eye narrowed toward the hand frame.",
+      "arms_hands": "Both elbows bent about ninety degrees; thumbs point inward along a lower edge and index fingers point up along side edges, other fingers folded loosely into the palms, wrists straight and fingertips held apart to make a rectangular opening.",
+      "legs_feet": "",
+      "balance": "Shoulders low and level."
+    }
+  ]
+}

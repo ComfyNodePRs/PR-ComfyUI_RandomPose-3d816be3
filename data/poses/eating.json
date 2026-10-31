@@ -1,0 +1,205 @@
+{
+  "id": "eating",
+  "name": "Eating and drinking",
+  "group": "activities",
+  "poses": [
+    {
+      "id": "eat_knife_fork",
+      "name": "Cutting with a knife and fork",
+      "framing": "upper_body",
+      "props": [
+        "knife",
+        "fork"
+      ],
+      "orientation": "Seated, three-quarter to the viewer.",
+      "torso": "Spine neutral, slight hinge at the hips.",
+      "head": "Head inclined from the neck toward the hands.",
+      "arms_hands": "Left hand holds the fork with tines down, index finger along its back, thumb and other fingers around the handle. Right hand holds the knife similarly, blade vertical and parallel to the fork; wrists nearly straight, elbows bent about ninety degrees.",
+      "legs_feet": "",
+      "balance": "Shoulders relaxed and level."
+    },
+    {
+      "id": "eat_fork_to_mouth",
+      "name": "Fork to the mouth",
+      "framing": "upper_body",
+      "props": [
+        "fork"
+      ],
+      "orientation": "Seated, three-quarter to the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head inclines slightly toward the fork; lips part.",
+      "arms_hands": "Right thumb and index pinch the fork handle, middle finger beneath, ring and little fingers loosely curled. Right elbow bends to bring horizontal tines to the mouth; left forearm rests low, palm relaxed.",
+      "legs_feet": "",
+      "balance": "Shoulders level; right elbow stays close to the body."
+    },
+    {
+      "id": "eat_chopsticks",
+      "name": "Chopsticks lifting food",
+      "framing": "upper_body",
+      "props": [
+        "chopsticks"
+      ],
+      "orientation": "Seated, three-quarter to the viewer.",
+      "torso": "Spine neutral, slight hinge at the hips.",
+      "head": "Head inclines from the neck toward the chopsticks.",
+      "arms_hands": "Right lower chopstick rests in the thumb web and against the ring finger; little finger supports ring finger. Upper stick moves between thumb, index, and middle fingertips, tips meeting at a downward angle. Left hand rests low with fingers relaxed.",
+      "legs_feet": "",
+      "balance": "Shoulders level; right elbow bent about ninety degrees."
+    },
+    {
+      "id": "eat_soup",
+      "name": "Spoon soup",
+      "framing": "upper_body",
+      "props": [
+        "spoon",
+        "bowl"
+      ],
+      "orientation": "Seated, three-quarter to the viewer.",
+      "torso": "Spine neutral, slight hinge at the hips.",
+      "head": "Head inclines toward the spoon, lips at its near edge.",
+      "arms_hands": "Left palm cups the bowl from below, fingers curled around its base, thumb steadying the rim. Right thumb and index pinch the spoon handle, middle finger beneath, other fingers loose; spoon nearly level at the mouth.",
+      "legs_feet": "",
+      "balance": "Shoulders level; left forearm bears the bowl."
+    },
+    {
+      "id": "eat_burger",
+      "name": "Eating a burger",
+      "framing": "upper_body",
+      "props": [
+        "burger"
+      ],
+      "orientation": "Seated, three-quarter to the viewer.",
+      "torso": "Spine neutral, slight hinge at the hips.",
+      "head": "Head inclines toward the burger, jaw open.",
+      "arms_hands": "Both hands cup opposite sides of the burger, thumbs beneath and index through little fingers curved over its upper edge. Elbows bent about ninety degrees, wrists nearly straight; burger held level close to the mouth.",
+      "legs_feet": "",
+      "balance": "Shoulders relaxed; both hands share the hold."
+    },
+    {
+      "id": "eat_pizza",
+      "name": "Folded pizza slice",
+      "framing": "upper_body",
+      "props": [
+        "pizza slice"
+      ],
+      "orientation": "Three-quarter to the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head inclines toward the pizza slice, lips part.",
+      "arms_hands": "Right thumb supports the folded pizza slice from beneath, index and middle fingers curl over its crust, ring and little fingers loosely folded; wrist nearly straight, tip aimed toward the mouth. Left hand stays low and open.",
+      "legs_feet": "",
+      "balance": "Shoulders level; right elbow bent close to the ribs."
+    },
+    {
+      "id": "eat_hands",
+      "name": "Eating with the hands",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Seated, three-quarter to the viewer.",
+      "torso": "Spine neutral, slight hinge at the hips.",
+      "head": "Head inclines toward the raised hand, lips part.",
+      "arms_hands": "Right thumb meets index and middle fingertips at the mouth, ring and little fingers curled loosely; elbow bent and wrist neutral. Left hand rests lower, palm up with fingers relaxed.",
+      "legs_feet": "",
+      "balance": "Shoulders relaxed and level."
+    },
+    {
+      "id": "eat_sip_cup",
+      "name": "Sipping a cup",
+      "framing": "upper_body",
+      "props": [
+        "teacup"
+      ],
+      "orientation": "Seated, three-quarter to the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head tips slightly toward the teacup, lips at its rim.",
+      "arms_hands": "Right thumb and index hold the teacup handle, middle finger supports below, ring and little fingers relaxed; wrist neutral, cup tilts slightly toward the mouth. Left hand rests low with fingers open.",
+      "legs_feet": "",
+      "balance": "Shoulders level; right elbow bent near the ribs."
+    },
+    {
+      "id": "eat_bottle",
+      "name": "Drinking from a bottle",
+      "framing": "upper_body",
+      "props": [
+        "bottle"
+      ],
+      "orientation": "Three-quarter to the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head extends slightly at the neck, lips around the bottle opening.",
+      "arms_hands": "Right thumb opposes all four curled fingers around the bottle body, wrist neutral, elbow bent; bottle tilts upward about forty-five degrees. Left arm hangs relaxed with palm open.",
+      "legs_feet": "",
+      "balance": "Shoulders low and level."
+    },
+    {
+      "id": "eat_wine_stem",
+      "name": "Wine glass held by the stem",
+      "framing": "upper_body",
+      "props": [
+        "wine glass"
+      ],
+      "orientation": "Three-quarter to the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head level, gaze toward the wine glass.",
+      "arms_hands": "Right thumb and index pinch the wine glass stem, middle finger rests beneath them, ring and little fingers curl loosely; wrist straight, bowl upright at chest height. Left hand rests low, fingers open.",
+      "legs_feet": "",
+      "balance": "Shoulders relaxed; right elbow bends about ninety degrees."
+    },
+    {
+      "id": "eat_toast",
+      "name": "Toasting with a raised glass",
+      "framing": "upper_body",
+      "props": [
+        "glass"
+      ],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head level, gaze following the raised glass.",
+      "arms_hands": "Right thumb opposes curled index through little fingers around the glass, wrist straight; elbow bent about ninety degrees, glass upright at eye height. Left arm stays low with hand open.",
+      "legs_feet": "",
+      "balance": "Shoulders level; raised elbow stays below shoulder height."
+    },
+    {
+      "id": "eat_apple",
+      "name": "Biting an apple",
+      "framing": "upper_body",
+      "props": [
+        "apple"
+      ],
+      "orientation": "Three-quarter to the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head inclines slightly toward the apple, teeth at its edge.",
+      "arms_hands": "Right thumb presses one side of the apple while index through little fingers curve around the opposite side; wrist neutral, elbow bent. Left hand hangs low with fingers relaxed.",
+      "legs_feet": "",
+      "balance": "Shoulders level; apple held close to the mouth."
+    },
+    {
+      "id": "eat_ice_cream",
+      "name": "Licking an ice cream cone",
+      "framing": "upper_body",
+      "props": [
+        "ice cream cone"
+      ],
+      "orientation": "Three-quarter to the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head inclines toward the ice cream cone, tongue reaching its top.",
+      "arms_hands": "Right thumb opposes index and middle fingers around the cone base, ring and little fingers curl beneath; wrist neutral, cone upright near the mouth. Left hand stays low, palm relaxed.",
+      "legs_feet": "",
+      "balance": "Shoulders level; right elbow bent near the ribs."
+    },
+    {
+      "id": "eat_noodles",
+      "name": "Lifting noodles high",
+      "framing": "upper_body",
+      "props": [
+        "chopsticks",
+        "bowl",
+        "noodles"
+      ],
+      "orientation": "Seated, three-quarter to the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head tilts slightly up toward the raised noodles.",
+      "arms_hands": "Left palm supports the bowl underneath, fingers curled around its base, thumb at the rim. Right lower chopstick rests against ring finger and thumb web; upper moves between thumb, index, and middle, little finger tucked. Tips hold noodles above the bowl.",
+      "legs_feet": "",
+      "balance": "Shoulders level; left forearm carries the bowl."
+    }
+  ]
+}

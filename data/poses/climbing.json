@@ -1,0 +1,372 @@
+{
+  "id": "climbing",
+  "name": "Climbing and bouldering",
+  "group": "sports",
+  "poses": [
+    {
+      "id": "climb_reach",
+      "name": "Reaching for a hold",
+      "framing": "full_body",
+      "props": [
+        "climbing wall"
+      ],
+      "orientation": "On a vertical wall, back to the viewer.",
+      "torso": "Spine extended, hips close to the wall.",
+      "head": "Head tipped back, eyes on the target hold.",
+      "arms_hands": "Reaching arm extended high and straight toward the next hold, hand open; other hand gripping a hold at shoulder height, fingers curled over its edge, elbow bent.",
+      "legs_feet": "One foot high on a hold at hip height, knee bent about ninety degrees; other leg extended below, toes on a small foothold.",
+      "balance": "Weight on the high foot, pressing up."
+    },
+    {
+      "id": "climb_crimp",
+      "name": "Crimp grip",
+      "framing": "hands",
+      "props": [
+        "climbing hold"
+      ],
+      "orientation": "Hand on a small edge, side view.",
+      "torso": "",
+      "head": "",
+      "arms_hands": "Full crimp: tips of the index, middle, ring, and little fingers lined up on the edge, middle finger joints bent sharply upward past ninety degrees, fingertip joints bent back, thumb locked over the index fingernail; palm facing the wall, wrist straight.",
+      "legs_feet": "",
+      "balance": ""
+    },
+    {
+      "id": "climb_sloper",
+      "name": "Sloper grip",
+      "framing": "hands",
+      "props": [
+        "climbing hold"
+      ],
+      "orientation": "Hand on a rounded hold, side view.",
+      "torso": "",
+      "head": "",
+      "arms_hands": "Open hand draped over the hold, palm and all four fingers pressed flat to the surface, fingers together and nearly straight, thumb lying alongside; wrist below the hold and bent slightly back.",
+      "legs_feet": "",
+      "balance": ""
+    },
+    {
+      "id": "climb_jug",
+      "name": "Jug grip",
+      "framing": "hands",
+      "props": [
+        "climbing hold"
+      ],
+      "orientation": "Hand in a large incut hold, side view.",
+      "torso": "",
+      "head": "",
+      "arms_hands": "All four fingers curled deep into the hold to the second knuckle, palm against its rim, thumb wrapped over the index finger; wrist straight.",
+      "legs_feet": "",
+      "balance": ""
+    },
+    {
+      "id": "climb_high_step",
+      "name": "High step",
+      "framing": "full_body",
+      "props": [
+        "climbing wall"
+      ],
+      "orientation": "On a vertical wall, side-on to the viewer.",
+      "torso": "Spine flexed, hips pulled in close to the wall over the high foot.",
+      "head": "Head tipped down, eyes on the high foot.",
+      "arms_hands": "Both hands on holds above the head, fingers curled over their edges, arms nearly straight.",
+      "legs_feet": "One foot raised onto a hold at hip height, knee bent about seventy degrees close to the chest; other leg straight on a low foothold.",
+      "balance": "Weight shifting onto the high foot."
+    },
+    {
+      "id": "climb_heel_hook",
+      "name": "Heel hook",
+      "framing": "full_body",
+      "props": [
+        "climbing wall"
+      ],
+      "orientation": "On an overhanging wall, side-on to the viewer.",
+      "torso": "Spine flexed, torso close to the wall.",
+      "head": "Head tipped up, eyes on the next hold.",
+      "arms_hands": "Both hands on holds above the head, fingers curled over the edges, one arm straight and one bent.",
+      "legs_feet": "One heel hooked over a hold at hip height, knee bent about ninety degrees, hamstring pulling the hips in; other foot on a low hold, leg nearly straight.",
+      "balance": "Weight shared between the hands and the hooked heel."
+    },
+    {
+      "id": "climb_toe_hook",
+      "name": "Toe hook",
+      "framing": "full_body",
+      "props": [
+        "climbing wall"
+      ],
+      "orientation": "On an overhanging wall, side-on to the viewer.",
+      "torso": "Spine flexed, core braced to keep the hips in.",
+      "head": "Head tipped up, eyes on the next hold.",
+      "arms_hands": "Both hands on holds, fingers curled over the edges, elbows bent about ninety degrees.",
+      "legs_feet": "Top of one foot hooked under a hold out to the side, ankle flexed up, leg nearly straight and pulling; other foot on a hold below.",
+      "balance": "Weight shared between the hands and the toe hook."
+    },
+    {
+      "id": "climb_flag",
+      "name": "Flagging",
+      "framing": "full_body",
+      "props": [
+        "climbing wall"
+      ],
+      "orientation": "On a vertical wall, back to the viewer.",
+      "torso": "Spine side-bent toward the flagging side.",
+      "head": "Head tipped up, eyes on the target hold.",
+      "arms_hands": "Hand on the standing-leg side holding a hold at shoulder height, fingers curled over its edge; other arm extended high toward the next hold on the flagging side.",
+      "legs_feet": "Standing leg bent on a foothold under the body; free leg straight and extended out to the side, foot pressed flat on the wall with no foothold, as a counterweight.",
+      "balance": "Weight on the standing foot and the holding hand, the flag preventing a swing."
+    },
+    {
+      "id": "climb_drop_knee",
+      "name": "Drop knee",
+      "framing": "full_body",
+      "props": [
+        "climbing wall"
+      ],
+      "orientation": "On a steep wall, side-on to the viewer, one hip turned in.",
+      "torso": "Spine rotated, hip of the dropped knee pressed in to the wall.",
+      "head": "Head turned up, eyes on the target hold.",
+      "arms_hands": "Arm on the drop-knee side extended high toward the next hold, hand open; other hand on a hold at shoulder height, fingers curled, elbow bent.",
+      "legs_feet": "Both feet pushing on footholds wide apart near hip height; one knee turned down and in toward the floor, that foot on its outside edge; other leg bent, toes pushing.",
+      "balance": "Weight on both feet pushing outward."
+    },
+    {
+      "id": "climb_dyno",
+      "name": "Dyno mid-air",
+      "framing": "full_body",
+      "props": [
+        "climbing wall"
+      ],
+      "orientation": "Airborne at the wall, chest facing it, side-on to the viewer.",
+      "torso": "Spine extended, body long and close to the wall.",
+      "head": "Head tipped back, eyes on the target hold.",
+      "arms_hands": "Both arms reaching straight up overhead, hands open, fingers spread toward the target hold.",
+      "legs_feet": "Legs straight and trailing below, toes pointed after pushing off the footholds.",
+      "balance": "Body in flight at the top of the jump, no contact."
+    },
+    {
+      "id": "climb_one_arm_hang",
+      "name": "Hanging one-armed",
+      "framing": "full_body",
+      "props": [
+        "climbing wall"
+      ],
+      "orientation": "Hanging from one hand on an overhanging wall, side-on to the viewer.",
+      "torso": "Spine neutral, body hanging vertically below the hold.",
+      "head": "Crown points up toward the overhead hold; face turns sideways in profile to the viewer; chin level; neck continues the vertical hanging spine.",
+      "arms_hands": "Hanging arm straight overhead, shoulder engaged, fingers curled over the hold, thumb on its side; other arm relaxed at the side, hand open.",
+      "legs_feet": "Legs hanging relaxed, knees slightly bent, feet together.",
+      "balance": "Weight on one hand."
+    },
+    {
+      "id": "climb_chalking",
+      "name": "Chalking the hands",
+      "framing": "upper_body",
+      "props": [
+        "chalk bag"
+      ],
+      "orientation": "Standing, three-quarter to the viewer.",
+      "torso": "Spine neutral, torso upright, turned slightly toward the chalk bag.",
+      "head": "Head tipped down, eyes toward the bag.",
+      "arms_hands": "One hand dipped into the chalk bag behind the hip, fingers spread inside it, elbow bent; other hand at chest height, palm up, fingers slightly curled, waiting its turn.",
+      "legs_feet": "",
+      "balance": "Shoulders relaxed and level."
+    },
+    {
+      "id": "climb_mantle",
+      "name": "Bouldering mantle press-out",
+      "framing": "full_body",
+      "props": [
+        "boulder"
+      ],
+      "orientation": "Pressing up over the top of a boulder, facing it, side-on to the viewer.",
+      "torso": "Spine flexed, chest over the hands.",
+      "head": "Crown points down toward the top of the boulder; face turns down at the hands in profile to the viewer; chin slightly tucked; neck follows the forward-bent spine.",
+      "arms_hands": "Both palms pressed flat on the top, fingers turned inward toward each other, elbows above the hands, arms straightening into a press.",
+      "legs_feet": "One foot raised onto the top beside the hands, knee sharply bent; other leg hanging straight below.",
+      "balance": "Weight on the hands, shifting to the raised foot."
+    },
+    {
+      "id": "climb_sit_start",
+      "name": "Sit start on low holds",
+      "framing": "full_body",
+      "props": [
+        "boulder"
+      ],
+      "orientation": "Seated at the base of a boulder, facing it, side-on to the viewer.",
+      "torso": "Spine flexed, torso leaning in toward the rock.",
+      "head": "Head up, eyes on the holds.",
+      "arms_hands": "Both hands on low holds at chest height, fingers curled over the edges, arms bent.",
+      "legs_feet": "Knees bent about ninety degrees, both feet on low holds, toes pressing.",
+      "balance": "Weight on the buttocks, about to lift off the ground."
+    },
+    {
+      "id": "climb_compression",
+      "name": "Compression squeeze",
+      "framing": "full_body",
+      "props": [
+        "boulder"
+      ],
+      "orientation": "Squeezing a boulder's arete, chest facing it, side-on to the viewer.",
+      "torso": "Spine flexed, torso hugging the arete.",
+      "head": "Head tipped up, eyes on the next hold.",
+      "arms_hands": "Both arms wrapped around the arete, each palm pressed flat on an opposite face, elbows bent and squeezing inward.",
+      "legs_feet": "Both feet smearing on the rock, soles pressed flat, knees bent about ninety degrees, hips close.",
+      "balance": "Weight held by the inward squeeze of the arms and the friction of the feet."
+    },
+    {
+      "id": "climb_gaston",
+      "name": "Gaston",
+      "framing": "full_body",
+      "props": [
+        "climbing wall"
+      ],
+      "orientation": "On a vertical wall, back to the viewer.",
+      "torso": "Spine neutral, torso close to the wall.",
+      "head": "Head turned up, eyes on the next hold.",
+      "arms_hands": "Gaston hand at chest height, thumb pointing down, palm facing outward, elbow bent and flared out to the side, pushing the hold away from the body; other hand on a hold above.",
+      "legs_feet": "Both feet on holds, knees bent about forty-five degrees.",
+      "balance": "Weight on the feet."
+    },
+    {
+      "id": "climb_undercling",
+      "name": "Undercling",
+      "framing": "full_body",
+      "props": [
+        "climbing wall"
+      ],
+      "orientation": "On a vertical wall, side-on to the viewer.",
+      "torso": "Spine neutral, torso leaning back away from the wall.",
+      "head": "Head tipped up, eyes on the next hold.",
+      "arms_hands": "Both hands under the bottom edge of a hold at waist height, palms up, fingers curled, arms nearly straight, pulling upward.",
+      "legs_feet": "Both feet high on footholds near waist height, knees bent about ninety degrees, pushing against the wall.",
+      "balance": "Weight held by the push of the feet against the upward pull of the hands."
+    },
+    {
+      "id": "climb_bat_hang",
+      "name": "Bat hang",
+      "framing": "full_body",
+      "props": [
+        "climbing wall"
+      ],
+      "orientation": "Hanging upside down under a roof, side-on to the viewer.",
+      "torso": "Spine extended, torso hanging straight down.",
+      "head": "Crown points straight down toward the floor; face turns downward, upside down in profile to the viewer; chin slightly tucked; neck continues the inverted hanging spine.",
+      "arms_hands": "Arms hanging toward the floor, elbows straight, hands open.",
+      "legs_feet": "Feet locked on one roof feature: one foot toe-hooked behind it, the other foot pressing down on its front side, knees bent about forty-five degrees.",
+      "balance": "Weight on the locked feet."
+    },
+    {
+      "id": "climb_campus",
+      "name": "Campus move",
+      "framing": "full_body",
+      "props": [
+        "climbing wall"
+      ],
+      "orientation": "Hanging on an overhanging board, back to the viewer.",
+      "torso": "Spine neutral, core braced.",
+      "head": "Crown points up toward the target hold; face turns up and away from the viewer; chin slightly lifted; neck follows the hanging spine.",
+      "arms_hands": "Lower hand holding a hold at chin height, elbow bent about ninety degrees; upper hand releasing and reaching up to the next hold, fingers half-crimped.",
+      "legs_feet": "Legs hanging free, knees slightly bent, feet together, no foot contact.",
+      "balance": "Weight on the lower hand."
+    },
+    {
+      "id": "climb_fall_pad",
+      "name": "Falling onto a pad",
+      "framing": "full_body",
+      "props": [
+        "crash pad"
+      ],
+      "orientation": "Falling backward onto a crash pad, side-on to the viewer.",
+      "torso": "Spine flexed, rounding to roll back onto the buttocks and back.",
+      "head": "Chin tucked to the chest.",
+      "arms_hands": "Arms tucked in close, elbows bent, hands near the chest, not reaching for the pad.",
+      "legs_feet": "Feet first, knees bent about ninety degrees, soles landing to absorb the drop.",
+      "balance": "Weight dropping onto the feet, then rolling back."
+    },
+    {
+      "id": "climb_spotter",
+      "name": "Spotter stance",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing behind and below a climber, three-quarter to the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head tipped up, eyes on the climber's hips.",
+      "arms_hands": "Both arms raised toward the climber's hips, elbows slightly bent; palms open and forward, thumbs held alongside the fingers.",
+      "legs_feet": "Feet staggered at shoulder width, knees bent about twenty degrees.",
+      "balance": "Weight even on both feet, ready to step."
+    },
+    {
+      "id": "climb_brushing",
+      "name": "Brushing a hold",
+      "framing": "upper_body",
+      "props": [
+        "brush"
+      ],
+      "orientation": "On a vertical wall, side-on to the viewer.",
+      "torso": "Spine neutral, torso close to the wall.",
+      "head": "Head tipped up, eyes on the hold.",
+      "arms_hands": "Brushing hand at head height, fingers wrapped around the brush handle, thumb on top, bristles scrubbing the hold; other hand on a hold, fingers curled over its edge.",
+      "legs_feet": "",
+      "balance": "Shoulders level, weight on the feet below."
+    },
+    {
+      "id": "climb_rope",
+      "name": "Rope climb",
+      "framing": "full_body",
+      "props": [
+        "rope"
+      ],
+      "orientation": "Climbing a vertical rope, side-on to the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head tipped up, eyes on the rope above.",
+      "arms_hands": "Both hands gripping the rope above the head, one above the other, fingers and thumbs wrapped around it, elbows bent.",
+      "legs_feet": "Knees bent about ninety degrees, rope running between the legs, wrapped once around one shin and pinched across that foot by the other foot.",
+      "balance": "Weight shared between the hands and the foot lock."
+    },
+    {
+      "id": "climb_ladder",
+      "name": "Ladder climb",
+      "framing": "full_body",
+      "props": [
+        "ladder"
+      ],
+      "orientation": "Climbing a vertical ladder, back to the viewer.",
+      "torso": "Spine neutral, torso upright and close to the ladder.",
+      "head": "Head tipped up, eyes on the rungs above.",
+      "arms_hands": "Both hands gripping the rails at shoulder height, fingers and thumbs wrapped; hand on the stepping-leg side sliding up.",
+      "legs_feet": "One foot on a rung at hip height, knee bent about ninety degrees; other leg straightening on a lower rung, ball of the foot on it.",
+      "balance": "Weight on the feet, three points of contact kept."
+    },
+    {
+      "id": "climb_tree",
+      "name": "Tree climbing",
+      "framing": "full_body",
+      "props": [
+        "tree"
+      ],
+      "orientation": "Climbing a tree trunk, side-on to the viewer.",
+      "torso": "Spine flexed, torso close to the trunk.",
+      "head": "Head tipped up, eyes on the branch.",
+      "arms_hands": "Upper hand hooked over a branch above, fingers curled; lower arm wrapped around the trunk, palm flat on the bark.",
+      "legs_feet": "One foot wedged in a crook of the trunk, knee bent about ninety degrees; other knee braced against the bark.",
+      "balance": "Weight on the feet."
+    },
+    {
+      "id": "climb_rappel",
+      "name": "Rappelling",
+      "framing": "full_body",
+      "props": [
+        "rope",
+        "rappel harness",
+        "descender",
+        "wall"
+      ],
+      "orientation": "Rappelling down a wall, side-on to the viewer, body leaning back in a harness connected to the rope through a descender.",
+      "torso": "Spine neutral, torso upright, body forming an L with the legs.",
+      "head": "Head turned to look down over the shoulder.",
+      "arms_hands": "Brake hand low beside the hip, fingers wrapped around the rope below the waist; guide hand on the rope above at chest height, fingers loose.",
+      "legs_feet": "Feet flat on the wall shoulder-width apart, legs nearly straight and roughly perpendicular to the wall, knees slightly bent.",
+      "balance": "Weight transfers through the harness and descender to the rope, with both feet pressing the wall."
+    }
+  ]
+}

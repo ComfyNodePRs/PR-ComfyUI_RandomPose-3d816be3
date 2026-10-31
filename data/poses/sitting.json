@@ -1,0 +1,290 @@
+{
+  "id": "sitting",
+  "name": "Sitting",
+  "poses": [
+    {
+      "id": "sit_cross_legged_floor",
+      "name": "Sitting cross-legged on the floor",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Sitting on the floor, body facing the viewer.",
+      "torso": "Torso upright, spine straight.",
+      "head": "Head level, gaze forward.",
+      "arms_hands": "Hands resting palm down on the knees.",
+      "legs_feet": "Legs crossed at the shins, each foot tucked under the opposite knee, knees wide.",
+      "balance": "Weight centered on both sit bones."
+    },
+    {
+      "id": "sit_chair_knee_cross",
+      "name": "Chair sit with legs crossed at the knee",
+      "framing": "full_body",
+      "props": [
+        "chair"
+      ],
+      "orientation": "Seated on a chair, body three-quarter turned to the viewer.",
+      "torso": "Spine neutral; torso upright, back touching the chair back.",
+      "head": "Head turned toward the viewer, chin level.",
+      "arms_hands": "Forearms resting on the armrests, hands relaxed over the ends.",
+      "legs_feet": "Top leg crossed over the bottom knee, top foot pointed down; bottom foot flat on the floor.",
+      "balance": "Weight settled into the seat."
+    },
+    {
+      "id": "sit_knees_hugged",
+      "name": "Sitting with knees hugged to the chest",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Sitting on the floor, body side-on to the viewer.",
+      "torso": "Spine flexed; torso curled forward, back rounded.",
+      "head": "Chin resting on top of the knees, gaze forward.",
+      "arms_hands": "Arms wrapped around the shins, hands clasping the opposite wrists.",
+      "legs_feet": "Knees drawn up to the chest, feet flat on the floor close to the buttocks.",
+      "balance": "Weight on the sit bones and feet."
+    },
+    {
+      "id": "sit_chair_straddle_backwards",
+      "name": "Straddling a chair backwards",
+      "framing": "full_body",
+      "props": [
+        "chair"
+      ],
+      "orientation": "Seated astride a chair turned backwards, body facing the viewer.",
+      "torso": "Spine neutral; torso leaning forward against the chair back.",
+      "head": "Chin resting on the stacked forearms, eyes on the viewer.",
+      "arms_hands": "Forearms folded across the top of the chair back.",
+      "legs_feet": "Legs straddling the seat, knees wide, feet flat on the floor either side.",
+      "balance": "Weight on the seat and forearms."
+    },
+    {
+      "id": "sit_elbows_on_knees",
+      "name": "Seated forward, elbows on knees",
+      "framing": "full_body",
+      "props": [
+        "chair"
+      ],
+      "orientation": "Seated on the front edge of a chair, body facing the viewer.",
+      "torso": "Spine flexed; torso leaning forward, back rounded slightly.",
+      "head": "Head level, gaze forward.",
+      "arms_hands": "Elbows resting on the knees, forearms angled in, fingers loosely interlaced between the knees.",
+      "legs_feet": "Feet flat on the floor, hip-width apart, knees bent at ninety degrees.",
+      "balance": "Weight forward on the feet and seat edge."
+    },
+    {
+      "id": "sit_floor_lean_back_hands",
+      "name": "Sitting on the floor leaning back on the hands",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Sitting on the floor, body side-on to the viewer.",
+      "torso": "Spine neutral; torso leaning back at about thirty degrees.",
+      "head": "Head tipped back slightly, face upward.",
+      "arms_hands": "Arms straight behind the body, palms flat on the floor, fingers pointing back.",
+      "legs_feet": "Legs extended forward, ankles crossed.",
+      "balance": "Weight on the sit bones and both hands."
+    },
+    {
+      "id": "sit_armchair_legs_over_arm",
+      "name": "Sideways in an armchair, legs over the armrest",
+      "framing": "full_body",
+      "props": [
+        "armchair"
+      ],
+      "orientation": "Sitting sideways across an armchair, body side-on to the viewer.",
+      "torso": "Spine neutral; back resting against one armrest, torso reclined.",
+      "head": "Head leaning back on the armrest, gaze upward.",
+      "arms_hands": "One arm draped along the chair back; the other hand resting on the stomach.",
+      "legs_feet": "Knees bent over the opposite armrest, lower legs hanging down, feet off the floor.",
+      "balance": "Weight sunk into the seat."
+    },
+    {
+      "id": "sit_bar_stool_foot_rung",
+      "name": "On a bar stool, one foot on the rung",
+      "framing": "full_body",
+      "props": [
+        "bar stool"
+      ],
+      "orientation": "Perched on a tall stool, body three-quarter turned to the viewer.",
+      "torso": "Spine neutral; torso upright, slight lean forward.",
+      "head": "Head turned toward the viewer.",
+      "arms_hands": "One hand resting on the raised knee; the other hand on the edge of the seat.",
+      "legs_feet": "One foot on the stool rung with the knee raised; the other leg extended down, toes touching the floor.",
+      "balance": "Weight on the seat, steadied by the lower foot."
+    },
+    {
+      "id": "sit_ledge_legs_dangling",
+      "name": "Sitting on a ledge, legs dangling",
+      "framing": "full_body",
+      "props": [
+        "ledge"
+      ],
+      "orientation": "Sitting on a high ledge, body facing the viewer.",
+      "torso": "Spine neutral; torso upright, leaning slightly forward.",
+      "head": "Head tilted down, gaze below.",
+      "arms_hands": "Hands gripping the ledge edge beside each hip.",
+      "legs_feet": "Lower legs hanging over the edge, knees bent at the ledge, feet swinging apart.",
+      "balance": "Weight on the sit bones, steadied by the hands."
+    },
+    {
+      "id": "sit_upright_ankles_crossed",
+      "name": "Upright chair sit, ankles crossed",
+      "framing": "full_body",
+      "props": [
+        "chair"
+      ],
+      "orientation": "Seated on a chair, body facing the viewer.",
+      "torso": "Spine neutral; torso upright, back not touching the chair.",
+      "head": "Head level, gaze on the viewer.",
+      "arms_hands": "Hands folded together in the lap.",
+      "legs_feet": "Knees together, lower legs angled to one side, ankles crossed.",
+      "balance": "Weight centered on the seat."
+    },
+    {
+      "id": "sit_wide_knees_slouch",
+      "name": "Slouched sit, knees wide",
+      "framing": "full_body",
+      "props": [
+        "chair"
+      ],
+      "orientation": "Seated on a chair, body facing the viewer.",
+      "torso": "Spine flexed; torso slouched back, hips slid forward on the seat.",
+      "head": "Head resting back, chin down, gaze at the viewer.",
+      "arms_hands": "Arms hanging off the sides of the chair, hands loose.",
+      "legs_feet": "Knees wide apart, feet flat and far forward on the floor.",
+      "balance": "Weight sunk low into the seat and backrest."
+    },
+    {
+      "id": "sit_chair_figure_four",
+      "name": "Chair sit, ankle on knee (figure-four)",
+      "framing": "full_body",
+      "props": [
+        "chair"
+      ],
+      "orientation": "Seated on a chair, body facing the viewer at a slight angle.",
+      "torso": "Spine neutral; torso leaning back against the chair back.",
+      "head": "Head level, gaze at the viewer.",
+      "arms_hands": "One hand resting on the raised ankle; the other arm on the armrest.",
+      "legs_feet": "One foot flat on the floor; the other ankle resting on that knee, raised knee dropped out wide.",
+      "balance": "Weight settled into the seat."
+    },
+    {
+      "id": "sit_chair_side_saddle",
+      "name": "Side-saddle on a chair",
+      "framing": "full_body",
+      "props": [
+        "chair"
+      ],
+      "orientation": "Seated sideways across a chair, body side-on to the viewer.",
+      "torso": "Spine neutral; torso upright, turned to face the viewer over the chair back.",
+      "head": "Head turned toward the viewer.",
+      "arms_hands": "Near forearm resting along the top of the chair back; the other hand on the thigh.",
+      "legs_feet": "Knees together pointing away from the chair back, feet flat on the floor.",
+      "balance": "Weight centered on the seat."
+    },
+    {
+      "id": "sit_perched_on_edge",
+      "name": "Perched on the front edge of a seat",
+      "framing": "full_body",
+      "props": [
+        "chair"
+      ],
+      "orientation": "Seated on the very front edge of a chair, body facing the viewer.",
+      "torso": "Spine neutral; torso upright and alert, leaning slightly forward.",
+      "head": "Head level, eyes on the viewer.",
+      "arms_hands": "Hands gripping the front edge of the seat beside each thigh.",
+      "legs_feet": "Feet tucked back under the seat on the balls of the feet, knees bent sharply.",
+      "balance": "Weight forward, ready to stand."
+    },
+    {
+      "id": "sit_chair_leg_tucked",
+      "name": "Chair sit with one leg tucked under",
+      "framing": "full_body",
+      "props": [
+        "chair"
+      ],
+      "orientation": "Seated on a chair, body three-quarter turned to the viewer.",
+      "torso": "Spine neutral; torso upright, turned slightly toward the tucked leg.",
+      "head": "Head tilted, gaze at the viewer.",
+      "arms_hands": "Hands resting together on the tucked knee.",
+      "legs_feet": "One leg folded under the body on the seat, foot beneath the opposite thigh; the other foot flat on the floor.",
+      "balance": "Weight shifted onto the tucked leg."
+    },
+    {
+      "id": "sit_floor_legs_straight",
+      "name": "Sitting on the floor, legs straight out",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Sitting on the floor, body side-on to the viewer.",
+      "torso": "Torso upright, spine straight.",
+      "head": "Head level, gaze forward along the legs.",
+      "arms_hands": "Hands resting palm down on the floor beside the hips.",
+      "legs_feet": "Legs straight out in front and together, toes pointing up.",
+      "balance": "Weight on the sit bones."
+    },
+    {
+      "id": "sit_butterfly",
+      "name": "Butterfly seat, soles together",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Sitting on the floor, body facing the viewer.",
+      "torso": "Torso upright, spine tall.",
+      "head": "Head level, gaze forward.",
+      "arms_hands": "Both hands wrapped around the feet, elbows resting on the inner thighs.",
+      "legs_feet": "Soles of the feet pressed together, heels drawn in, knees dropped out wide to the sides.",
+      "balance": "Weight on the sit bones."
+    },
+    {
+      "id": "sit_stairs_feet_lower_step",
+      "name": "Sitting upright on stairs",
+      "framing": "full_body",
+      "props": [
+        "stairs"
+      ],
+      "orientation": "Sitting on a stair, body facing the viewer.",
+      "torso": "Spine neutral; torso upright, leaning slightly forward.",
+      "head": "Head level, gaze forward.",
+      "arms_hands": "Forearms resting on the thighs, hands loosely clasped between the knees.",
+      "legs_feet": "Feet flat on a lower step, knees together and higher than the hips.",
+      "balance": "Weight on the seat and feet."
+    },
+    {
+      "id": "sit_desk_edge",
+      "name": "Sitting on the edge of a desk",
+      "framing": "full_body",
+      "props": [
+        "desk"
+      ],
+      "orientation": "Half-sitting on the front edge of a desk, body facing the viewer.",
+      "torso": "Spine neutral; torso upright, hips against the desk edge.",
+      "head": "Head level, gaze at the viewer.",
+      "arms_hands": "Both hands resting on the desk edge beside the hips, fingers curled over it.",
+      "legs_feet": "One foot on the floor with that leg straight; the other leg bent, foot dangling off the floor.",
+      "balance": "Weight on the desk edge and the standing foot."
+    },
+    {
+      "id": "sit_swing_holding_chains",
+      "name": "Sitting on a swing holding the chains",
+      "framing": "full_body",
+      "props": [
+        "swing"
+      ],
+      "orientation": "Seated on a swing seat, body facing the viewer.",
+      "torso": "Spine neutral; torso upright, leaning back slightly.",
+      "head": "Head tilted, gaze forward.",
+      "arms_hands": "Each hand gripping a chain at shoulder height, fingers wrapped around, elbows bent.",
+      "legs_feet": "Legs extended forward, knees slightly bent, feet together off the ground.",
+      "balance": "Weight hanging on the seat, balanced by the grip."
+    },
+    {
+      "id": "sit_bar_stool_sideways",
+      "name": "Bar stool turned sideways",
+      "framing": "full_body",
+      "props": [
+        "bar stool"
+      ],
+      "orientation": "Seated on a tall stool, body side-on to the viewer.",
+      "torso": "Spine rotated; torso twisted at the waist to face the viewer.",
+      "head": "Head turned toward the viewer over the near shoulder.",
+      "arms_hands": "Near elbow resting on a counter behind; the other hand on the thigh.",
+      "legs_feet": "Both feet on the stool footrest, knees together and pointing away.",
+      "balance": "Weight centered on the seat."
+    }
+  ]
+}

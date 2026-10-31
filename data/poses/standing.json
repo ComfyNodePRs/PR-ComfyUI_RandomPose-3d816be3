@@ -1,0 +1,138 @@
+{
+  "id": "standing",
+  "name": "Standing",
+  "poses": [
+    {
+      "id": "stand_neutral_attention",
+      "name": "Standing straight at attention",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing upright, body square to the viewer.",
+      "torso": "Spine tall, chest lifted, shoulders level and drawn back.",
+      "head": "Head level, chin parallel to the floor, eyes straight ahead.",
+      "arms_hands": "Arms straight at the sides, hands closed loosely with thumbs along the outer thighs.",
+      "legs_feet": "Heels together, toes turned out slightly in a narrow V, knees straight.",
+      "balance": "Weight even on both feet."
+    },
+    {
+      "id": "stand_at_ease_hands_behind",
+      "name": "Standing at ease, hands clasped behind the back",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, body square to the viewer.",
+      "torso": "Spine neutral; torso upright and relaxed, shoulders back.",
+      "head": "Head level, gaze forward.",
+      "arms_hands": "Both arms reach behind the back, one hand loosely holding the other wrist at the small of the back.",
+      "legs_feet": "Feet shoulder-width apart, parallel, knees soft.",
+      "balance": "Weight centered between both feet."
+    },
+    {
+      "id": "stand_arms_crossed",
+      "name": "Standing with arms crossed",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, body turned slightly off square to the viewer.",
+      "torso": "Spine neutral; torso upright, shoulders squared.",
+      "head": "Head level, chin slightly down, eyes on the viewer.",
+      "arms_hands": "Forearms folded across the chest, each hand tucked against the opposite upper arm.",
+      "legs_feet": "Feet hip-width apart, both knees straight.",
+      "balance": "Weight even on both feet."
+    },
+    {
+      "id": "stand_hands_clasped_front",
+      "name": "Standing with hands clasped in front",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, body square to the viewer.",
+      "torso": "Spine flexed; torso upright, shoulders relaxed and slightly rounded forward.",
+      "head": "Head tilted a little forward, gaze toward the viewer.",
+      "arms_hands": "Arms hang straight down in front, fingers interlaced at hip level.",
+      "legs_feet": "Feet together, toes pointing forward.",
+      "balance": "Weight even and still."
+    },
+    {
+      "id": "stand_one_leg_balance",
+      "name": "Standing on one leg",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, body facing the viewer.",
+      "torso": "Spine neutral; torso upright, hips level.",
+      "head": "Head level, eyes fixed on a point ahead.",
+      "arms_hands": "Arms extended out to the sides at shoulder height, palms down.",
+      "legs_feet": "One leg straight and planted; the other knee lifted to hip height, shin hanging down, foot relaxed.",
+      "balance": "Full weight on the standing foot."
+    },
+    {
+      "id": "stand_lean_hands_on_knees",
+      "name": "Leaning forward with hands on knees",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, body side-on to the viewer.",
+      "torso": "Spine neutral; torso hinged forward about forty-five degrees from the hips, back flat.",
+      "head": "Head raised, gaze forward along the ground.",
+      "arms_hands": "Arms straight, palms resting on the front of the knees, fingers wrapped over the kneecaps.",
+      "legs_feet": "Feet hip-width apart, knees bent slightly.",
+      "balance": "Weight on the balls of both feet, braced through the arms."
+    },
+    {
+      "id": "stand_looking_up",
+      "name": "Standing and looking up",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, body facing the viewer.",
+      "torso": "Spine neutral; torso upright, chest open.",
+      "head": "Head tipped back, chin raised, eyes looking straight up overhead.",
+      "arms_hands": "Arms relaxed at the sides, hands open.",
+      "legs_feet": "Feet hip-width apart, knees straight.",
+      "balance": "Weight settled on the heels."
+    },
+    {
+      "id": "stand_stepping_forward",
+      "name": "Stepping forward from standing",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, body three-quarter turned to the viewer.",
+      "torso": "Spine neutral; torso upright, leaning very slightly into the step.",
+      "head": "Head level, gaze forward in the direction of the step.",
+      "arms_hands": "Arms hang loosely, the arm opposite the stepping leg swung a little forward.",
+      "legs_feet": "Front foot just landing heel first a short step ahead; back foot flat, heel beginning to lift.",
+      "balance": "Weight shifting from the back foot onto the front."
+    },
+    {
+      "id": "stand_three_quarter_away",
+      "name": "Standing turned three-quarters away",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, back mostly toward the viewer, body turned three-quarters away.",
+      "torso": "Spine neutral; torso upright, the near shoulder blade visible.",
+      "head": "Head turned toward the far shoulder, face in lost profile.",
+      "arms_hands": "Arms relaxed at the sides.",
+      "legs_feet": "Feet hip-width apart, pointing away from the viewer.",
+      "balance": "Weight even on both feet."
+    },
+    {
+      "id": "stand_hands_on_hips_wide",
+      "name": "Wide stance with both hands on hips",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, body square to the viewer.",
+      "torso": "Spine neutral; torso upright, chest open, shoulders back.",
+      "head": "Chin slightly raised, eyes on the viewer.",
+      "arms_hands": "Both hands on the hips, fingers forward and thumbs back, elbows pointing out to the sides.",
+      "legs_feet": "Feet planted wider than shoulders, toes angled out.",
+      "balance": "Weight even, firmly grounded."
+    },
+    {
+      "id": "stand_thumbs_hooked_hips",
+      "name": "Standing with thumbs hooked at the hips",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, body turned slightly off square to the viewer.",
+      "torso": "Spine neutral; torso upright, shoulders relaxed and slightly back.",
+      "head": "Head level, gaze to one side.",
+      "arms_hands": "Hands resting low at the front of the hips, thumbs hooked forward, fingers hanging loose.",
+      "legs_feet": "Feet hip-width apart, one knee relaxed.",
+      "balance": "Weight resting mostly on the straight leg."
+    }
+  ]
+}

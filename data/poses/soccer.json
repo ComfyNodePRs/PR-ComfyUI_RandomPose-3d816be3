@@ -1,0 +1,195 @@
+{
+  "id": "soccer",
+  "name": "Soccer",
+  "group": "sports",
+  "poses": [
+    {
+      "id": "soc_instep_strike",
+      "name": "Instep shot at contact",
+      "framing": "full_body",
+      "props": [
+        "ball"
+      ],
+      "orientation": "Striking a ball, side-on to the viewer.",
+      "torso": "Spine flexed slightly forward, torso over the ball.",
+      "head": "Head down, eyes on the ball.",
+      "arms_hands": "Arm opposite the kicking leg swung forward and out for balance; other arm back.",
+      "legs_feet": "Plant foot flat beside the ball, knee bent about twenty degrees; kicking leg swinging through with the laces on the ball, ankle locked, toes pointed down.",
+      "balance": "Weight on the plant foot."
+    },
+    {
+      "id": "soc_shot_follow_through",
+      "name": "Shot follow-through",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Finishing a kick, side-on to the viewer.",
+      "torso": "Spine flexed slightly, torso leaning over the kicking leg.",
+      "head": "Head down, eyes forward along the shot.",
+      "arms_hands": "Arms spread wide for balance.",
+      "legs_feet": "Kicking leg swung high forward, knee nearly straight, toes pointed; plant foot rising onto the toes.",
+      "balance": "Weight moving onto the kicking leg as it lands."
+    },
+    {
+      "id": "soc_side_foot_pass",
+      "name": "Side-foot pass",
+      "framing": "full_body",
+      "props": [
+        "ball"
+      ],
+      "orientation": "Passing, three-quarter to the viewer.",
+      "torso": "Spine neutral, torso upright over the ball.",
+      "head": "Head down, eyes on the ball.",
+      "arms_hands": "Arms slightly out from the sides.",
+      "legs_feet": "Plant foot beside the ball pointing at the target; passing foot turned out ninety degrees, inside of the foot striking the ball, ankle locked.",
+      "balance": "Weight on the plant foot."
+    },
+    {
+      "id": "soc_close_dribble",
+      "name": "Close-control dribble",
+      "framing": "full_body",
+      "props": [
+        "ball"
+      ],
+      "orientation": "Jogging with the ball, three-quarter to the viewer.",
+      "torso": "Spine flexed slightly, torso low.",
+      "head": "Head up, eyes forward over the ball.",
+      "arms_hands": "Arms bent and out for balance.",
+      "legs_feet": "Short steps, one foot nudging the ball with the outside of the foot, knees bent.",
+      "balance": "Weight on the balls of the feet."
+    },
+    {
+      "id": "soc_header_jump",
+      "name": "Jumping header",
+      "framing": "full_body",
+      "props": [
+        "ball"
+      ],
+      "orientation": "Airborne, side-on to the viewer.",
+      "torso": "Spine extended then snapping forward, chest arched.",
+      "head": "Forehead meeting the ball, eyes open, neck braced.",
+      "arms_hands": "Both arms raised and bent at shoulder height for lift and space.",
+      "legs_feet": "Knees bent, feet off the ground.",
+      "balance": "Body at the peak of the jump."
+    },
+    {
+      "id": "soc_bicycle_kick",
+      "name": "Bicycle kick, mid-air",
+      "framing": "full_body",
+      "props": [
+        "ball"
+      ],
+      "orientation": "Horizontal in the air, back to the ground, side-on to the viewer.",
+      "torso": "Spine flexed slightly, torso horizontal.",
+      "head": "Crown points toward the landing ground behind the shoulders; face turns upward in profile to the viewer, chin tucked and neck following the horizontal torso, eyes on the ball.",
+      "arms_hands": "Arms flung out to the sides toward the ground to cushion the landing.",
+      "legs_feet": "Kicking leg swung up over the body above head height, foot striking the ball; other leg dropping down.",
+      "balance": "Body suspended, falling backward."
+    },
+    {
+      "id": "soc_chest_trap",
+      "name": "Chest trap",
+      "framing": "upper_body",
+      "props": [
+        "ball"
+      ],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine extended, chest pushed out and up to meet the ball.",
+      "head": "Head tilted down, eyes on the ball at the chest.",
+      "arms_hands": "Arms spread wide and slightly back, palms open.",
+      "legs_feet": "",
+      "balance": "Shoulders draw back as the chest lifts."
+    },
+    {
+      "id": "soc_throw_in",
+      "name": "Throw-in",
+      "framing": "full_body",
+      "props": [
+        "ball"
+      ],
+      "orientation": "Facing the viewer at the touchline.",
+      "torso": "Spine extended, back arched.",
+      "head": "Head up, eyes forward.",
+      "arms_hands": "Ball held behind the head in both hands, fingers spread behind the ball, thumbs nearly touching, elbows bent and pointing forward.",
+      "legs_feet": "Both feet on the ground, one slightly ahead of the other.",
+      "balance": "Weight shifting forward."
+    },
+    {
+      "id": "soc_gk_ready",
+      "name": "Goalkeeper ready stance",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine flexed slightly, torso leaning forward.",
+      "head": "Head up, eyes on the ball.",
+      "arms_hands": "Hands at waist height in front, palms forward, fingers spread.",
+      "legs_feet": "Feet shoulder-width apart, knees bent, heels raised.",
+      "balance": "Weight on the balls of the feet."
+    },
+    {
+      "id": "soc_gk_dive",
+      "name": "Goalkeeper diving save, full extension",
+      "framing": "full_body",
+      "props": [
+        "ball"
+      ],
+      "orientation": "Horizontal in the air, chest facing the viewer.",
+      "torso": "Spine side-bent, body stretched fully.",
+      "head": "Crown points along the outstretched arms; face turns toward the ball with its side visible to the viewer, chin neutral and neck aligned with the sideways body.",
+      "arms_hands": "Both arms extended overhead, hands open with fingers spread, palms toward the ball.",
+      "legs_feet": "Legs extended in line, lower leg straight, upper knee bent.",
+      "balance": "Body suspended sideways in the air."
+    },
+    {
+      "id": "soc_gk_punt",
+      "name": "Goalkeeper punt",
+      "framing": "full_body",
+      "props": [
+        "ball"
+      ],
+      "orientation": "Kicking from the hands, side-on to the viewer.",
+      "torso": "Spine extended, leaning back slightly.",
+      "head": "Head down, eyes on the ball.",
+      "arms_hands": "Ball just released from the hand on the kicking side; other arm flung forward.",
+      "legs_feet": "Kicking leg swinging up, instep striking under the ball at knee height; plant foot flat.",
+      "balance": "Weight on the plant foot."
+    },
+    {
+      "id": "soc_slide_tackle",
+      "name": "Slide tackle",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Sliding on the ground, side-on to the viewer.",
+      "torso": "Spine extended slightly, torso leaning back.",
+      "head": "Crown points toward the ball ahead; face lifts in profile to the viewer, chin slightly raised and neck following the reclined spine, eyes on the ball.",
+      "arms_hands": "Trailing arm extends behind, palm flat on the ground with fingers spread to bear weight; other arm out for balance.",
+      "legs_feet": "Tackling leg extended straight forward along the ground, foot hooked; other leg bent beneath.",
+      "balance": "Weight on the hip and trailing hand."
+    },
+    {
+      "id": "soc_knee_slide",
+      "name": "Celebration knee slide",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Sliding on both knees toward the viewer.",
+      "torso": "Spine extended, chest open.",
+      "head": "Head thrown back, mouth open shouting.",
+      "arms_hands": "Arms spread wide, fists clenched.",
+      "legs_feet": "Both knees on the ground, shins flat behind, toes pointed.",
+      "balance": "Weight on the knees."
+    },
+    {
+      "id": "soc_penalty_stance",
+      "name": "Penalty taker before the run-up",
+      "framing": "full_body",
+      "props": [
+        "soccer ball"
+      ],
+      "orientation": "Standing a few steps behind the ball, facing it, three-quarter to the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head level, eyes fixed forward.",
+      "arms_hands": "Hands on the hips.",
+      "legs_feet": "Feet together, knees soft.",
+      "balance": "Weight even."
+    }
+  ]
+}

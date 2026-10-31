@@ -1,0 +1,172 @@
+{
+  "id": "skiing",
+  "name": "Skiing",
+  "group": "sports",
+  "poses": [
+    {
+      "id": "ski_parallel_turn",
+      "name": "Parallel turn with angulation",
+      "framing": "full_body",
+      "props": [
+        "skis",
+        "ski poles"
+      ],
+      "orientation": "Mid-turn on skis, facing downhill toward the viewer.",
+      "torso": "Spine side-bent so the upper body tilts toward the outside of the turn, chest facing downhill.",
+      "head": "Head level, facing downhill, eyes ahead.",
+      "arms_hands": "Hands forward and apart at waist height, elbows bent about ninety degrees, each hand wrapped around a pole grip with the thumb on top, wrists straight, pole tips angled back.",
+      "legs_feet": "Skis parallel and hip-width apart, knees bent about thirty degrees, knees and hips angled into the slope, outside leg longer than the inside leg.",
+      "balance": "Weight mostly on the outside, downhill ski."
+    },
+    {
+      "id": "ski_tuck",
+      "name": "Downhill racing tuck",
+      "framing": "full_body",
+      "props": [
+        "skis",
+        "ski poles"
+      ],
+      "orientation": "Crouched low on skis, side-on to the viewer.",
+      "torso": "Spine flexed with the back flat and near horizontal, chest low over the thighs.",
+      "head": "Crown points forward along the near-horizontal back; face lifts in profile to the viewer, chin forward and neck following the low spine, eyes ahead.",
+      "arms_hands": "Hands together in front of the chin, forearms near horizontal, elbows ahead of the knees; fists wrapped around the pole grips, poles tucked under the arms along the ribs, tips behind.",
+      "legs_feet": "Skis parallel and hip-width apart, knees deeply bent, ankles flexed, hips just above knee height.",
+      "balance": "Weight centered over the middle of the feet."
+    },
+    {
+      "id": "ski_moguls",
+      "name": "Mogul absorption",
+      "framing": "full_body",
+      "props": [
+        "skis",
+        "ski poles"
+      ],
+      "orientation": "Skiing the fall line, facing the viewer, cresting a mogul.",
+      "torso": "Spine flexed, upper body quiet and square to the fall line.",
+      "head": "Head steady and level, eyes on the next bump.",
+      "arms_hands": "Both hands forward at waist height, elbows bent, fists wrapped around the pole grips with thumbs on top; one pole tip reaching forward to plant on the crest.",
+      "legs_feet": "Skis parallel and close, knees pulled up high toward the chest to absorb the bump, hips flexed about ninety degrees.",
+      "balance": "Weight centered over both skis."
+    },
+    {
+      "id": "ski_powder",
+      "name": "Deep powder stance",
+      "framing": "full_body",
+      "props": [
+        "skis",
+        "ski poles"
+      ],
+      "orientation": "Skiing deep snow, facing the viewer.",
+      "torso": "Spine neutral, torso upright with a slight forward lean.",
+      "head": "Head up, eyes ahead down the fall line.",
+      "arms_hands": "Arms forward and apart at waist height, elbows bent, hands wrapped around the pole grips with thumbs on top, pole tips angled back.",
+      "legs_feet": "Feet and skis close together, knees touching lightly, knees and ankles bent about thirty degrees.",
+      "balance": "Weight centered evenly on both skis."
+    },
+    {
+      "id": "ski_slalom_block",
+      "name": "Slalom gate cross-block",
+      "framing": "full_body",
+      "props": [
+        "skis",
+        "ski poles",
+        "slalom gate"
+      ],
+      "orientation": "Leaning hard into a slalom turn, three-quarter to the viewer.",
+      "torso": "Spine side-bent, upper body crossing inside the line of the gate.",
+      "head": "Head level, eyes on the next gate.",
+      "arms_hands": "Outside arm bent, forearm raised and crossing in front of the body, fist and pole grip pushing the gate pole aside; inside hand forward and low, pole tip back.",
+      "legs_feet": "Skis parallel and on edge, outside leg long, inside knee bent about seventy degrees, knees and hips angled into the hill.",
+      "balance": "Weight on the outside ski."
+    },
+    {
+      "id": "ski_aerial_spread",
+      "name": "Aerial spread jump",
+      "framing": "full_body",
+      "props": [
+        "skis",
+        "ski poles"
+      ],
+      "orientation": "Airborne after a jump, facing the viewer.",
+      "torso": "Spine slightly extended, chest open.",
+      "head": "Head up, eyes forward.",
+      "arms_hands": "Arms straight and spread wide above shoulder height, fists around the pole grips, poles angled outward.",
+      "legs_feet": "Legs straight and spread wide in a V about ninety degrees apart, skis angled outward, toes pointed.",
+      "balance": "Body suspended mid-air, no snow contact."
+    },
+    {
+      "id": "ski_carving",
+      "name": "Ski carving lean",
+      "framing": "full_body",
+      "props": [
+        "skis",
+        "ski poles"
+      ],
+      "orientation": "Carving a turn, three-quarter to the viewer, body inclined steeply into the turn.",
+      "torso": "Spine side-bent toward the outside of the turn, shoulders angled parallel to the slope.",
+      "head": "Head level, eyes toward the turn exit.",
+      "arms_hands": "Inside hand low and forward near the snow; outside hand forward at waist height; both fists wrapped around the pole grips, poles trailing.",
+      "legs_feet": "Skis on high edge, outside leg long and nearly straight, inside knee bent about eighty degrees, inside hip close to the snow.",
+      "balance": "Weight on the outside ski edge, inside ski lightly loaded."
+    },
+    {
+      "id": "ski_pole_plant",
+      "name": "Pole plant",
+      "framing": "full_body",
+      "props": [
+        "skis",
+        "ski poles"
+      ],
+      "orientation": "Starting a turn, facing downhill toward the viewer.",
+      "torso": "Spine flexed slightly forward, upper body facing downhill.",
+      "head": "Head level, eyes downhill.",
+      "arms_hands": "Downhill arm forward, elbow bent, wrist flicking so the pole tip plants beside and ahead of the downhill ski tip; other hand forward at waist height. Fingers wrapped around both grips, thumbs on top.",
+      "legs_feet": "Skis parallel, knees and ankles bent about thirty degrees.",
+      "balance": "Weight forward over the balls of the feet."
+    },
+    {
+      "id": "ski_snowplough",
+      "name": "Snowplough beginner",
+      "framing": "full_body",
+      "props": [
+        "skis",
+        "ski poles"
+      ],
+      "orientation": "Sliding slowly downhill, facing the viewer.",
+      "torso": "Spine neutral, torso upright with a slight forward lean.",
+      "head": "Head up, eyes forward.",
+      "arms_hands": "Arms forward and apart at waist height, elbows bent, hands around the pole grips, pole tips behind.",
+      "legs_feet": "Ski tips close together and tails pushed apart in a wedge, knees bent about twenty degrees and turned slightly inward, skis on their inside edges.",
+      "balance": "Weight centered evenly on both skis."
+    },
+    {
+      "id": "ski_xc_stride",
+      "name": "Cross-country diagonal stride",
+      "framing": "full_body",
+      "props": [
+        "cross-country skis",
+        "ski poles"
+      ],
+      "orientation": "Classic diagonal stride, side-on to the viewer.",
+      "torso": "Spine neutral, torso leaning forward about thirty degrees.",
+      "head": "Head up, eyes ahead along the track.",
+      "arms_hands": "Arm opposite the front leg reaching forward, elbow slightly bent, pole planted near the front foot and angled back; other arm extended back past the hip, hand opening on the grip at the end of the push.",
+      "legs_feet": "Front leg bent about thirty degrees, gliding on its ski; rear leg extended back after the kick, knee nearly straight, rear ski tail lifted slightly off the snow.",
+      "balance": "Weight fully on the gliding front ski."
+    },
+    {
+      "id": "ski_jump_v",
+      "name": "Ski jump flight, V style",
+      "framing": "full_body",
+      "props": [
+        "ski jumping skis"
+      ],
+      "orientation": "In flight, side-on to the viewer, body laid forward over the skis.",
+      "torso": "Spine neutral and long, hips bent only about fifteen degrees, torso nearly parallel to the skis.",
+      "head": "Crown points forward along the nearly horizontal torso; face angles ahead in profile to the viewer, chin slightly forward and neck aligned with the spine.",
+      "arms_hands": "Arms straight along the sides of the body, held slightly out from the hips, palms facing down.",
+      "legs_feet": "Legs straight and slightly apart, knees nearly locked, ankles flexed forward. Skis spread in a V about thirty degrees, tails close, tips wide.",
+      "balance": "Body in flight, no contact."
+    }
+  ]
+}

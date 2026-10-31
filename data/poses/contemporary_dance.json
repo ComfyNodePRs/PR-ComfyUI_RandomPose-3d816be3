@@ -1,0 +1,126 @@
+{
+  "id": "contemporary_dance",
+  "name": "Contemporary and modern dance",
+  "poses": [
+    {
+      "id": "cont_contraction",
+      "name": "Graham contraction",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Seated on the floor, body side-on to the viewer.",
+      "torso": "Spine flexed into a deep C-curve from the pelvis, back rounded.",
+      "head": "Crown points down toward the lap; face turns inward toward the chest in profile to the viewer; chin tucked; neck rounds with the deep C-curve.",
+      "arms_hands": "Arms rounded forward in front of the chest, hands open.",
+      "legs_feet": "Soles of the feet together, knees out to the sides.",
+      "balance": "Weight on the sit bones."
+    },
+    {
+      "id": "cont_tilt",
+      "name": "Tilt / layout",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Balancing on one leg, body facing the viewer.",
+      "torso": "Spine side-bent, torso tilted away from the raised leg.",
+      "head": "Head in line with the tilted spine.",
+      "arms_hands": "Arms extended in one line with the torso.",
+      "legs_feet": "Supporting leg straight; other leg straight and raised high to the side.",
+      "balance": "Full weight on the supporting foot."
+    },
+    {
+      "id": "cont_floor_spiral",
+      "name": "Floor spiral",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Lying on the floor, rotating, side-on to the viewer.",
+      "torso": "Spine rotated, hips turned the opposite way from the chest.",
+      "head": "Crown points along the floor behind the shoulder; face turns away from the viewer, with cheek near the floor; chin slightly tucked; neck follows the rotated side-lying spine.",
+      "arms_hands": "One arm extended along the floor overhead; other arm reaching across the body.",
+      "legs_feet": "Knees bent and stacked.",
+      "balance": "Weight on the side of the hip and shoulder."
+    },
+    {
+      "id": "cont_reach_and_fall",
+      "name": "Reach and fall",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Leaning off balance, three-quarter to the viewer.",
+      "torso": "Spine extended, torso tilting forward past the feet.",
+      "head": "Head lifted, eyes along the reaching arm.",
+      "arms_hands": "One arm reaching long forward and up; other arm trailing behind.",
+      "legs_feet": "Front foot just stepping forward to catch the fall; rear leg straight.",
+      "balance": "Weight falling forward."
+    },
+    {
+      "id": "cont_parallel_releve_arms_open",
+      "name": "Parallel relevé, arms open",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing on the balls of the feet, body facing the viewer.",
+      "torso": "Spine extended slightly, chest open.",
+      "head": "Head tipped back slightly.",
+      "arms_hands": "Arms open wide to the sides, palms up.",
+      "legs_feet": "Feet parallel and together, heels raised.",
+      "balance": "Weight on the balls of the feet."
+    },
+    {
+      "id": "cont_low_lunge_reach",
+      "name": "Low lunge with spiral reach",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Deep lunge, side-on to the viewer.",
+      "torso": "Spine rotated, chest turned toward the viewer.",
+      "head": "Head turned up toward the raised hand.",
+      "arms_hands": "Top arm reaching straight up; lower hand on the floor inside the front foot.",
+      "legs_feet": "Front knee bent past ninety degrees; back leg straight, back knee off the floor.",
+      "balance": "Weight on the front foot and lower hand."
+    },
+    {
+      "id": "cont_curled_kneel",
+      "name": "Kneeling curl",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Kneeling, side-on to the viewer.",
+      "torso": "Spine flexed fully, torso curled over the thighs.",
+      "head": "Head tucked to the knees.",
+      "arms_hands": "Arms wrapped around the head.",
+      "legs_feet": "Knees together, sitting on the heels.",
+      "balance": "Weight on the heels and knees."
+    },
+    {
+      "id": "cont_attitude_turn",
+      "name": "Turning attitude, parallel",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Turning on one leg, three-quarter to the viewer.",
+      "torso": "Spine rotated with the turn.",
+      "head": "Head following the turn.",
+      "arms_hands": "Arms wrapped around the torso.",
+      "legs_feet": "Supporting leg straight on the ball of the foot; other knee bent and lifted in front at hip height, foot flexed.",
+      "balance": "Weight on the ball of the supporting foot."
+    },
+    {
+      "id": "cont_backbend_floor_hand",
+      "name": "Side arch with one hand on the floor",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Arching sideways, chest facing the viewer.",
+      "torso": "Spine side-bent into a deep arc.",
+      "head": "Crown points toward the floor hand; face turns down toward the viewer; chin slightly lifted; neck follows the sideways spinal arc.",
+      "arms_hands": "One palm presses the floor with fingers spread and elbow soft; other arm arcs overhead.",
+      "legs_feet": "Feet wide apart, knees bent.",
+      "balance": "Weight on both feet and the floor hand."
+    },
+    {
+      "id": "cont_suspended_leap",
+      "name": "Stag leap",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Airborne, side-on to the viewer.",
+      "torso": "Spine extended, chest lifted.",
+      "head": "Head lifted, gaze forward.",
+      "arms_hands": "Arms raised overhead in a wide V.",
+      "legs_feet": "Front knee bent with the foot under the knee; back leg straight behind, both near horizontal.",
+      "balance": "Body suspended at the peak."
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "id": "mood_bored",
+  "name": "Mood: bored",
+  "group": "mood",
+  "poses": [
+    {
+      "id": "chin_on_hand_bored",
+      "name": "Bored, cheek on palm at a table",
+      "framing": "upper_body",
+      "props": [
+        "table"
+      ],
+      "orientation": "Seated at a table, body three-quarter turned to the viewer.",
+      "torso": "Spine neutral; torso leaning forward onto one elbow.",
+      "head": "Head tilted, cheek squashed into the palm, eyes half closed.",
+      "arms_hands": "One elbow planted on the table, palm cupping the cheek; the other forearm lying flat on the table.",
+      "legs_feet": "",
+      "balance": "Weight leaning onto the planted elbow."
+    },
+    {
+      "id": "bored_slouch_scroll",
+      "name": "Slouched, scrolling on a phone",
+      "framing": "full_body",
+      "props": [
+        "chair",
+        "phone"
+      ],
+      "orientation": "Seated, facing the viewer.",
+      "torso": "Spine flexed, slid low in the chair.",
+      "head": "Head bowed toward the phone.",
+      "arms_hands": "One hand holds a phone near the lap, thumb moving over the screen; other arm hangs over the chair side.",
+      "legs_feet": "Legs stretched out.",
+      "balance": "Weight sunk into the seat."
+    },
+    {
+      "id": "bored_drumming_fingers",
+      "name": "Drumming fingers on a table",
+      "framing": "upper_body",
+      "props": [
+        "table"
+      ],
+      "orientation": "Seated, three-quarter to the viewer.",
+      "torso": "Spine flexed slightly.",
+      "head": "Head resting on one fist, eyes half closed.",
+      "arms_hands": "One elbow on the table, fist under the cheek; other hand flat with the fingers tapping.",
+      "legs_feet": "",
+      "balance": "Weight on the elbow."
+    },
+    {
+      "id": "bored_lying_upside_down_couch",
+      "name": "Upside down on a sofa",
+      "framing": "full_body",
+      "props": [
+        "sofa"
+      ],
+      "orientation": "Lying on the back on a sofa, head hanging off the seat edge.",
+      "torso": "Spine extended over the edge.",
+      "head": "Crown points down toward the floor below the hips; face hangs upside down toward the viewer, chin lifted from the chest, neck following the back arch.",
+      "arms_hands": "Arms dangling toward the floor.",
+      "legs_feet": "Legs up over the backrest.",
+      "balance": "Weight on the upper back."
+    },
+    {
+      "id": "bored_sigh_arms_crossed",
+      "name": "Sighing, arms crossed",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, facing the viewer.",
+      "torso": "Spine flexed slightly, slouching.",
+      "head": "Head tilted back, eyes rolled up.",
+      "arms_hands": "Arms crossed loosely.",
+      "legs_feet": "Weight on one leg, other knee bent.",
+      "balance": "Weight on the straight leg."
+    },
+    {
+      "id": "bored_kicking_ground",
+      "name": "Scuffing the ground with a toe",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, three-quarter to the viewer.",
+      "torso": "Spine flexed slightly.",
+      "head": "Head down, eyes on the foot.",
+      "arms_hands": "Hands tucked behind the back.",
+      "legs_feet": "One foot scuffing the ground with the toe.",
+      "balance": "Weight on the other foot."
+    },
+    {
+      "id": "bored_cheek_squash_both",
+      "name": "Both cheeks squashed in the hands",
+      "framing": "upper_body",
+      "props": [
+        "table"
+      ],
+      "orientation": "Seated at a table, facing the viewer.",
+      "torso": "Spine flexed forward.",
+      "head": "Face squashed upward by the palms, lips pushed out, eyes rolled up.",
+      "arms_hands": "Elbows wide apart on the table, palms pressing both cheeks inward.",
+      "legs_feet": "",
+      "balance": "Weight on the elbows."
+    },
+    {
+      "id": "bored_twirling_pen",
+      "name": "Twirling a pen",
+      "framing": "upper_body",
+      "props": [
+        "pen"
+      ],
+      "orientation": "Seated, three-quarter to the viewer.",
+      "torso": "Spine flexed slightly.",
+      "head": "Head resting on one hand, eyes on the pen.",
+      "arms_hands": "Pen balanced between the index and middle fingers of the free hand.",
+      "legs_feet": "",
+      "balance": "Weight on the elbow."
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "mood_frustrated",
+  "name": "Mood: frustrated",
+  "group": "mood",
+  "poses": [
+    {
+      "id": "emo_arms_crossed_defensive",
+      "name": "Arms crossed, defensive",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, body turned partly away from the viewer.",
+      "torso": "Spine flexed slightly, shoulders hunched.",
+      "head": "Chin down, eyes looking sideways at the viewer.",
+      "arms_hands": "Arms crossed tightly high on the chest, fists tucked under.",
+      "legs_feet": "Feet together, one foot turned away.",
+      "balance": "Weight on the back foot."
+    },
+    {
+      "id": "frust_hands_in_hair",
+      "name": "Hands gripping the hair",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine flexed.",
+      "head": "Head bowed, eyes squeezed shut.",
+      "arms_hands": "Both hands gripping the hair at the temples, elbows forward.",
+      "legs_feet": "",
+      "balance": "Shoulders raised."
+    },
+    {
+      "id": "frust_face_palm",
+      "name": "Face palm",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine flexed slightly.",
+      "head": "Head bowed into the hand.",
+      "arms_hands": "One palm covering the eyes and forehead.",
+      "legs_feet": "",
+      "balance": "Shoulders dropped."
+    },
+    {
+      "id": "frust_throwing_hands_up",
+      "name": "Throwing the hands up",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine extended.",
+      "head": "Head tipped back, eyes rolled.",
+      "arms_hands": "Both hands thrown up beside the head, palms out.",
+      "legs_feet": "",
+      "balance": "Shoulders raised."
+    },
+    {
+      "id": "frust_pinch_bridge_nose",
+      "name": "Pinching the bridge of the nose",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Three-quarter to the viewer.",
+      "torso": "Spine flexed slightly.",
+      "head": "Head bowed, eyes closed.",
+      "arms_hands": "Thumb and index finger pinching the bridge of the nose; other hand on the hip.",
+      "legs_feet": "",
+      "balance": "Shoulders tense."
+    },
+    {
+      "id": "frust_hands_on_hips_exhale",
+      "name": "Hands on hips, exhaling",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, facing the viewer.",
+      "torso": "Spine flexed slightly.",
+      "head": "Head tipped back, cheeks puffed.",
+      "arms_hands": "Hands on the hips.",
+      "legs_feet": "Feet apart.",
+      "balance": "Weight even."
+    },
+    {
+      "id": "frust_head_on_desk",
+      "name": "Forehead on the desk",
+      "framing": "upper_body",
+      "props": [
+        "desk"
+      ],
+      "orientation": "Seated, side-on to the viewer.",
+      "torso": "Spine flexed.",
+      "head": "Crown points forward across the desk; face points down with forehead pressed flat, hidden from the viewer, chin tucked, neck rounded with the spine.",
+      "arms_hands": "Arms flat on the desk either side of the head.",
+      "legs_feet": "",
+      "balance": "Weight on the desk."
+    },
+    {
+      "id": "frust_kicking_air",
+      "name": "Stamping a foot",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, facing the viewer.",
+      "torso": "Spine flexed.",
+      "head": "Head down.",
+      "arms_hands": "Fists at the sides.",
+      "legs_feet": "One foot stamping down.",
+      "balance": "Weight on the stamping foot."
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "id": "mood_calm",
+  "name": "Mood: calm",
+  "group": "mood",
+  "poses": [
+    {
+      "id": "calm_still_hands_clasped",
+      "name": "Standing still, hands loosely clasped",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, facing the viewer.",
+      "torso": "Spine neutral, shoulders dropped.",
+      "head": "Head level, eyes soft.",
+      "arms_hands": "Hands loosely clasped in front at waist height.",
+      "legs_feet": "Feet hip-width apart.",
+      "balance": "Weight even."
+    },
+    {
+      "id": "calm_seated_meditation",
+      "name": "Seated meditation",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Sitting cross-legged, facing the viewer.",
+      "torso": "Spine neutral and tall.",
+      "head": "Head level, eyes closed.",
+      "arms_hands": "Hands resting palm up on the knees.",
+      "legs_feet": "Legs crossed at the shins.",
+      "balance": "Weight on the sit bones."
+    },
+    {
+      "id": "calm_slow_exhale",
+      "name": "Slow exhale, shoulders dropped",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral, shoulders dropped low.",
+      "head": "Head tilted back slightly, eyes closed, lips parted.",
+      "arms_hands": "Arms hanging loose at the sides.",
+      "legs_feet": "",
+      "balance": "Shoulders relaxed down."
+    },
+    {
+      "id": "calm_gazing_horizon",
+      "name": "Gazing at the horizon",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, back three-quarter to the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head level, eyes toward the far distance.",
+      "arms_hands": "Arms relaxed at the sides.",
+      "legs_feet": "Feet apart.",
+      "balance": "Weight even."
+    },
+    {
+      "id": "calm_cup_both_hands",
+      "name": "Holding a cup with both hands",
+      "framing": "upper_body",
+      "props": [
+        "mug"
+      ],
+      "orientation": "Seated, facing the viewer.",
+      "torso": "Spine flexed slightly.",
+      "head": "Head tilted, eyes lowered to the mug.",
+      "arms_hands": "Mug held at chest height in both hands, fingers wrapped around it.",
+      "legs_feet": "",
+      "balance": "Shoulders relaxed."
+    },
+    {
+      "id": "calm_sitting_by_water",
+      "name": "Sitting with knees drawn up",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Sitting on the ground, back three-quarter to the viewer.",
+      "torso": "Spine flexed slightly.",
+      "head": "Head turned to the side, gaze distant.",
+      "arms_hands": "Arms around the knees.",
+      "legs_feet": "Knees bent, feet flat.",
+      "balance": "Weight on the sit bones."
+    },
+    {
+      "id": "calm_face_to_sun",
+      "name": "Eyes closed, face tilted to the sun",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine extended slightly.",
+      "head": "Head tilted back, eyes closed.",
+      "arms_hands": "Arms relaxed at the sides.",
+      "legs_feet": "",
+      "balance": "Shoulders relaxed."
+    },
+    {
+      "id": "calm_slow_walk_hands_behind",
+      "name": "Walking slowly, hands behind the back",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Walking, side-on to the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head level, gaze down slightly.",
+      "arms_hands": "Hands clasped behind the back.",
+      "legs_feet": "Short slow stride.",
+      "balance": "Weight moving forward."
+    },
+    {
+      "id": "calm_lying_hands_on_belly",
+      "name": "Lying still, hands on the belly",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Lying on the back, side-on to the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Crown points away along the floor; face angles up in profile to the viewer, chin neutral, neck aligned with the spine.",
+      "arms_hands": "Hands resting on the belly, fingers loosely laced.",
+      "legs_feet": "Legs straight, slightly apart.",
+      "balance": "Whole body resting."
+    },
+    {
+      "id": "calm_kneeling_still",
+      "name": "Kneeling still, hands on the thighs",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Kneeling, facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head bowed slightly, eyes closed.",
+      "arms_hands": "Hands resting on the thighs.",
+      "legs_feet": "Sitting on the heels.",
+      "balance": "Weight on the heels."
+    }
+  ]
+}

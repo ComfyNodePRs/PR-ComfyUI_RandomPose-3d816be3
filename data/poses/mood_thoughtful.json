@@ -1,0 +1,105 @@
+{
+  "id": "mood_thoughtful",
+  "name": "Mood: thoughtful",
+  "group": "mood",
+  "poses": [
+    {
+      "id": "emo_thinking_chin",
+      "name": "Thinking, hand at the chin",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Standing, three-quarter to the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head tilted, eyes up and to the side.",
+      "arms_hands": "One arm across the waist supporting the other elbow; that hand at the chin, thumb under the jaw, index finger along the cheek.",
+      "legs_feet": "",
+      "balance": "Shoulders level."
+    },
+    {
+      "id": "emo_shrug",
+      "name": "Shrugging",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Standing, facing the viewer.",
+      "torso": "Spine neutral, shoulders raised to the ears.",
+      "head": "Head tilted, eyebrows raised.",
+      "arms_hands": "Elbows bent at the sides, forearms out, palms turned up and open.",
+      "legs_feet": "",
+      "balance": "Shoulders lifted high."
+    },
+    {
+      "id": "thought_finger_lips",
+      "name": "Finger resting on the lips",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Three-quarter to the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Eyes looking away.",
+      "arms_hands": "Index finger resting vertically on the lips, other fingers curled.",
+      "legs_feet": "",
+      "balance": "Shoulders level."
+    },
+    {
+      "id": "thought_gaze_out_window",
+      "name": "Distant gaze in profile",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Profile to the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head turned toward the distance.",
+      "arms_hands": "Arms folded loosely.",
+      "legs_feet": "",
+      "balance": "Shoulders relaxed."
+    },
+    {
+      "id": "thought_pen_to_lip",
+      "name": "Pen tapping the lip",
+      "framing": "upper_body",
+      "props": [
+        "pen"
+      ],
+      "orientation": "Seated, three-quarter to the viewer.",
+      "torso": "Spine flexed slightly.",
+      "head": "Eyes up and to the side.",
+      "arms_hands": "Pen end resting against the lower lip.",
+      "legs_feet": "",
+      "balance": "Shoulders relaxed."
+    },
+    {
+      "id": "thought_hand_rubbing_chin",
+      "name": "Rubbing the chin",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Eyes narrowed.",
+      "arms_hands": "Thumb and fingers on either side of the chin.",
+      "legs_feet": "",
+      "balance": "Shoulders level."
+    },
+    {
+      "id": "thought_walking_slow_head_down",
+      "name": "Walking slowly, lost in thought",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Walking, side-on to the viewer.",
+      "torso": "Spine flexed slightly.",
+      "head": "Head down.",
+      "arms_hands": "Hands clasped behind the back.",
+      "legs_feet": "Slow step.",
+      "balance": "Weight moving forward."
+    },
+    {
+      "id": "thought_temple_finger",
+      "name": "Finger on the temple",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head tilted.",
+      "arms_hands": "Index finger touching the temple, elbow raised.",
+      "legs_feet": "",
+      "balance": "Shoulders level."
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "id": "gymnastics",
+  "name": "Gymnastics",
+  "poses": [
+    {
+      "id": "gymn_handstand",
+      "name": "Handstand",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Inverted, body vertical and side-on to the viewer.",
+      "torso": "Spine neutral; torso straight, ribs pulled in, straight line from hands to toes.",
+      "head": "Crown points straight down between the arms; face turns toward the floor, upside down in profile to the viewer; chin slightly tucked; neck continues the straight inverted spine.",
+      "arms_hands": "Arms straight and vertical, shoulders fully open; hands flat shoulder-width apart, fingers spread and pointing forward.",
+      "legs_feet": "Legs straight and together, knees locked, toes pointed to the ceiling.",
+      "balance": "Full weight on the hands, balanced through the fingertips and heels of the hands."
+    },
+    {
+      "id": "gymn_cartwheel_inverted",
+      "name": "Cartwheel, inverted midpoint",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Inverted sideways, chest facing the viewer, body in an X.",
+      "torso": "Spine neutral; torso vertical, straight.",
+      "head": "Crown points straight down between the arms; face turns toward the floor, upside down and toward the viewer; chin slightly tucked; neck continues the sideways inverted spine.",
+      "arms_hands": "Both arms straight, hands planted flat on the floor shoulder-width apart in line with the path, fingers spread.",
+      "legs_feet": "Legs straight and split wide in a V overhead, toes pointed.",
+      "balance": "Full weight on the hands."
+    },
+    {
+      "id": "gymn_bridge_kickover",
+      "name": "Back walkover, legs splitting overhead",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Inverted backbend, body side-on to the viewer.",
+      "torso": "Spine extended; back arched, belly facing up.",
+      "head": "Crown points down between the arms; face turns toward the floor, upside down in profile to the viewer; chin slightly lifted; neck follows the backward spinal arc.",
+      "arms_hands": "Arms straight overhead, hands flat on the floor shoulder-width apart, fingers spread and pointing toward the feet.",
+      "legs_feet": "Push leg bent, ball of the foot leaving the floor; lead leg kicked straight up and over toward the hands, toes pointed.",
+      "balance": "Weight shifting onto the hands."
+    },
+    {
+      "id": "gymn_l_sit_parallettes",
+      "name": "L-sit on parallettes",
+      "framing": "full_body",
+      "props": [
+        "parallettes"
+      ],
+      "orientation": "Supported off the floor in an L shape, body side-on to the viewer.",
+      "torso": "Spine neutral; torso upright, shoulders pressed down.",
+      "head": "Head neutral, gaze forward.",
+      "arms_hands": "Arms straight and locked, hands gripping the parallettes either side of the hips, fingers wrapped forward, thumbs around.",
+      "legs_feet": "Legs straight and together, held horizontal at hip height, toes pointed.",
+      "balance": "Full weight on the hands."
+    },
+    {
+      "id": "gymn_rings_support",
+      "name": "Rings support hold",
+      "framing": "full_body",
+      "props": [
+        "gymnastic rings"
+      ],
+      "orientation": "Supported above the rings, body facing the viewer.",
+      "torso": "Spine neutral; torso upright, straight.",
+      "head": "Crown points straight up; face turns toward the viewer; chin level; neck continues the upright spine.",
+      "arms_hands": "Arms locked straight down, hands gripping the rings beside the hips, fingers and thumbs wrapped, rings turned out so the palms face forward.",
+      "legs_feet": "Legs straight and together, toes pointed down.",
+      "balance": "Full weight on the hands."
+    },
+    {
+      "id": "gymn_landing_salute",
+      "name": "Landing salute",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, body facing the viewer.",
+      "torso": "Spine extended; torso upright, chest lifted, slight arch.",
+      "head": "Chin raised, gaze over the viewer.",
+      "arms_hands": "Both arms raised in a high V, fingers together, palms facing forward.",
+      "legs_feet": "Feet together, heels touching, knees straight.",
+      "balance": "Weight even and still."
+    },
+    {
+      "id": "gymn_beam_scale",
+      "name": "Arabesque scale on a beam",
+      "framing": "full_body",
+      "props": [
+        "balance beam"
+      ],
+      "orientation": "Balancing on one leg on a beam, body side-on to the viewer.",
+      "torso": "Spine extended; torso tipped forward, chest lifted.",
+      "head": "Head lifted, gaze along the beam.",
+      "arms_hands": "Arms extended out to the sides at shoulder height, palms down, fingers extended.",
+      "legs_feet": "Standing leg straight, foot along the beam; other leg raised straight behind above hip height, toes pointed.",
+      "balance": "Full weight on the standing foot."
+    },
+    {
+      "id": "gymn_straddle_jump",
+      "name": "Straddle jump",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Airborne, body facing the viewer.",
+      "torso": "Spine neutral; torso upright, slight forward lean.",
+      "head": "Head level, gaze forward.",
+      "arms_hands": "Arms straight out to the sides at shoulder height reaching toward the toes, palms down, fingers extended.",
+      "legs_feet": "Legs straight and split wide to the sides at hip height, toes pointed.",
+      "balance": "Body suspended at the peak."
+    },
+    {
+      "id": "gymn_pike_jump",
+      "name": "Pike jump",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Airborne, body side-on to the viewer.",
+      "torso": "Spine flexed; torso folded forward toward the legs.",
+      "head": "Crown points forward toward the toes; face turns toward the toes in profile to the viewer; chin tucked; neck rounds with the folded spine.",
+      "arms_hands": "Arms reaching forward over the legs, palms down, fingertips toward the toes.",
+      "legs_feet": "Legs straight and together, raised horizontal in front.",
+      "balance": "Body suspended at the peak."
+    },
+    {
+      "id": "gymn_floor_y_balance",
+      "name": "Y scale (side balance)",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing on one leg, body facing the viewer.",
+      "torso": "Spine neutral; torso upright, tilted slightly away from the raised leg.",
+      "head": "Head level, gaze forward.",
+      "arms_hands": "Hand on the raised-leg side holding the raised heel overhead, fingers wrapped; other arm extended out to the side at shoulder height, palm down.",
+      "legs_feet": "Standing leg straight, foot flat, toes forward; other leg raised straight up beside the head, toe pointed.",
+      "balance": "Full weight on the standing foot."
+    },
+    {
+      "id": "gymn_split_leap",
+      "name": "Split leap, mid-air",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Airborne in a split, body side-on to the viewer.",
+      "torso": "Spine extended slightly, chest lifted.",
+      "head": "Head lifted, gaze forward.",
+      "arms_hands": "Arm on the front-leg side extended forward at shoulder height, other arm out to the side, palms down, fingers extended.",
+      "legs_feet": "Legs split front and back at one hundred eighty degrees, knees straight, toes pointed.",
+      "balance": "Body suspended at the peak."
+    },
+    {
+      "id": "gymn_round_off",
+      "name": "Round-off, inverted",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Inverted, side-on to the viewer, body vertical mid-turn.",
+      "torso": "Spine neutral, torso vertical, hips completing a quarter turn so the chest turns back toward the starting direction.",
+      "head": "Crown points straight down between the arms; face turns toward the hands, upside down in profile to the viewer; chin slightly tucked; neck continues the straight inverted spine.",
+      "arms_hands": "Arms straight; first hand planted turned sideways, second hand planted turned in, fingers spread.",
+      "legs_feet": "Legs snapped together overhead, straight, toes pointed.",
+      "balance": "Full weight on the hands, pushing off through the shoulders."
+    },
+    {
+      "id": "gymn_straddle_sit",
+      "name": "Straddle sit",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Seated on the floor, body facing the viewer.",
+      "torso": "Spine neutral and tall.",
+      "head": "Head level, gaze forward.",
+      "arms_hands": "Arms raised straight out to the sides at shoulder height, palms down, fingers extended.",
+      "legs_feet": "Legs straight and wide apart, kneecaps facing up, toes pointed.",
+      "balance": "Weight on the sit bones."
+    },
+    {
+      "id": "gymn_v_sit",
+      "name": "V-sit",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Balanced on the seat in a tight V, side-on to the viewer.",
+      "torso": "Spine neutral, torso inclined back about forty-five degrees.",
+      "head": "Head in line with the spine.",
+      "arms_hands": "Arms straight, reaching up beside the legs, palms facing each other.",
+      "legs_feet": "Legs straight and together, raised about sixty degrees from the floor, toes pointed.",
+      "balance": "Weight on the sit bones."
+    },
+    {
+      "id": "gymn_pike_sit",
+      "name": "Pike sit",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Seated, side-on to the viewer.",
+      "torso": "Spine flexed forward, torso folded over the legs.",
+      "head": "Crown points forward toward the knees; face turns down toward the knees in profile to the viewer; chin tucked; neck rounds with the folded spine.",
+      "arms_hands": "Hands holding the ankles, fingers wrapped around, elbows bent down beside the shins.",
+      "legs_feet": "Legs straight and together, toes pointed.",
+      "balance": "Weight on the sit bones."
+    },
+    {
+      "id": "gymn_iron_cross",
+      "name": "Iron cross on rings",
+      "framing": "full_body",
+      "props": [
+        "gymnastic rings"
+      ],
+      "orientation": "Suspended in a cross, body facing the viewer.",
+      "torso": "Spine neutral, torso vertical.",
+      "head": "Crown points straight up toward the rig; face turns forward toward the viewer; chin level; neck continues the vertical hanging spine.",
+      "arms_hands": "Arms straight and horizontal at shoulder height, fingers and thumbs wrapped around each ring, wrists over the rings, palms down.",
+      "legs_feet": "Legs straight and together, toes pointed down.",
+      "balance": "Full weight on the hands."
+    },
+    {
+      "id": "gymn_pommel_support",
+      "name": "Pommel horse support",
+      "framing": "full_body",
+      "props": [
+        "pommel horse"
+      ],
+      "orientation": "Supported on the pommels, side-on to the viewer.",
+      "torso": "Spine neutral, torso leaning slightly away from the swinging legs.",
+      "head": "Head forward.",
+      "arms_hands": "Arms straight, hands gripping the pommels, fingers wrapped over the top, thumbs inside.",
+      "legs_feet": "Legs straight and together, swinging to one side, hips extended, toes pointed.",
+      "balance": "Full weight on the hands."
+    },
+    {
+      "id": "gymn_bars_handstand",
+      "name": "Handstand on the uneven bars",
+      "framing": "full_body",
+      "props": [
+        "uneven bars"
+      ],
+      "orientation": "Inverted above a bar, side-on to the viewer.",
+      "torso": "Spine neutral, straight line from hands to toes.",
+      "head": "Crown points straight down between the arms; face turns toward the bar, upside down in profile to the viewer; chin slightly tucked; neck continues the straight inverted spine.",
+      "arms_hands": "Arms straight, hands shoulder-width apart in an overgrip on the bar, fingers over the top, thumbs wrapped under.",
+      "legs_feet": "Legs straight and together, toes pointed up.",
+      "balance": "Full weight on the hands."
+    },
+    {
+      "id": "gymn_ribbon_toss",
+      "name": "Rhythmic gymnastics ribbon toss",
+      "framing": "full_body",
+      "props": [
+        "ribbon"
+      ],
+      "orientation": "Standing on one leg, body three-quarter to the viewer.",
+      "torso": "Spine extended, chest lifted.",
+      "head": "Head tipped up toward the ribbon.",
+      "arms_hands": "Throwing arm extended straight up, fingers opening off the end of the ribbon stick; other arm out to the side at shoulder height, palm down.",
+      "legs_feet": "Supporting leg on the ball of the foot; other leg extended behind, toes pointed.",
+      "balance": "Weight on the ball of the supporting foot."
+    }
+  ]
+}

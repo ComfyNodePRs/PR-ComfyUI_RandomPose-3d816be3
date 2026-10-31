@@ -1,0 +1,185 @@
+{
+  "id": "golf",
+  "name": "Golf",
+  "group": "sports",
+  "poses": [
+    {
+      "id": "golf_address_iron",
+      "name": "Address with an iron",
+      "framing": "full_body",
+      "props": [
+        "golf club",
+        "golf ball"
+      ],
+      "orientation": "Side-on to the viewer, facing the ball.",
+      "torso": "Spine neutral, tilted forward about thirty to forty degrees from the hips.",
+      "head": "Head down, eyes on the ball.",
+      "arms_hands": "Arms hanging straight down, overlapping grip with the trail little finger over the lead index finger, club shaft angled to the ball.",
+      "legs_feet": "Feet shoulder-width apart, knees flexed about twenty degrees.",
+      "balance": "Weight even, over the balls of the feet."
+    },
+    {
+      "id": "golf_driver_address",
+      "name": "Driver address",
+      "framing": "full_body",
+      "props": [
+        "golf club",
+        "golf ball"
+      ],
+      "orientation": "Side-on to the viewer.",
+      "torso": "Spine tilted forward and slightly away from the target.",
+      "head": "Eyes on the ball.",
+      "arms_hands": "Interlocking grip, hands slightly behind the ball.",
+      "legs_feet": "Feet wider than shoulders, ball off the lead heel, knees flexed.",
+      "balance": "Weight slightly on the trail foot."
+    },
+    {
+      "id": "golf_top_backswing",
+      "name": "Top of the backswing",
+      "framing": "full_body",
+      "props": [
+        "golf club",
+        "golf ball"
+      ],
+      "orientation": "Back turned to the target, side-on to the viewer.",
+      "torso": "Spine rotated, shoulders turned ninety degrees.",
+      "head": "Eyes on the ball.",
+      "arms_hands": "Lead arm straight across the chest, hands above the trail shoulder, club shaft near horizontal pointing at the target.",
+      "legs_feet": "Trail knee flexed, lead knee pointing behind the ball.",
+      "balance": "Weight on the trail foot."
+    },
+    {
+      "id": "golf_downswing_lag",
+      "name": "Downswing lag",
+      "framing": "full_body",
+      "props": [
+        "golf club",
+        "golf ball"
+      ],
+      "orientation": "Side-on to the viewer.",
+      "torso": "Spine rotating toward the target.",
+      "head": "Eyes on the ball.",
+      "arms_hands": "Lead arm straight, wrists hinged, club shaft at ninety degrees to the lead arm.",
+      "legs_feet": "Lead knee driving toward the target.",
+      "balance": "Weight shifting to the lead foot."
+    },
+    {
+      "id": "golf_impact",
+      "name": "Impact",
+      "framing": "full_body",
+      "props": [
+        "golf club",
+        "golf ball"
+      ],
+      "orientation": "Side-on to the viewer.",
+      "torso": "Spine tilted, hips open toward the target.",
+      "head": "Eyes on the ball.",
+      "arms_hands": "Hands just ahead of the clubhead, lead wrist flat, arms extended.",
+      "legs_feet": "Lead leg braced; trail heel lifting.",
+      "balance": "Weight on the lead foot."
+    },
+    {
+      "id": "golf_finish",
+      "name": "Full finish",
+      "framing": "full_body",
+      "props": [
+        "golf club"
+      ],
+      "orientation": "Facing the target, three-quarter to the viewer.",
+      "torso": "Spine extended slightly, body upright.",
+      "head": "Head turned toward the target.",
+      "arms_hands": "Club wrapped behind the neck, hands by the lead ear.",
+      "legs_feet": "Lead leg straight; trail foot on the toes, sole facing back.",
+      "balance": "Weight fully on the lead foot."
+    },
+    {
+      "id": "golf_putting_stance",
+      "name": "Putting stance",
+      "framing": "full_body",
+      "props": [
+        "putter",
+        "golf ball"
+      ],
+      "orientation": "Side-on to the viewer.",
+      "torso": "Spine tilted forward.",
+      "head": "Eyes directly over the ball.",
+      "arms_hands": "Arms hanging, forming a triangle with the shoulders, hands together on the putter grip.",
+      "legs_feet": "Feet shoulder-width apart, knees flexed.",
+      "balance": "Weight even."
+    },
+    {
+      "id": "golf_putting_stroke",
+      "name": "Putting stroke",
+      "framing": "full_body",
+      "props": [
+        "putter"
+      ],
+      "orientation": "Side-on to the viewer.",
+      "torso": "Spine tilted forward, still.",
+      "head": "Eyes on the ball.",
+      "arms_hands": "Arms and shoulders rocking as one unit, putter head swinging through low.",
+      "legs_feet": "Feet still.",
+      "balance": "Weight even."
+    },
+    {
+      "id": "golf_chip",
+      "name": "Chipping",
+      "framing": "full_body",
+      "props": [
+        "golf club",
+        "golf ball"
+      ],
+      "orientation": "Side-on to the viewer.",
+      "torso": "Spine tilted forward.",
+      "head": "Eyes on the ball.",
+      "arms_hands": "Hands ahead of the ball, short swing, club low.",
+      "legs_feet": "Narrow stance, feet slightly open.",
+      "balance": "Weight on the lead foot."
+    },
+    {
+      "id": "golf_bunker_shot",
+      "name": "Bunker shot, open stance",
+      "framing": "full_body",
+      "props": [
+        "golf club",
+        "golf ball"
+      ],
+      "orientation": "Side-on to the viewer.",
+      "torso": "Spine tilted forward.",
+      "head": "Eyes behind the ball.",
+      "arms_hands": "Clubface open, swinging steeply.",
+      "legs_feet": "Feet wide and open, soles pressed firmly into the ground, knees flexed.",
+      "balance": "Weight on the lead foot."
+    },
+    {
+      "id": "golf_read_putt",
+      "name": "Reading a putt, crouched",
+      "framing": "full_body",
+      "props": [
+        "putter",
+        "golf ball"
+      ],
+      "orientation": "Crouching behind the ball, facing the viewer.",
+      "torso": "Spine flexed.",
+      "head": "Eyes along the line.",
+      "arms_hands": "Putter held vertically in front of one eye, hanging from the fingertips.",
+      "legs_feet": "Knees fully bent, heels raised.",
+      "balance": "Weight on the balls of the feet."
+    },
+    {
+      "id": "golf_tee_up",
+      "name": "Teeing up the ball",
+      "framing": "full_body",
+      "props": [
+        "golf ball",
+        "tee"
+      ],
+      "orientation": "Bending over, side-on to the viewer.",
+      "torso": "Spine flexed at the hips.",
+      "head": "Eyes on the tee.",
+      "arms_hands": "One hand pushing a tee into the ground with the ball between the thumb and fingers.",
+      "legs_feet": "Legs straight, feet apart.",
+      "balance": "Weight on the front foot."
+    }
+  ]
+}

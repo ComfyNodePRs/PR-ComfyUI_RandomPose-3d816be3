@@ -1,0 +1,103 @@
+{
+  "id": "mood_excited",
+  "name": "Mood: excited",
+  "group": "mood",
+  "poses": [
+    {
+      "id": "emo_fist_pump",
+      "name": "Fist pump celebration",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, facing the viewer.",
+      "torso": "Spine flexed slightly, crunching down.",
+      "head": "Head forward, mouth open shouting.",
+      "arms_hands": "One elbow driven down to the hip, fist clenched; other arm relaxed.",
+      "legs_feet": "Knees bent, feet apart.",
+      "balance": "Weight low."
+    },
+    {
+      "id": "excited_jump_fists",
+      "name": "Jumping with both fists up",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Airborne, facing the viewer.",
+      "torso": "Spine extended.",
+      "head": "Head up, mouth open shouting.",
+      "arms_hands": "Both fists raised overhead, elbows bent.",
+      "legs_feet": "Knees bent, feet kicked up behind.",
+      "balance": "Body suspended mid-air."
+    },
+    {
+      "id": "excited_hands_on_cheeks",
+      "name": "Hands on the cheeks, thrilled",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine extended slightly.",
+      "head": "Head forward, mouth open, eyes wide.",
+      "arms_hands": "Both palms pressed to the cheeks, fingers spread up.",
+      "legs_feet": "",
+      "balance": "Shoulders raised."
+    },
+    {
+      "id": "excited_bouncing_tiptoe",
+      "name": "Bouncing on tiptoe, fists at the chin",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head up, eyes wide, grinning.",
+      "arms_hands": "Fists held together under the chin, elbows in.",
+      "legs_feet": "On the toes, heels high, knees bent.",
+      "balance": "Weight on the toes."
+    },
+    {
+      "id": "excited_clapping_rapid",
+      "name": "Clapping rapidly",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral, shoulders lifted.",
+      "head": "Head bobbing, mouth open, eyes wide.",
+      "arms_hands": "Hands meeting in front of the chest, palms together, fingers up.",
+      "legs_feet": "",
+      "balance": "Shoulders raised."
+    },
+    {
+      "id": "excited_running_arms_wide",
+      "name": "Running forward, arms wide",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Running toward the viewer.",
+      "torso": "Spine extended.",
+      "head": "Head up, mouth open.",
+      "arms_hands": "Arms flung wide to the sides.",
+      "legs_feet": "Mid-stride, front foot landing.",
+      "balance": "Weight forward."
+    },
+    {
+      "id": "excited_double_point",
+      "name": "Pointing with both hands",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine flexed forward slightly.",
+      "head": "Head forward, eyes wide.",
+      "arms_hands": "Both arms extended forward, index fingers pointing at the viewer, other fingers curled.",
+      "legs_feet": "",
+      "balance": "Weight forward."
+    },
+    {
+      "id": "excited_knees_bent_shout",
+      "name": "Crouched shout, fists clenched",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, facing the viewer.",
+      "torso": "Spine flexed slightly.",
+      "head": "Head forward, mouth wide open.",
+      "arms_hands": "Fists clenched in front of the chest, elbows bent.",
+      "legs_feet": "Feet wide, knees bent.",
+      "balance": "Weight low."
+    }
+  ]
+}

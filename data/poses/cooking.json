@@ -1,0 +1,194 @@
+{
+  "id": "cooking",
+  "name": "Cooking",
+  "group": "activities",
+  "poses": [
+    {
+      "id": "cook_chop",
+      "name": "Chopping with a chef's knife",
+      "framing": "upper_body",
+      "props": [
+        "chef's knife",
+        "cutting board"
+      ],
+      "orientation": "Facing the viewer at a slight angle.",
+      "torso": "Spine neutral, hinged slightly at the hips.",
+      "head": "Head inclined from the neck, eyes on the cutting board.",
+      "arms_hands": "Right thumb and curled index pinch the chef's knife blade ahead of the handle; other fingers wrap the handle, wrist straight, blade nearly vertical. Left fingertips curl under, knuckles against the blade side; left thumb tucked behind them.",
+      "legs_feet": "",
+      "balance": "Shoulders low and over the work, without resting weight on the knife."
+    },
+    {
+      "id": "cook_stir",
+      "name": "Stirring a pot",
+      "framing": "upper_body",
+      "props": [
+        "pot",
+        "wooden spoon"
+      ],
+      "orientation": "Three-quarter to the viewer.",
+      "torso": "Spine neutral, torso close to the pot.",
+      "head": "Head tilted down from the neck toward the pot.",
+      "arms_hands": "Right thumb opposes curled fingers around the wooden spoon near its upper end, wrist loose, spoon angled down into the pot. Left fingers wrap the pot handle with thumb above; elbows bent about ninety degrees.",
+      "legs_feet": "",
+      "balance": "Shoulders level; left arm steadies the pot."
+    },
+    {
+      "id": "cook_pan_toss",
+      "name": "Tossing a pan",
+      "framing": "upper_body",
+      "props": [
+        "frying pan"
+      ],
+      "orientation": "Three-quarter to the viewer.",
+      "torso": "Spine neutral, slight hinge at the hips.",
+      "head": "Head level with eyes on the frying pan.",
+      "arms_hands": "Right fingers wrap the frying pan handle, thumb on top, wrist near straight; elbow bent about ninety degrees. Pan tilts forward then rises in a short arc. Left arm stays bent beside the torso with hand open.",
+      "legs_feet": "",
+      "balance": "Shoulders level; the pan stays close to the torso."
+    },
+    {
+      "id": "cook_taste_spoon",
+      "name": "Tasting from a spoon",
+      "framing": "upper_body",
+      "props": [
+        "spoon"
+      ],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral, shoulders relaxed.",
+      "head": "Head inclined slightly toward the spoon, lips meeting its bowl.",
+      "arms_hands": "Right thumb and index pinch the spoon handle, middle finger beneath, ring and little fingers loosely curled; wrist level, spoon nearly horizontal at the mouth. Left palm cups below without touching the spoon.",
+      "legs_feet": "",
+      "balance": "Shoulders level; no weight rests on the spoon."
+    },
+    {
+      "id": "cook_knead",
+      "name": "Kneading dough",
+      "framing": "upper_body",
+      "props": [
+        "dough"
+      ],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral, hinged forward from the hips.",
+      "head": "Head follows the spine, eyes down toward the dough.",
+      "arms_hands": "Both wrists near straight, fingers curled and lifted; heels of both palms press into the dough, elbows slightly bent, then push it away. Hands stay about shoulder-width apart.",
+      "legs_feet": "",
+      "balance": "Shoulders above the hands; body weight presses through the palms."
+    },
+    {
+      "id": "cook_roll",
+      "name": "Rolling dough",
+      "framing": "upper_body",
+      "props": [
+        "rolling pin"
+      ],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral, hinged forward from the hips.",
+      "head": "Head follows the spine, eyes down toward the rolling pin.",
+      "arms_hands": "Both hands wrap the rolling pin handles, thumbs opposing curled fingers, wrists straight; elbows bend about ninety degrees then extend to roll it forward. Pin stays horizontal across the torso.",
+      "legs_feet": "",
+      "balance": "Shoulders above the hands, pressure shared between them."
+    },
+    {
+      "id": "cook_whisk",
+      "name": "Whisking",
+      "framing": "upper_body",
+      "props": [
+        "bowl",
+        "whisk"
+      ],
+      "orientation": "Three-quarter to the viewer.",
+      "torso": "Spine neutral, elbows near the ribs.",
+      "head": "Head inclined from the neck toward the bowl.",
+      "arms_hands": "Left forearm supports the bowl against the abdomen; left fingers curl around its rim with thumb inside. Right thumb opposes curled fingers around the whisk handle, wrist circling with small movement, whisk angled into the bowl.",
+      "legs_feet": "",
+      "balance": "Shoulders level; the left forearm bears the bowl."
+    },
+    {
+      "id": "cook_oven_peek",
+      "name": "Peeking into an oven",
+      "framing": "full_body",
+      "props": [
+        "oven"
+      ],
+      "orientation": "Crouched squarely before the oven.",
+      "torso": "Spine neutral, torso hinged forward from the hips.",
+      "head": "Head in line with the spine, chin slightly lowered toward the oven.",
+      "arms_hands": "Left hand rests on the left thigh with fingers spread; right hand rests on the right thigh. Elbows bent about ninety degrees.",
+      "legs_feet": "Feet flat and shoulder-width apart, knees bent about ninety degrees over the feet.",
+      "balance": "Weight over both midfeet; hands lightly brace the thighs."
+    },
+    {
+      "id": "cook_oven_tray",
+      "name": "Lifting a tray from an oven",
+      "framing": "full_body",
+      "props": [
+        "baking tray",
+        "oven"
+      ],
+      "orientation": "Facing the oven in a split stance.",
+      "torso": "Spine neutral, torso hinged at the hips without twisting.",
+      "head": "Head follows the spine, eyes on the baking tray.",
+      "arms_hands": "Both hands grip opposite side rims of the baking tray, thumbs above and four fingers under each rim, wrists straight, elbows bent; tray stays level and close to the torso.",
+      "legs_feet": "Front knee bends about forty-five degrees; rear knee slightly bent, both feet flat and pointed toward the oven.",
+      "balance": "Weight shared between both feet; arms carry the tray."
+    },
+    {
+      "id": "cook_season",
+      "name": "Seasoning a pinch from height",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Three-quarter to the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head inclined slightly, eyes following the raised hand.",
+      "arms_hands": "Right elbow bent about ninety degrees, hand above shoulder height; thumb meets index and middle fingertips before opening them downward, ring and little fingers loosely curled. Left arm hangs bent at the side, hand open.",
+      "legs_feet": "",
+      "balance": "Shoulders level despite the raised arm."
+    },
+    {
+      "id": "cook_plate_tweezers",
+      "name": "Plating with tweezers",
+      "framing": "upper_body",
+      "props": [
+        "tweezers",
+        "plate"
+      ],
+      "orientation": "Three-quarter to the viewer, leaning in.",
+      "torso": "Spine neutral, hinged slightly at the hips.",
+      "head": "Head follows the spine, eyes on the plate.",
+      "arms_hands": "Right thumb and index pinch the tweezers near the middle, middle finger supports below, ring and little fingers curl toward the palm; wrist straight and tips angled down toward the plate. Left palm steadies the plate rim, fingers spread.",
+      "legs_feet": "",
+      "balance": "Shoulders low and level; left hand steadies the plate."
+    },
+    {
+      "id": "cook_flip_pancake",
+      "name": "Flipping a pancake",
+      "framing": "upper_body",
+      "props": [
+        "frying pan",
+        "pancake"
+      ],
+      "orientation": "Three-quarter to the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head level, eyes tracking the pancake.",
+      "arms_hands": "Right fingers wrap the frying pan handle, thumb above, wrist nearly straight; elbow bent about ninety degrees. Forearm gives a short forward-and-up motion, pan angled slightly upward as the pancake lifts. Left elbow bends at the side with palm open.",
+      "legs_feet": "",
+      "balance": "Shoulders level; the pan remains close to the torso."
+    },
+    {
+      "id": "cook_wash_veg",
+      "name": "Washing vegetables",
+      "framing": "upper_body",
+      "props": [
+        "sink",
+        "vegetables"
+      ],
+      "orientation": "Facing the sink.",
+      "torso": "Spine neutral, hinged slightly at the hips.",
+      "head": "Head follows the spine, chin lowered toward the sink.",
+      "arms_hands": "Both elbows bend about ninety degrees; fingers spread and turn the vegetables over the sink, thumbs opposing the fingers. Wrists relaxed and angled slightly downward.",
+      "legs_feet": "",
+      "balance": "Shoulders level; forearms stay near the torso."
+    }
+  ]
+}

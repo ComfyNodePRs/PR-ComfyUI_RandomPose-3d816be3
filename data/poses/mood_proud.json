@@ -1,0 +1,107 @@
+{
+  "id": "mood_proud",
+  "name": "Mood: proud",
+  "group": "mood",
+  "poses": [
+    {
+      "id": "proud_chest_out_hands_hips",
+      "name": "Chest out, head slightly back",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, facing the viewer.",
+      "torso": "Spine extended, chest expanded.",
+      "head": "Head tilted back slightly, small smile.",
+      "arms_hands": "Hands on the hips, elbows out.",
+      "legs_feet": "Feet apart.",
+      "balance": "Weight even."
+    },
+    {
+      "id": "proud_arms_raised_v",
+      "name": "Arms raised in a V",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, facing the viewer.",
+      "torso": "Spine extended.",
+      "head": "Head tilted back, smiling.",
+      "arms_hands": "Arms raised overhead in a V, fists closed.",
+      "legs_feet": "Feet apart.",
+      "balance": "Weight even."
+    },
+    {
+      "id": "proud_holding_certificate",
+      "name": "Holding up a certificate",
+      "framing": "upper_body",
+      "props": [
+        "certificate"
+      ],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine extended.",
+      "head": "Head high, smile.",
+      "arms_hands": "Certificate held at chest height in both hands, facing out.",
+      "legs_feet": "",
+      "balance": "Shoulders back."
+    },
+    {
+      "id": "proud_hand_on_heart_head_high",
+      "name": "Hand on the heart, head high",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine extended.",
+      "head": "Chin raised, eyes forward.",
+      "arms_hands": "Hand flat on the heart.",
+      "legs_feet": "",
+      "balance": "Shoulders back."
+    },
+    {
+      "id": "proud_medal_bite",
+      "name": "Showing a medal",
+      "framing": "upper_body",
+      "props": [
+        "medal"
+      ],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine extended.",
+      "head": "Head high, grinning.",
+      "arms_hands": "Medal held up beside the face between thumb and index finger.",
+      "legs_feet": "",
+      "balance": "Shoulders back."
+    },
+    {
+      "id": "proud_standing_tall_arms_folded",
+      "name": "Standing tall, arms folded",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, facing the viewer.",
+      "torso": "Spine extended.",
+      "head": "Chin up, smile.",
+      "arms_hands": "Arms folded.",
+      "legs_feet": "Feet planted.",
+      "balance": "Weight even."
+    },
+    {
+      "id": "proud_pointing_self",
+      "name": "Pointing to oneself",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine extended.",
+      "head": "Head tilted back, grin.",
+      "arms_hands": "Both thumbs pointing at the chest, fingers curled.",
+      "legs_feet": "",
+      "balance": "Shoulders back."
+    },
+    {
+      "id": "proud_admire_work",
+      "name": "Admiring one's work",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, three-quarter to the viewer.",
+      "torso": "Spine extended.",
+      "head": "Head tilted, gazing at the work.",
+      "arms_hands": "Hands on the hips.",
+      "legs_feet": "Feet apart, leaning back.",
+      "balance": "Weight on the heels."
+    }
+  ]
+}

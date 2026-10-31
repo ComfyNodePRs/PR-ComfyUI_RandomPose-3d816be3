@@ -1,0 +1,211 @@
+{
+  "id": "everyday_actions",
+  "name": "Everyday actions",
+  "poses": [
+    {
+      "id": "act_eating_fork",
+      "name": "Eating with a fork",
+      "framing": "upper_body",
+      "props": [
+        "fork"
+      ],
+      "orientation": "Seated, body facing the viewer.",
+      "torso": "Spine flexed slightly, leaning toward the raised fork.",
+      "head": "Head tilted forward, mouth open toward the fork.",
+      "arms_hands": "Fork held in one hand like a pencil, raised to the mouth, elbow bent; other forearm rests across the lap.",
+      "legs_feet": "",
+      "balance": "Weight forward."
+    },
+    {
+      "id": "act_drinking_glass",
+      "name": "Drinking from a glass",
+      "framing": "upper_body",
+      "props": [
+        "drinking glass"
+      ],
+      "orientation": "Standing, three-quarter to the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head tipped back slightly, lips on the glass rim.",
+      "arms_hands": "One hand wrapped around the glass, four fingers in front and the thumb behind, wrist tilted to pour; other arm relaxed.",
+      "legs_feet": "",
+      "balance": "Shoulders level."
+    },
+    {
+      "id": "act_reading_book",
+      "name": "Reading a book, seated",
+      "framing": "full_body",
+      "props": [
+        "book",
+        "armchair"
+      ],
+      "orientation": "Seated in an armchair, three-quarter to the viewer.",
+      "torso": "Spine flexed slightly, leaning back.",
+      "head": "Head tilted down, eyes on the pages.",
+      "arms_hands": "Book held open in both hands at chest height, thumbs on the pages, fingers behind the covers.",
+      "legs_feet": "Legs crossed at the knee.",
+      "balance": "Weight in the seat."
+    },
+    {
+      "id": "act_typing_laptop",
+      "name": "Typing on a laptop",
+      "framing": "upper_body",
+      "props": [
+        "laptop",
+        "table"
+      ],
+      "orientation": "Seated at a table, body facing the viewer.",
+      "torso": "Spine flexed slightly, leaning forward.",
+      "head": "Head tilted down toward the screen.",
+      "arms_hands": "Forearms horizontal, wrists level, fingers curled over the keyboard.",
+      "legs_feet": "",
+      "balance": "Weight on the seat."
+    },
+    {
+      "id": "act_texting_phone",
+      "name": "Texting on a phone",
+      "framing": "upper_body",
+      "props": [
+        "phone"
+      ],
+      "orientation": "Standing, three-quarter to the viewer.",
+      "torso": "Spine flexed slightly at the neck.",
+      "head": "Head bowed, eyes on the phone.",
+      "arms_hands": "Phone held in both hands at chest height, both thumbs on the screen, fingers wrapped behind.",
+      "legs_feet": "",
+      "balance": "Shoulders rounded."
+    },
+    {
+      "id": "act_selfie_basic",
+      "name": "Taking a selfie",
+      "framing": "upper_body",
+      "props": [
+        "phone"
+      ],
+      "orientation": "Standing, facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head tilted slightly, eyes on the phone screen.",
+      "arms_hands": "One arm extended up and forward, phone held above eye level with the screen facing the face; other hand on the hip.",
+      "legs_feet": "",
+      "balance": "Raised shoulder lifted."
+    },
+    {
+      "id": "act_waving_hello",
+      "name": "Waving hello",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head level, smile.",
+      "arms_hands": "One arm raised with the elbow bent, palm facing the viewer, fingers spread; other arm relaxed.",
+      "legs_feet": "Feet hip-width apart.",
+      "balance": "Weight even."
+    },
+    {
+      "id": "act_pointing_at_something",
+      "name": "Pointing at something in the distance",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, side-on to the viewer.",
+      "torso": "Spine rotated toward the point.",
+      "head": "Head turned to look along the arm.",
+      "arms_hands": "One arm straight at shoulder height, index finger extended, other fingers curled, thumb on the middle finger; other hand at the side.",
+      "legs_feet": "Feet apart, front knee slightly bent.",
+      "balance": "Weight on the front foot."
+    },
+    {
+      "id": "act_carrying_box",
+      "name": "Carrying a box",
+      "framing": "full_body",
+      "props": [
+        "cardboard box"
+      ],
+      "orientation": "Walking, three-quarter to the viewer.",
+      "torso": "Spine extended slightly, leaning back to balance the load.",
+      "head": "Head turned to see past the box.",
+      "arms_hands": "Box held against the chest, hands under the bottom corners, elbows bent.",
+      "legs_feet": "Short steps, knees soft.",
+      "balance": "Weight centered under the box."
+    },
+    {
+      "id": "act_pushing_door",
+      "name": "Pushing a door open",
+      "framing": "full_body",
+      "props": [
+        "door"
+      ],
+      "orientation": "Leaning into a door, side-on to the viewer.",
+      "torso": "Spine neutral, torso inclined forward.",
+      "head": "Head forward, eyes ahead.",
+      "arms_hands": "One arm straight, palm flat on the door at chest height; other arm swinging behind.",
+      "legs_feet": "Front foot stepping through, rear leg pushing.",
+      "balance": "Weight driving forward."
+    },
+    {
+      "id": "act_tying_shoelaces",
+      "name": "Kneeling to tie a lace",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Kneeling on one knee, side-on to the viewer.",
+      "torso": "Spine flexed, torso folded over the front thigh.",
+      "head": "Crown points down toward the front foot; face turns down in profile to the viewer; chin tucked; neck follows the folded spine.",
+      "arms_hands": "Both hands at the top of the front foot, fingers pinching and looping.",
+      "legs_feet": "Front foot flat, knee bent; rear knee on the ground.",
+      "balance": "Weight on the front foot and rear knee."
+    },
+    {
+      "id": "act_brushing_hair",
+      "name": "Brushing hair",
+      "framing": "upper_body",
+      "props": [
+        "hairbrush"
+      ],
+      "orientation": "Standing, three-quarter to the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head tilted toward the brushing side.",
+      "arms_hands": "Brush held in one hand at the crown, elbow raised high; other hand holding the ends of the hair at shoulder level.",
+      "legs_feet": "",
+      "balance": "Raised shoulder lifted."
+    },
+    {
+      "id": "act_checking_watch",
+      "name": "Checking a wristwatch",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Standing, three-quarter to the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head bowed toward the wrist.",
+      "arms_hands": "One forearm raised horizontally in front of the chest, wrist turned so the back of the wrist faces the eyes; other arm relaxed.",
+      "legs_feet": "",
+      "balance": "Shoulders level."
+    },
+    {
+      "id": "act_reading_map",
+      "name": "Looking at a map",
+      "framing": "upper_body",
+      "props": [
+        "paper map"
+      ],
+      "orientation": "Standing, facing the viewer.",
+      "torso": "Spine flexed slightly.",
+      "head": "Head bowed over the map.",
+      "arms_hands": "Map held open in both hands at chest height, arms bent, hands at the outer edges.",
+      "legs_feet": "",
+      "balance": "Shoulders rounded."
+    },
+    {
+      "id": "act_cooking_stove",
+      "name": "Cooking at a stove",
+      "framing": "upper_body",
+      "props": [
+        "frying pan",
+        "spatula"
+      ],
+      "orientation": "Standing at a stove, three-quarter to the viewer.",
+      "torso": "Spine flexed slightly forward.",
+      "head": "Head bowed toward the pan.",
+      "arms_hands": "One hand gripping the pan handle, thumb on top; other hand stirring with a spatula.",
+      "legs_feet": "",
+      "balance": "Weight forward."
+    }
+  ]
+}

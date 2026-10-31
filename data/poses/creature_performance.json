@@ -1,0 +1,163 @@
+{
+  "id": "creature_performance",
+  "name": "Creature performance",
+  "group": "cinematic",
+  "poses": [
+    {
+      "id": "cr_shamble",
+      "name": "Classic zombie shamble",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Walking.",
+      "torso": "Spine flexed.",
+      "head": "Head lolled; neck follows the spinal curve.",
+      "arms_hands": "Both arms extend forward below shoulder height, elbows bent 20 degrees, wrists slack, fingers half curled.",
+      "legs_feet": "Lead foot drags forward flat with knee stiff; rear knee bends slightly, rear heel lifting.",
+      "balance": "Weight rolls onto the lead foot while the rear toes trail."
+    },
+    {
+      "id": "cr_fast_lunge",
+      "name": "Fast zombie lunge",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Lunging.",
+      "torso": "Spine flexed.",
+      "head": "Head forward; neck follows the spinal curve.",
+      "arms_hands": "Both arms reach ahead with elbows nearly straight, palms facing inward, fingers curved.",
+      "legs_feet": "Lead foot lands wide with knee bent 70 degrees; rear leg extends on the ball of its foot.",
+      "balance": "Lead foot takes most weight; rear toes stabilize the lunge."
+    },
+    {
+      "id": "cr_rising",
+      "name": "Rising from the ground",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Half raised.",
+      "torso": "Spine flexed.",
+      "head": "Head up; neck follows the spinal curve.",
+      "arms_hands": "Near palm presses the floor beside the hip with fingers spread; far arm reaches upward, elbow bent, hand open.",
+      "legs_feet": "Near knee and shin stay on floor; far foot plants flat ahead, knee bent 90 degrees.",
+      "balance": "Near palm and shin plus far foot share the rising weight."
+    },
+    {
+      "id": "cr_crawling",
+      "name": "Crawling by the forearms",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Prone.",
+      "torso": "Spine extended.",
+      "head": "Crown points forward along the floor; face turns forward in profile to the viewer; chin slightly lifted; neck follows the extended prone spine.",
+      "arms_hands": "Both forearms press the floor with elbows below shoulders, palms down, fingers spread.",
+      "legs_feet": "One knee bends and drags forward; other leg extends behind with toes sliding.",
+      "balance": "Forearms, chest, and near knee bear weight during the pull."
+    },
+    {
+      "id": "cr_head_lolled",
+      "name": "Head lolled, shoulder dropped",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine side-bends gently toward the dropped shoulder.",
+      "head": "Head lolled; neck follows the spinal curve.",
+      "arms_hands": "Both arms hang beside the chest, elbows soft, wrists lax, fingers half curled.",
+      "legs_feet": "",
+      "balance": "One shoulder drops as neck side-bends from the upper spine."
+    },
+    {
+      "id": "cr_mummy",
+      "name": "Mummy walk",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Walking.",
+      "torso": "Spine rigid.",
+      "head": "Head forward; neck follows the spinal curve.",
+      "arms_hands": "Both arms extend ahead at chest height, elbows nearly straight, palms down, fingers stiff and spread.",
+      "legs_feet": "Lead foot shuffles forward flat; rear toes drag with knee nearly straight.",
+      "balance": "Weight lurches from rear foot to lead foot; torso stays above the feet."
+    },
+    {
+      "id": "cr_vampire_crouch",
+      "name": "Vampire crouch",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Crouched.",
+      "torso": "Spine flexed.",
+      "head": "Eyes over the forearm; neck follows the spinal curve.",
+      "arms_hands": "Near forearm crosses below the eyes, elbow bent 90 degrees; far arm reaches outward, fingers curled.",
+      "legs_feet": "Feet wide, knees bent about 100 degrees, heels down.",
+      "balance": "Both feet carry weight, pelvis low between them."
+    },
+    {
+      "id": "cr_werewolf_howl",
+      "name": "Werewolf hunched howl",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Hunched.",
+      "torso": "Spine flexed.",
+      "head": "Head thrown back; neck follows the spinal curve.",
+      "arms_hands": "Both elbows bend near the ribs, wrists flexed, fingers curved apart.",
+      "legs_feet": "Feet wide, knees bent 50 degrees, heels down.",
+      "balance": "Both feet carry weight as the chest lifts and neck extends."
+    },
+    {
+      "id": "cr_looming",
+      "name": "Monster looming",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing.",
+      "torso": "Spine flexed forward.",
+      "head": "Head down; neck follows the spinal curve.",
+      "arms_hands": "Both arms reach forward below shoulder height, elbows bent 30 degrees, fingers spread and curved.",
+      "legs_feet": "Feet wider than hips, knees bent 30 degrees, heels grounded.",
+      "balance": "Weight shifts toward the forefeet while heels remain in contact."
+    },
+    {
+      "id": "cr_stiff_walk",
+      "name": "Stiff monster walk",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Walking.",
+      "torso": "Spine rigid.",
+      "head": "Head forward; neck follows the spinal curve.",
+      "arms_hands": "Both arms extend ahead at chest height, elbows locked but not hyperextended, wrists slack and fingers loose.",
+      "legs_feet": "Lead leg swings from the hip with knee almost straight and foot landing flat; rear heel lifts.",
+      "balance": "Weight transfers to the lead sole, pelvis following the stiff step."
+    },
+    {
+      "id": "cr_crab_walk",
+      "name": "Possessed backbend crab walk",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Inverted backbend; extreme flexibility intended.",
+      "torso": "Spine extended deeply.",
+      "head": "Crown points back toward the floor between the arms; face turns upward between the arms, inverted in profile to the viewer; chin lifted; neck follows the deep backward arc without a forced twist.",
+      "arms_hands": "Both palms press behind the shoulders, fingers pointing toward the feet, wrists extended; elbows almost straight.",
+      "legs_feet": "Feet flat at hip width, knees bent about 90 degrees; hips lifted between hands and feet.",
+      "balance": "Hands and feet share weight; trained performer keeps shoulders stacked over wrists."
+    },
+    {
+      "id": "cr_ghost",
+      "name": "Ghost float",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Floating.",
+      "torso": "Spine neutral.",
+      "head": "Head forward; neck follows the spinal curve.",
+      "arms_hands": "Arms drift forward at chest height, elbows soft, palms down, fingers relaxed.",
+      "legs_feet": "Legs hang together, knees soft, toes pointed downward.",
+      "balance": "Airborne with no contact; pelvis stays under the ribcage."
+    },
+    {
+      "id": "cr_witch",
+      "name": "Witch hunch",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Hunched.",
+      "torso": "Spine flexed through the upper back, chest drawn toward the hands.",
+      "head": "Mouth open cackling; neck follows the spinal curve.",
+      "arms_hands": "Both hands hover near the sternum, elbows bent 90 degrees, fingers curled and spread.",
+      "legs_feet": "",
+      "balance": "Shoulders round forward beneath the lowered head."
+    }
+  ]
+}

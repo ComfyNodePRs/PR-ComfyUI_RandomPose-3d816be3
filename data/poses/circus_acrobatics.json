@@ -1,0 +1,274 @@
+{
+  "id": "circus_acrobatics",
+  "name": "Circus and acrobatics",
+  "group": "performance",
+  "poses": [
+    {
+      "id": "circ_silks_foot_lock",
+      "name": "Silks foot lock inverted",
+      "framing": "full_body",
+      "props": [
+        "aerial silks"
+      ],
+      "orientation": "Inverted.",
+      "torso": "Spine extended.",
+      "head": "Crown points straight down toward the floor; face turns downward, upside down in profile to the viewer; chin slightly tucked; neck continues the inverted spine.",
+      "arms_hands": "Both hands grip separate tails of the aerial silks above the hips, fingers and thumbs wrapped, wrists straight, elbows slightly bent.",
+      "legs_feet": "One foot locks a silk tail under its sole while the other foot presses the wrap closed; knees extend outward in a controlled inversion.",
+      "balance": "Locked feet and gripping hands share weight; trained aerialist maintains tension before opening the body."
+    },
+    {
+      "id": "circ_silks_split",
+      "name": "Silks split drape",
+      "framing": "full_body",
+      "props": [
+        "aerial silks"
+      ],
+      "orientation": "Hanging.",
+      "torso": "Spine extended.",
+      "head": "Crown points back along the upper-back arch; face turns upward in profile to the viewer; chin lifted; neck follows the upper-back arc.",
+      "arms_hands": "Both hands grip separate silk tails overhead with wrapped fingers and opposing thumbs, wrists straight, elbows bent slightly.",
+      "legs_feet": "One leg extends forward, the other back in a controlled split, knees nearly straight and toes pointed; silk wraps support the upper thighs.",
+      "balance": "Fabric around the thighs bears most weight; hands steady the split for a trained aerialist."
+    },
+    {
+      "id": "circ_lyra_seated",
+      "name": "Lyra seated, leaning back",
+      "framing": "full_body",
+      "props": [
+        "aerial hoop"
+      ],
+      "orientation": "Seated in a hoop.",
+      "torso": "Spine extended.",
+      "head": "Crown points back along the backward lean; face turns upward in profile to the viewer; chin slightly lifted; neck follows the upper-back arc.",
+      "arms_hands": "Near hand wraps the aerial hoop above shoulder height, thumb opposing fingers; far hand rests on the hoop beside the hip.",
+      "legs_feet": "Hips sit on the lower hoop, both legs extend forward with knees straight and ankles pointed.",
+      "balance": "Lower hoop supports the seat; gripping hand stabilizes the backward lean."
+    },
+    {
+      "id": "circ_lyra_knee_hang",
+      "name": "Lyra hanging by the knees",
+      "framing": "full_body",
+      "props": [
+        "aerial hoop"
+      ],
+      "orientation": "Inverted.",
+      "torso": "Spine extended.",
+      "head": "Crown points straight down toward the floor; face turns downward, upside down in profile to the viewer; chin slightly tucked; neck continues the inverted spine.",
+      "arms_hands": "Both hands grip the aerial hoop beside the head with fingers wrapped and thumbs opposed, wrists straight.",
+      "legs_feet": "Both knee creases hook over the lower hoop, knees bent about 90 degrees, feet pointing toward the upper hoop.",
+      "balance": "Knee hooks bear weight; hands add security during the inverted hang."
+    },
+    {
+      "id": "circ_trapeze_swing",
+      "name": "Trapeze swing peak",
+      "framing": "full_body",
+      "props": [
+        "trapeze"
+      ],
+      "orientation": "Hanging.",
+      "torso": "Spine extended.",
+      "head": "Crown points up toward the trapeze bar; face turns forward in profile to the viewer; chin level; neck continues the hanging spine.",
+      "arms_hands": "Both hands wrap the trapeze bar shoulder-width apart, thumbs opposed, wrists straight and elbows nearly straight.",
+      "legs_feet": "Legs extend together beneath the hips, knees straight, toes pointed.",
+      "balance": "Hands bear the suspended load; trained performer keeps shoulders active at the swing peak."
+    },
+    {
+      "id": "circ_birds_nest",
+      "name": "Trapeze bird's nest",
+      "framing": "full_body",
+      "props": [
+        "trapeze"
+      ],
+      "orientation": "Hanging face down.",
+      "torso": "Spine extended.",
+      "head": "Crown points forward beyond the trapeze bar; face turns downward in profile to the viewer; chin slightly lifted; neck follows the arched spine.",
+      "arms_hands": "Both hands grip the trapeze ropes above the bar, fingers wrapped and thumbs opposed, elbows soft.",
+      "legs_feet": "Both feet hook around the trapeze bar, legs nearly straight, hips opening into a smooth arch.",
+      "balance": "Feet and hands share the suspended load; trained performer maintains the arch without collapsing the lumbar spine."
+    },
+    {
+      "id": "circ_pole_invert",
+      "name": "Pole straddle invert",
+      "framing": "full_body",
+      "props": [
+        "vertical pole"
+      ],
+      "orientation": "Inverted.",
+      "torso": "Spine neutral.",
+      "head": "Crown points straight down toward the floor; face turns downward, upside down in profile to the viewer; chin slightly tucked; neck continues the inverted spine.",
+      "arms_hands": "Top hand grips the vertical pole above the lower hand, fingers wrapped and thumbs opposing, wrists straight; elbows bent.",
+      "legs_feet": "Hips lift above shoulders; legs straddle wide with knees straight and toes pointed, one inner thigh contacting the pole.",
+      "balance": "Hands and inner thigh share load; trained performer holds the inversion with engaged shoulders."
+    },
+    {
+      "id": "circ_tightrope",
+      "name": "Tightrope walk with a pole",
+      "framing": "full_body",
+      "props": [
+        "tightrope",
+        "balance pole"
+      ],
+      "orientation": "Walking.",
+      "torso": "Spine neutral.",
+      "head": "Eyes forward; neck follows the spinal curve.",
+      "arms_hands": "Both hands wrap the balance pole near its center, thumbs opposed, wrists straight, arms extended sideways at shoulder height; pole horizontal.",
+      "legs_feet": "Lead foot places heel-to-toe along the tightrope, rear foot follows on its ball, knees soft.",
+      "balance": "Lead foot bears weight on the tightrope; rear toes give a fleeting second contact."
+    },
+    {
+      "id": "circ_juggling",
+      "name": "Juggling three balls",
+      "framing": "upper_body",
+      "props": [
+        "juggling balls"
+      ],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Eyes up; neck follows the spinal curve.",
+      "arms_hands": "Tossing hand opens palm up with fingers extended; catching hand cups one juggling ball with curved fingers and thumb, elbows bent near 90 degrees.",
+      "legs_feet": "",
+      "balance": "Shoulders stay low and level while the hands exchange the juggling balls."
+    },
+    {
+      "id": "circ_unicycle",
+      "name": "Unicycle riding",
+      "framing": "full_body",
+      "props": [
+        "unicycle"
+      ],
+      "orientation": "Seated.",
+      "torso": "Spine neutral.",
+      "head": "Head up; neck follows the spinal curve.",
+      "arms_hands": "Both arms extend sideways below shoulder height, elbows soft, palms down and fingers spread.",
+      "legs_feet": "Hips sit over the unicycle seat, one knee bends 80 degrees on a high pedal, other leg extends toward the low pedal, both feet planted on pedals.",
+      "balance": "Seat and pedals bear weight; hips remain above the single wheel."
+    },
+    {
+      "id": "circ_chest_stand",
+      "name": "Contortion chest stand",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Chest on the floor; extreme flexibility intended.",
+      "torso": "Spine extended deeply.",
+      "head": "Crown points sideways along the floor; face turns sideways with one cheek near the floor, in profile to the viewer; chin slightly tucked; neck extends less than the thoracic spine and stays off the floor.",
+      "arms_hands": "Both forearms press the floor beside the head, palms flat with fingers spread and elbows bent about 90 degrees.",
+      "legs_feet": "Hips lift over the chest, knees bend deeply and feet arc toward the head without loading the neck.",
+      "balance": "Chest, forearms, and upper arms bear weight; trained contortionist keeps pressure off the throat."
+    },
+    {
+      "id": "circ_backbend",
+      "name": "Contortion standing backbend",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing; extreme flexibility intended.",
+      "torso": "Spine extended deeply.",
+      "head": "Crown points back toward the lower legs; face turns upward and back in profile to the viewer; chin lifted; neck follows the backward spinal arc without twisting.",
+      "arms_hands": "Both hands reach behind to hold the lower legs with fingers wrapped and thumbs opposed, elbows bent.",
+      "legs_feet": "Feet plant hip-width apart, knees bent about 30 degrees, heels down; hips stay above the feet.",
+      "balance": "Both feet bear weight; trained contortionist balances the deep extension over the soles."
+    },
+    {
+      "id": "circ_cane_handstand",
+      "name": "Handstand on canes",
+      "framing": "full_body",
+      "props": [
+        "hand balancing canes"
+      ],
+      "orientation": "Inverted.",
+      "torso": "Spine neutral.",
+      "head": "Crown points straight down between the arms; face turns downward, upside down in profile to the viewer; chin slightly tucked; neck continues the straight inverted spine.",
+      "arms_hands": "Each palm presses one hand balancing cane handle, fingers curled around its edge and thumb opposing, wrists straight, elbows locked.",
+      "legs_feet": "Legs extend upward together with knees straight and toes pointed, hips stacked over shoulders.",
+      "balance": "Both hands bear weight through the canes; trained performer stacks wrists, shoulders, and hips."
+    },
+    {
+      "id": "circ_backflip",
+      "name": "Back flip tucked",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Inverted at the midpoint of a backward rotation.",
+      "torso": "Spine flexed.",
+      "head": "Crown points inward toward the knees; face turns toward the shins, upside down at this rotation moment in profile to the viewer; chin tucked; neck rounds with the spine.",
+      "arms_hands": "Both arms wrap lightly around the shins, fingers curled and thumbs outside, elbows flexed.",
+      "legs_feet": "Hips and knees tuck near 90 degrees, heels close to the seat, feet clear.",
+      "balance": "Airborne during backward rotation; no support contact until landing."
+    },
+    {
+      "id": "circ_front_handspring",
+      "name": "Front handspring",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Inverted.",
+      "torso": "Spine extended.",
+      "head": "Crown points down between the arms; face turns toward the floor, upside down in profile to the viewer; chin slightly tucked; neck follows the extended inverted spine.",
+      "arms_hands": "Both palms press the floor shoulder-width apart, fingers spread, elbows straight and shoulders open.",
+      "legs_feet": "Lead leg rises past vertical, trailing leg follows with knees straight and toes pointed.",
+      "balance": "Both hands briefly bear weight as hips pass over the shoulders."
+    },
+    {
+      "id": "circ_aerial_cartwheel",
+      "name": "Aerial cartwheel, no hands",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Inverted sideways.",
+      "torso": "Spine side-bent.",
+      "head": "Crown points down toward the floor; face turns toward the floor, upside down and toward the viewer; chin slightly tucked; neck continues the sideways inverted spine.",
+      "arms_hands": "Both arms reach sideways for counterbalance, elbows soft, palms open.",
+      "legs_feet": "Legs split wide across the inverted arc, knees straight, lead toes reaching toward landing.",
+      "balance": "Airborne after a one-foot takeoff; no hand contact before lead-foot landing."
+    },
+    {
+      "id": "circ_human_flag",
+      "name": "Human flag",
+      "framing": "full_body",
+      "props": [
+        "vertical pole"
+      ],
+      "orientation": "Horizontal.",
+      "torso": "Spine neutral.",
+      "head": "Crown points toward the upper gripping hand; face turns forward in profile to the viewer; chin level; neck continues the horizontal spine.",
+      "arms_hands": "Top hand grips vertical pole with fingers wrapped and thumb opposing, pulling inward; lower hand grips below it and pushes outward, wrists straight.",
+      "legs_feet": "Both legs extend together horizontally, knees straight and toes pointed.",
+      "balance": "Both hands and shoulders bear weight; trained performer counters hip sag with side-body tension."
+    },
+    {
+      "id": "circ_fire_lean",
+      "name": "Fire breathing lean",
+      "framing": "full_body",
+      "props": [
+        "torch"
+      ],
+      "orientation": "Leaning back.",
+      "torso": "Spine extended.",
+      "head": "Head tilts back above the extended upper spine, face turned away from the torch.",
+      "arms_hands": "Working hand wraps the torch handle with four fingers and opposing thumb, wrist straight, arm extended away from the face; free hand opens to the side.",
+      "legs_feet": "Feet wide, knees bent 30 degrees, heels down.",
+      "balance": "Both feet carry weight; pelvis stays between them during the backward lean."
+    },
+    {
+      "id": "circ_clown_pratfall",
+      "name": "Clown pratfall",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Falling.",
+      "torso": "Spine flexed.",
+      "head": "Crown points forward over the chest; face turns forward in profile to the viewer; chin tucked; neck rounds with the upper spine.",
+      "arms_hands": "Both arms reach sideways with elbows bent; palms press beside the hips after the seat lands, fingers spread.",
+      "legs_feet": "One knee bends toward the chest while the other leg extends forward, heels clear as seat descends.",
+      "balance": "Seat touches first; palms then take part of the landing force."
+    },
+    {
+      "id": "circ_ringmaster",
+      "name": "Ringmaster presenting",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing.",
+      "torso": "Spine extended.",
+      "head": "Head up; neck follows the spinal curve.",
+      "arms_hands": "Presenting arm sweeps outward to 45 degrees, elbow soft, palm up and fingers together; other palm rests on the chest.",
+      "legs_feet": "Lead foot rests heel-first ahead with toe lifted; rear foot flat beneath the hip, knee soft.",
+      "balance": "Rear foot bears most weight; lead heel marks the step."
+    }
+  ]
+}

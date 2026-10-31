@@ -1,0 +1,325 @@
+{
+  "id": "trades",
+  "name": "Trades",
+  "group": "work",
+  "poses": [
+    {
+      "id": "trade_hammer",
+      "name": "Hammering a nail",
+      "framing": "upper_body",
+      "props": [
+        "hammer",
+        "nail"
+      ],
+      "orientation": "Three-quarter to the viewer, facing the nail.",
+      "torso": "Spine neutral, slight hinge at the hips.",
+      "head": "Head follows the spine, eyes on the nail.",
+      "arms_hands": "Right thumb opposes curled fingers around the hammer near its handle end, wrist straight; elbow bent about ninety degrees before a downward swing. Left hand stays clear of the nail, palm open at the side.",
+      "legs_feet": "",
+      "balance": "Shoulders level; no hand bears weight on the nail."
+    },
+    {
+      "id": "trade_handsaw",
+      "name": "Sawing with a handsaw",
+      "framing": "full_body",
+      "props": [
+        "handsaw",
+        "board"
+      ],
+      "orientation": "Three-quarter to the viewer, torso over the board.",
+      "torso": "Spine neutral, hinged at the hips.",
+      "head": "Head follows the spine, eyes along the cut.",
+      "arms_hands": "Right thumb opposes curled fingers around the handsaw handle, index finger aligned along the grip, wrist straight; elbow moves forward and back. Left palm presses the board well away from the blade, fingers spread.",
+      "legs_feet": "Feet flat and staggered shoulder-width apart, front knee bent about thirty degrees, rear knee soft.",
+      "balance": "Weight shared through both feet; left palm steadies the board."
+    },
+    {
+      "id": "trade_tape",
+      "name": "Measuring with a tape",
+      "framing": "upper_body",
+      "props": [
+        "tape measure"
+      ],
+      "orientation": "Facing the viewer at a slight angle.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head inclined from the neck toward the tape measure.",
+      "arms_hands": "Left thumb and index pinch the tape end, other fingers loosely curled; right fingers wrap the tape measure case, thumb on top, wrists straight. Hands separate to hold the tape nearly horizontal at chest height.",
+      "legs_feet": "",
+      "balance": "Shoulders level; elbows slightly bent."
+    },
+    {
+      "id": "trade_circular_saw",
+      "name": "Circular saw",
+      "framing": "upper_body",
+      "props": [
+        "circular saw"
+      ],
+      "orientation": "Three-quarter to the viewer, facing forward.",
+      "torso": "Spine neutral, hinged slightly at the hips.",
+      "head": "Head follows the spine, eyes ahead of the circular saw.",
+      "arms_hands": "Right fingers wrap the rear handle with thumb opposing, index on the switch; left thumb and fingers wrap the front auxiliary handle. Wrists straight, elbows slightly bent; saw base stays flat, blade angled down away from both hands.",
+      "legs_feet": "",
+      "balance": "Shoulders level and behind the saw; both hands control it."
+    },
+    {
+      "id": "trade_chisel",
+      "name": "Chiseling",
+      "framing": "upper_body",
+      "props": [
+        "chisel",
+        "mallet"
+      ],
+      "orientation": "Three-quarter to the viewer.",
+      "torso": "Spine neutral, hinged slightly at the hips.",
+      "head": "Head follows the spine, eyes on the chisel tip.",
+      "arms_hands": "Left thumb and fingers wrap the chisel shaft below its head, wrist straight, hand clear of the striking end. Right fingers wrap the mallet handle, thumb opposing, elbow bent about ninety degrees; mallet head aligned above the chisel.",
+      "legs_feet": "",
+      "balance": "Shoulders level; both forearms remain within reach."
+    },
+    {
+      "id": "trade_strip_wire",
+      "name": "Stripping wire",
+      "framing": "hands",
+      "props": [
+        "wire strippers",
+        "wire"
+      ],
+      "orientation": "Close view of both hands.",
+      "torso": "",
+      "head": "",
+      "arms_hands": "Right thumb opposes curled index, middle, ring, and little fingers around one wire strippers handle; left thumb and four fingers wrap the other handle. Wrists straight, jaws closed across a wire held beyond the cutting edge; fingertips stay outside the jaws.",
+      "legs_feet": "",
+      "balance": ""
+    },
+    {
+      "id": "trade_ladder_overhead",
+      "name": "Working overhead on a ladder",
+      "framing": "full_body",
+      "props": [
+        "ladder"
+      ],
+      "orientation": "Facing the ladder, body centered between its rails.",
+      "torso": "Spine neutral, torso upright without leaning sideways.",
+      "head": "Head tips up from the neck, still aligned over the torso.",
+      "arms_hands": "Left hand wraps a ladder side rail, thumb opposing all four fingers; right elbow bends to shoulder height, right hand open above the head. Right wrist neutral, fingers extended.",
+      "legs_feet": "Both feet flat on the same ladder rung, shoulder-width apart; knees slightly bent.",
+      "balance": "Weight over both feet; left hand maintains a third contact on the ladder."
+    },
+    {
+      "id": "trade_under_sink",
+      "name": "Under a sink",
+      "framing": "full_body",
+      "props": [
+        "sink"
+      ],
+      "orientation": "Lying on the back beneath the sink.",
+      "torso": "Spine neutral, shoulder blades and pelvis on the floor.",
+      "head": "Crown points along the floor away from the torso; face angles up toward the sink in profile to the viewer, chin slightly tucked and neck resting in line with the spine.",
+      "arms_hands": "Both shoulders flex about ninety degrees, elbows bent; hands reach upward beneath the sink, thumbs opposing curled fingers as if turning a fitting, wrists near straight.",
+      "legs_feet": "Knees bent about ninety degrees, feet flat and apart on the floor.",
+      "balance": "Floor bears the back and pelvis; feet steady the lower body."
+    },
+    {
+      "id": "trade_pipe_wrench",
+      "name": "Pipe wrench",
+      "framing": "upper_body",
+      "props": [
+        "pipe wrench",
+        "pipe"
+      ],
+      "orientation": "Three-quarter to the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head follows the spine, eyes on the pipe wrench jaws.",
+      "arms_hands": "Right thumb opposes curled fingers around the pipe wrench handle, wrist straight; left palm braces the pipe away from the jaws, fingers spread and clear. Right elbow bends about ninety degrees, handle angled diagonally downward.",
+      "legs_feet": "",
+      "balance": "Shoulders level; force travels through the right forearm."
+    },
+    {
+      "id": "trade_welder",
+      "name": "Welding, crouched",
+      "framing": "full_body",
+      "props": [
+        "welding torch"
+      ],
+      "orientation": "Crouched three-quarter to the viewer.",
+      "torso": "Spine neutral, hinged slightly at the hips.",
+      "head": "Head follows the spine, chin lowered toward the welding torch tip.",
+      "arms_hands": "Right thumb and fingers wrap the welding torch handle, index along its control, wrist straight; right elbow braced lightly against the right thigh. Left hand rests open on the left thigh, away from the tip.",
+      "legs_feet": "Feet flat and shoulder-width apart, knees bent about ninety degrees, heels down.",
+      "balance": "Weight over both feet; elbows and thighs provide steady support."
+    },
+    {
+      "id": "trade_bricklay",
+      "name": "Buttering a brick",
+      "framing": "upper_body",
+      "props": [
+        "trowel",
+        "brick"
+      ],
+      "orientation": "Three-quarter to the viewer.",
+      "torso": "Spine neutral, hinged slightly at the hips.",
+      "head": "Head follows the spine, eyes on the brick.",
+      "arms_hands": "Left thumb opposes curled fingers under one end of the brick, palm supporting its weight. Right fingers wrap the trowel handle, thumb on top, wrist neutral; blade held flat across the brick, elbow bent.",
+      "legs_feet": "",
+      "balance": "Shoulders low; left forearm bears the brick."
+    },
+    {
+      "id": "trade_plaster",
+      "name": "Plastering",
+      "framing": "full_body",
+      "props": [
+        "float"
+      ],
+      "orientation": "Standing three-quarter to the viewer.",
+      "torso": "Spine neutral, torso upright and facing the work.",
+      "head": "Head level with the spine, eyes following the float.",
+      "arms_hands": "Right thumb opposes curled fingers around the float handle, wrist straight; right elbow bent and hand at chest height, float face held flat ahead. Left hand rests open near the left hip.",
+      "legs_feet": "Feet flat and staggered shoulder-width apart; front knee soft, rear leg nearly straight.",
+      "balance": "Weight shifts between both feet, never on the float."
+    },
+    {
+      "id": "trade_roller",
+      "name": "Rolling a wall",
+      "framing": "full_body",
+      "props": [
+        "paint roller"
+      ],
+      "orientation": "Standing three-quarter to the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head tips slightly up from the neck, eyes along the paint roller.",
+      "arms_hands": "Right hand wraps the paint roller pole above the left, each thumb opposing all four fingers; wrists straight, elbows slightly bent. Pole angled upward ahead of the torso, not overhead.",
+      "legs_feet": "Feet flat and staggered shoulder-width apart, knees soft.",
+      "balance": "Weight shared through both feet; hands guide the pole."
+    },
+    {
+      "id": "trade_cut_in",
+      "name": "Cutting in with a brush",
+      "framing": "upper_body",
+      "props": [
+        "paintbrush"
+      ],
+      "orientation": "Three-quarter to the viewer, facing the work.",
+      "torso": "Spine neutral, slight hinge at the hips.",
+      "head": "Head follows the spine, eyes on the paintbrush tip.",
+      "arms_hands": "Right thumb and index pinch the paintbrush ferrule, middle finger supports below, ring and little fingers curl around the handle; wrist straight, bristles angled toward the edge. Left forearm stays low, hand open.",
+      "legs_feet": "",
+      "balance": "Shoulders level; right elbow stays close to the torso."
+    },
+    {
+      "id": "trade_roofer",
+      "name": "Kneeling on an incline",
+      "framing": "full_body",
+      "props": [
+        "inclined surface"
+      ],
+      "orientation": "Kneeling on an inclined surface, body facing upslope.",
+      "torso": "Spine neutral, torso hinged slightly at the hips.",
+      "head": "Head follows the spine, chin lowered toward the hands.",
+      "arms_hands": "Both palms press the slope ahead of the knees, fingers spread upslope, elbows slightly bent and wrists extended. Hands remain shoulder-width apart.",
+      "legs_feet": "Knees apart on the slope, hips over the shins; toes press into the slope behind, ankles flexed.",
+      "balance": "Weight shared through knees, toes, and palms; hips stay between the knees."
+    },
+    {
+      "id": "trade_under_hood",
+      "name": "Mechanic under the hood",
+      "framing": "full_body",
+      "props": [
+        "car"
+      ],
+      "orientation": "Standing three-quarter to the car.",
+      "torso": "Spine neutral, hinged forward at the hips.",
+      "head": "Head follows the spine, eyes into the car.",
+      "arms_hands": "Left palm presses the car edge, fingers spread, elbow slightly bent. Right elbow bends about ninety degrees; right hand reaches inward with fingers curved and thumb opposed, wrist straight.",
+      "legs_feet": "Feet flat and staggered shoulder-width apart; front knee bent about thirty degrees, rear knee soft.",
+      "balance": "Weight over both feet, with light support through the left palm."
+    },
+    {
+      "id": "trade_creeper",
+      "name": "Mechanic on a creeper",
+      "framing": "full_body",
+      "props": [
+        "creeper"
+      ],
+      "orientation": "Lying on the back on a creeper.",
+      "torso": "Spine neutral, shoulder blades and pelvis supported by the creeper.",
+      "head": "Crown points along the creeper away from the torso; face points up in profile to the viewer, chin slightly tucked and neck resting in line with the spine.",
+      "arms_hands": "Both arms reach upward with elbows bent about ninety degrees; palms face inward, thumbs opposing curled fingers, wrists straight.",
+      "legs_feet": "Knees bent about ninety degrees, feet flat on the floor and shoulder-width apart.",
+      "balance": "Creeper bears back and pelvis; feet stabilize without pushing it away."
+    },
+    {
+      "id": "trade_wheel_nuts",
+      "name": "Tightening wheel nuts",
+      "framing": "full_body",
+      "props": [
+        "wrench",
+        "car wheel"
+      ],
+      "orientation": "Crouched three-quarter to the car wheel.",
+      "torso": "Spine neutral, hinged at the hips.",
+      "head": "Head follows the spine, eyes on the wrench and car wheel.",
+      "arms_hands": "Right thumb and fingers wrap the wrench handle near its end, wrist straight; left hand braces the wrench head, fingers clear of the nut. Both elbows bent, handle angled horizontally across the body.",
+      "legs_feet": "Feet flat and shoulder-width apart, knees bent about ninety degrees, heels down.",
+      "balance": "Weight over both feet; neither hand uses the wrench as a support."
+    },
+    {
+      "id": "trade_tiler",
+      "name": "Setting tile",
+      "framing": "full_body",
+      "props": [
+        "tile"
+      ],
+      "orientation": "Kneeling squarely toward the tile.",
+      "torso": "Spine neutral, hinged at the hips.",
+      "head": "Head follows the spine, eyes on the tile edges.",
+      "arms_hands": "Both thumbs press the near edge of the tile while index through little fingers curl beneath opposite side edges; wrists straight, elbows bent. Tile remains level close to the knees.",
+      "legs_feet": "Both knees on the floor shoulder-width apart, shins behind, toes resting down.",
+      "balance": "Weight through both knees and shins, arms carrying the tile."
+    },
+    {
+      "id": "trade_anvil",
+      "name": "Blacksmith hammering",
+      "framing": "full_body",
+      "props": [
+        "anvil",
+        "hammer",
+        "tongs"
+      ],
+      "orientation": "Standing three-quarter to the anvil.",
+      "torso": "Spine neutral, torso hinged slightly at the hips.",
+      "head": "Head follows the spine, eyes on the anvil face.",
+      "arms_hands": "Right thumb opposes curled fingers around the hammer handle near its end, wrist straight, elbow raised about ninety degrees. Left fingers wrap tongs handles with thumb opposing, wrist neutral; tongs tips stay on the anvil.",
+      "legs_feet": "Feet flat and staggered shoulder-width apart, front knee soft.",
+      "balance": "Weight shared through both feet; left arm steadies the tongs."
+    },
+    {
+      "id": "trade_glazier",
+      "name": "Carrying a pane",
+      "framing": "full_body",
+      "props": [
+        "glass pane",
+        "suction lifters"
+      ],
+      "orientation": "Walking three-quarter to the viewer, glass pane vertical beside the torso.",
+      "torso": "Spine neutral, shoulders facing the direction of travel.",
+      "head": "Head level in line with the spine, eyes forward beside the glass pane.",
+      "arms_hands": "Each hand wraps a suction lifter handle, thumbs opposing curled fingers, wrists straight; elbows bent about ninety degrees. Glass pane stays upright and close to the body, both arms bearing its weight.",
+      "legs_feet": "Feet apart mid-step, front knee bent about twenty degrees, rear heel lifting; feet point forward.",
+      "balance": "Weight transfers between the feet without twisting the torso."
+    },
+    {
+      "id": "trade_lathe",
+      "name": "Machinist at a lathe",
+      "framing": "upper_body",
+      "props": [
+        "lathe"
+      ],
+      "orientation": "Facing the lathe at a slight angle.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head inclines from the neck, eyes on the lathe controls.",
+      "arms_hands": "Right thumb and index pinch a lathe control knob, other fingers relaxed; left hand rests on a separate handwheel with fingers curved around its rim, thumb opposed. Both wrists straight and hands clear of the turning work.",
+      "legs_feet": "",
+      "balance": "Shoulders level; elbows stay near the torso."
+    }
+  ]
+}

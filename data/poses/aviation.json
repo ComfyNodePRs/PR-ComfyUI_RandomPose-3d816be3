@@ -1,0 +1,184 @@
+{
+  "id": "aviation",
+  "name": "Aviation",
+  "group": "vehicles",
+  "poses": [
+    {
+      "id": "av_airliner_yoke",
+      "name": "Airliner pilot, hand on the yoke",
+      "framing": "upper_body",
+      "props": [
+        "yoke"
+      ],
+      "orientation": "Seated square to the yoke.",
+      "torso": "Spine neutral against the seat back, chest upright.",
+      "head": "Head level with the spine, gaze forward.",
+      "arms_hands": "Left hand grips the left side of the yoke, fingers curled around it and thumb opposed, wrist straight, elbow bent about 100 degrees; right hand rests open on the thigh.",
+      "legs_feet": "",
+      "balance": "Shoulders level and relaxed."
+    },
+    {
+      "id": "av_sidestick",
+      "name": "Sidestick control",
+      "framing": "upper_body",
+      "props": [
+        "sidestick"
+      ],
+      "orientation": "Seated facing forward, right elbow beside the hip.",
+      "torso": "Spine neutral against the seat back.",
+      "head": "Head level with the spine, gaze forward.",
+      "arms_hands": "Right hand wraps the sidestick with four fingers and opposed thumb, wrist neutral and elbow bent about 100 degrees; left forearm rests across the lap, hand open.",
+      "legs_feet": "",
+      "balance": "Shoulders level; right forearm supported near the elbow."
+    },
+    {
+      "id": "av_fighter",
+      "name": "Fighter pilot, center stick",
+      "framing": "upper_body",
+      "props": [
+        "control stick"
+      ],
+      "orientation": "Seated slightly reclined, facing forward.",
+      "torso": "Spine neutral against the angled seat back.",
+      "head": "Head turns over the left shoulder while remaining aligned with the spine.",
+      "arms_hands": "Right hand wraps the control stick with four fingers and opposed thumb, wrist neutral, elbow bent about 100 degrees; left hand rests open on the thigh.",
+      "legs_feet": "",
+      "balance": "Pelvis and shoulders stay against the seat while the neck turns."
+    },
+    {
+      "id": "av_helicopter",
+      "name": "Helicopter pilot",
+      "framing": "full_body",
+      "props": [
+        "cyclic",
+        "collective",
+        "antitorque pedals"
+      ],
+      "orientation": "Seated square to the cyclic.",
+      "torso": "Spine neutral against the seat back, chest upright.",
+      "head": "Head level with the spine, gaze forward.",
+      "arms_hands": "Right hand wraps the cyclic with fingers and opposed thumb, wrist neutral, elbow bent about 100 degrees; left fingers curl around the collective grip with thumb opposed, forearm low.",
+      "legs_feet": "Hips on the seat, knees bent about 100 degrees; both heels supported and forefeet press separate antitorque pedals.",
+      "balance": "Seat bears most weight; feet maintain pedal contact and shoulders stay level."
+    },
+    {
+      "id": "av_walkaround",
+      "name": "Pre-flight walkaround",
+      "framing": "full_body",
+      "props": [
+        "aircraft wing"
+      ],
+      "orientation": "Standing beside the aircraft wing.",
+      "torso": "Spine neutral with a slight hip hinge toward the wing.",
+      "head": "Head inclined in line with the spine, gaze at the wing surface.",
+      "arms_hands": "Near hand rests lightly on the aircraft wing, fingers spread and wrist straight; far arm hangs beside the torso with fingers relaxed.",
+      "legs_feet": "Near foot planted flat with knee slightly bent; far foot steps forward, heel down and knee bent about 20 degrees.",
+      "balance": "Weight shifts onto the forward foot; wing touch steadies inspection only."
+    },
+    {
+      "id": "av_ladder",
+      "name": "Climbing into a cockpit",
+      "framing": "full_body",
+      "props": [
+        "ladder"
+      ],
+      "orientation": "Climbing a ladder, body facing its rungs.",
+      "torso": "Spine neutral with torso inclined forward about 15 degrees.",
+      "head": "Head raised in line with the spine, gaze toward the next rung.",
+      "arms_hands": "Each hand wraps a separate ladder rail, fingers and thumb opposing around it, wrists straight; elbows bent about 100 degrees.",
+      "legs_feet": "One foot flat on a lower rung, knee bent about 100 degrees; other foot flat on the next rung, knee bent about 70 degrees.",
+      "balance": "Both feet carry most weight; hands maintain three-point contact during the step."
+    },
+    {
+      "id": "av_cockpit_salute",
+      "name": "Saluting from the cockpit",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Seated upright, facing three-quarter toward the viewer.",
+      "torso": "Spine neutral, chest upright.",
+      "head": "Head turns slightly right, chin level with the spine.",
+      "arms_hands": "Right index and middle fingers extend together at the brow, ring and little fingers curled under the thumb, palm angled down, wrist straight, elbow bent about 90 degrees; left hand rests open on the lap.",
+      "legs_feet": "",
+      "balance": "Shoulders level and relaxed."
+    },
+    {
+      "id": "av_marshaller",
+      "name": "Marshaller signals",
+      "framing": "full_body",
+      "props": [
+        "marshalling wands"
+      ],
+      "orientation": "Standing square to the viewer.",
+      "torso": "Spine neutral, chest upright.",
+      "head": "Head level with the spine, gaze forward.",
+      "arms_hands": "Each hand wraps one marshalling wand, fingers curled around its handle and thumb opposed, wrists straight; arms rise overhead until the wands cross in a clear X, elbows nearly straight.",
+      "legs_feet": "Feet shoulder-width apart and flat, knees softly bent about 10 degrees.",
+      "balance": "Weight evenly divided between both feet; shoulders level beneath the crossed arms."
+    },
+    {
+      "id": "av_skydive_arch",
+      "name": "Skydiver belly-to-earth arch",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Belly-down freefall, body facing the ground.",
+      "torso": "Spine gently extended through the chest and hips, pelvis lowest.",
+      "head": "Crown points forward along the flight path; face turns forward toward the ground, away from the viewer; chin slightly lifted; neck follows the extended upper spine.",
+      "arms_hands": "Both arms spread beside the shoulders, elbows bent about 90 degrees, palms down and fingers open, wrists relaxed.",
+      "legs_feet": "Thighs apart, hips extended, knees bent about 90 degrees, feet raised behind and slightly wider than the knees.",
+      "balance": "Air pressure supports the broad torso; limbs remain symmetric around the pelvis."
+    },
+    {
+      "id": "av_skydive_exit",
+      "name": "Exiting the aircraft door",
+      "framing": "full_body",
+      "props": [
+        "aircraft door"
+      ],
+      "orientation": "Crouched at the aircraft door, torso facing outward.",
+      "torso": "Spine neutral with a forward hip hinge about 35 degrees.",
+      "head": "Head lifted in line with the spine, gaze outward.",
+      "arms_hands": "Both hands grasp separate sides of the aircraft door frame, fingers curled over the edges and thumbs braced opposite, wrists straight, elbows bent.",
+      "legs_feet": "One foot flat near the sill, knee bent about 90 degrees; other foot flat farther inside, knee bent about 100 degrees.",
+      "balance": "Weight stays over both feet until release; hands steady the exit."
+    },
+    {
+      "id": "av_paraglider",
+      "name": "Paraglider seated",
+      "framing": "full_body",
+      "props": [
+        "harness",
+        "brake toggles"
+      ],
+      "orientation": "Seated back in the harness.",
+      "torso": "Spine neutral against the harness back support.",
+      "head": "Head level with the spine, gaze forward.",
+      "arms_hands": "Each hand holds one brake toggle, four fingers curved through the loop and thumb closing over them, wrists straight; elbows bent about 90 degrees and hands near shoulder height.",
+      "legs_feet": "Both thighs supported by the harness, hips bent about 90 degrees, knees bent about 30 degrees, feet forward and apart.",
+      "balance": "Harness bears the body weight; arms remain free for control."
+    },
+    {
+      "id": "av_wingsuit",
+      "name": "Wingsuit flight spread",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Belly-down flight posture, body facing the ground.",
+      "torso": "Spine gently extended at the chest, pelvis level.",
+      "head": "Crown points forward along the flight path; face turns forward toward the ground, away from the viewer; chin slightly lifted; neck follows the extended upper spine.",
+      "arms_hands": "Arms spread diagonally about 45 degrees from the torso, elbows slightly bent, palms down, fingers extended together, wrists straight.",
+      "legs_feet": "Legs spread slightly wider than the hips, knees nearly straight, feet pointed back.",
+      "balance": "Air pressure supports the torso; arms and legs stay balanced about the midline."
+    },
+    {
+      "id": "av_safety_demo",
+      "name": "Safety demonstration",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer, upper body square.",
+      "torso": "Spine neutral and upright.",
+      "head": "Head level with the spine, gaze toward the raised hand.",
+      "arms_hands": "Right arm extends diagonally outward at shoulder height, index finger straight to point, thumb slightly raised, remaining fingers curled; left arm bends about 90 degrees with an open palm near the sternum, wrists straight.",
+      "legs_feet": "",
+      "balance": "Shoulders level, with the pointing arm supported by its own shoulder."
+    }
+  ]
+}

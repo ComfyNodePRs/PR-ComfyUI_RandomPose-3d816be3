@@ -1,0 +1,157 @@
+{
+  "id": "swimming",
+  "name": "Swimming",
+  "group": "sports",
+  "poses": [
+    {
+      "id": "swim_freestyle_breathe",
+      "name": "Freestyle, head turned to breathe",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Horizontal at the surface, side-on to the viewer, waterline at the back.",
+      "torso": "Spine neutral, body rolled about forty-five degrees toward the breathing side.",
+      "head": "Crown points forward; face turns to the breathing side in profile, lower ear submerged, chin neutral and neck rotating with the body roll, mouth above water.",
+      "arms_hands": "Lead arm extended forward underwater, fingers together; recovering arm above the water, elbow high and bent about ninety degrees, hand relaxed near the head.",
+      "legs_feet": "Legs extended and close together, flutter kicking from the hips, knees slightly bent, toes pointed.",
+      "balance": "Body floating, supported along the extended lead arm."
+    },
+    {
+      "id": "swim_backstroke",
+      "name": "Backstroke arm recovery",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Floating on the back at the surface, side-on to the viewer.",
+      "torso": "Spine neutral, body rolled about thirty degrees toward the pulling arm.",
+      "head": "Crown points along the horizontal body; face points up in profile to the viewer, ears in the water, chin neutral and neck aligned with the rolling spine.",
+      "arms_hands": "Recovering arm straight and vertical above the shoulder, palm turning outward so the little finger will lead into the water; other arm underwater, elbow bent about ninety degrees, palm pushing toward the feet.",
+      "legs_feet": "Legs extended, flutter kicking just below the surface, knees slightly bent, toes pointed.",
+      "balance": "Body floating."
+    },
+    {
+      "id": "swim_breaststroke_glide",
+      "name": "Breaststroke glide",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Horizontal just under the surface, side-on to the viewer.",
+      "torso": "Spine neutral, body streamlined.",
+      "head": "Crown points forward between the arms; face angles down toward the pool floor in profile to the viewer, chin tucked slightly and neck aligned with the streamlined spine.",
+      "arms_hands": "Arms straight forward, hands together, palms down, fingers together.",
+      "legs_feet": "Legs straight and together after the kick, feet together, toes pointed.",
+      "balance": "Body gliding."
+    },
+    {
+      "id": "swim_breaststroke_pull",
+      "name": "Breaststroke pull",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Near horizontal at the surface, side-on to the viewer, shoulders rising.",
+      "torso": "Spine extended, chest and shoulders lifting above the water.",
+      "head": "Crown points forward along the lifted torso; face angles forward in profile to the viewer, chin raised slightly and neck following the extended spine, mouth clear of the water.",
+      "arms_hands": "Hands sweeping in under the chest after the outsweep, elbows high and bent about ninety degrees, palms facing in and back.",
+      "legs_feet": "Legs nearly straight and trailing, knees starting to bend for the kick recovery.",
+      "balance": "Body lifting at the front."
+    },
+    {
+      "id": "swim_butterfly",
+      "name": "Butterfly arms clearing the water",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Chest lifting at the surface, side-on to the viewer.",
+      "torso": "Spine extended, chest and shoulders clearing the water.",
+      "head": "Crown points forward along the rising torso; face angles forward in profile to the viewer, chin at the water and neck following the extended spine, mouth open to breathe.",
+      "arms_hands": "Both arms swinging forward low over the water, nearly straight and wider than the shoulders, palms facing down and back, fingers together.",
+      "legs_feet": "Legs together, knees bent about forty degrees in the downbeat of the dolphin kick, toes pointed.",
+      "balance": "Body rising at the front, hips near the surface."
+    },
+    {
+      "id": "swim_race_start",
+      "name": "Racing start on the block",
+      "framing": "full_body",
+      "props": [
+        "starting block"
+      ],
+      "orientation": "Crouched on a starting block in a track start, side-on to the viewer.",
+      "torso": "Spine flexed, torso folded over the front thigh, hips high.",
+      "head": "Crown points down; face down in profile to the viewer, chin tucked, neck follows the fold.",
+      "arms_hands": "Both hands gripping the front edge of the block, fingers curled under, thumbs on top, arms slightly bent.",
+      "legs_feet": "Front foot at the front edge with the toes curled over it, knee bent about forty-five degrees; rear foot on the angled back plate, ball of the foot down, heel up, knee bent about ninety degrees.",
+      "balance": "Weight split between the feet, hands steadying."
+    },
+    {
+      "id": "swim_streamline",
+      "name": "Streamline glide underwater",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Horizontal underwater, side-on to the viewer.",
+      "torso": "Spine neutral, core tight.",
+      "head": "Crown points forward between the arms; face angles down toward the pool floor in profile to the viewer, chin tucked slightly and neck aligned with the horizontal spine.",
+      "arms_hands": "Arms straight overhead, squeezing behind the ears; one hand on top of the other, palms down, top thumb wrapped around the lower hand.",
+      "legs_feet": "Legs straight and pressed together, toes pointed.",
+      "balance": "Body gliding."
+    },
+    {
+      "id": "swim_tumble_turn",
+      "name": "Tumble turn tuck",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Rotating forward underwater, side-on to the viewer.",
+      "torso": "Spine flexed and rounded.",
+      "head": "Crown points toward the knees as the body rotates head over heels; face turns toward the chest, briefly upside down to the viewer, chin tucked and neck following the rounded spine.",
+      "arms_hands": "Arms at the sides, elbows slightly bent, palms pushing toward the head to drive the rotation.",
+      "legs_feet": "Knees tucked to the chest, heels near the buttocks, feet together.",
+      "balance": "Body rotating forward."
+    },
+    {
+      "id": "swim_tread_water",
+      "name": "Treading water",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Upright in deep water, facing the viewer, water at the shoulders.",
+      "torso": "Spine neutral, torso vertical.",
+      "head": "Head above the water, chin level, eyes forward.",
+      "arms_hands": "Arms out to the sides just under the surface, elbows slightly bent, hands flat and sculling back and forth, palms angled down.",
+      "legs_feet": "",
+      "balance": "Shoulders level at the waterline."
+    },
+    {
+      "id": "swim_float_back",
+      "name": "Floating on the back",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Floating face up at the surface, side-on to the viewer.",
+      "torso": "Spine neutral, hips lifted.",
+      "head": "Crown points along the floating body; face points up in profile to the viewer, ears in the water, chin neutral and neck aligned with the spine.",
+      "arms_hands": "Arms out to the sides about forty-five degrees from the body, palms up, fingers relaxed.",
+      "legs_feet": "Legs extended and relaxed, slightly apart, feet near the surface.",
+      "balance": "Body floating, chest high."
+    },
+    {
+      "id": "swim_poolside_sit",
+      "name": "Poolside, legs in the water",
+      "framing": "full_body",
+      "props": [
+        "pool edge"
+      ],
+      "orientation": "Seated on the pool edge, facing the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head level, eyes forward.",
+      "arms_hands": "Hands resting on the edge beside the hips, palms down, fingers pointing forward, arms straight.",
+      "legs_feet": "Lower legs hanging in the water, knees bent about ninety degrees over the edge.",
+      "balance": "Weight on the buttocks."
+    },
+    {
+      "id": "swim_climb_out",
+      "name": "Climbing out on the edge",
+      "framing": "full_body",
+      "props": [
+        "pool edge"
+      ],
+      "orientation": "Pushing up on the pool edge, facing it, three-quarter to the viewer.",
+      "torso": "Spine flexed, torso lifted above the edge, chest over the hands.",
+      "head": "Crown points toward the deck ahead; face angles down in three-quarter view to the viewer, chin tucked slightly and neck aligned with the forward-leaning spine, eyes on the deck.",
+      "arms_hands": "Both palms flat on the edge shoulder-width apart, fingers forward, arms straight and locked.",
+      "legs_feet": "Legs in the water, knees slightly bent, one knee rising toward the edge.",
+      "balance": "Weight on the arms."
+    }
+  ]
+}

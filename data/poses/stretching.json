@@ -1,0 +1,188 @@
+{
+  "id": "stretching",
+  "name": "Stretching",
+  "poses": [
+    {
+      "id": "stretch_standing_quad",
+      "name": "Standing quad stretch",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing on one leg, body side-on to the viewer.",
+      "torso": "Spine neutral; torso upright, hips square.",
+      "head": "Head level, gaze forward.",
+      "arms_hands": "One hand holding the ankle of the bent leg behind the body; the other arm out to the side for balance.",
+      "legs_feet": "Standing leg straight; the other knee bent, heel pulled up to the buttock, knees side by side.",
+      "balance": "Full weight on the standing foot."
+    },
+    {
+      "id": "stretch_standing_hamstring_fold",
+      "name": "Standing forward fold",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing folded in half, body side-on to the viewer.",
+      "torso": "Spine flexed; torso hanging down over the legs, belly toward the thighs.",
+      "head": "Crown points straight toward the floor below the hips; face turns toward the shins in profile to the viewer, chin tucked and neck following the forward fold.",
+      "arms_hands": "Arms hanging, palms flat on the floor beside the feet.",
+      "legs_feet": "Legs straight, feet together.",
+      "balance": "Weight forward on the balls of the feet."
+    },
+    {
+      "id": "stretch_cross_body_shoulder",
+      "name": "Cross-body shoulder stretch",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Standing, body facing the viewer.",
+      "torso": "Spine neutral; torso upright, shoulders level.",
+      "head": "Head turned slightly away from the stretching arm.",
+      "arms_hands": "One arm straight across the chest at shoulder height; the other forearm hooked over it above the elbow, pulling it in.",
+      "legs_feet": "",
+      "balance": "Shoulders square, not rotated."
+    },
+    {
+      "id": "stretch_overhead_triceps",
+      "name": "Overhead triceps stretch",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Standing, body facing the viewer.",
+      "torso": "Spine neutral; torso upright.",
+      "head": "Head upright, pushed slightly forward of the raised arm.",
+      "arms_hands": "One elbow pointing straight up, that hand dropped behind the neck; the other hand on the raised elbow, pressing it back.",
+      "legs_feet": "",
+      "balance": "Shoulders level."
+    },
+    {
+      "id": "stretch_calf_wall",
+      "name": "Calf stretch against a wall",
+      "framing": "full_body",
+      "props": [
+        "wall"
+      ],
+      "orientation": "Standing in a split stance facing a wall, body side-on to the viewer.",
+      "torso": "Spine neutral; torso leaning forward in one line with the back leg.",
+      "head": "Head level, gaze at the wall.",
+      "arms_hands": "Both arms straight out, palms flat on the wall at shoulder height.",
+      "legs_feet": "Front knee bent near the wall; back leg straight, back heel pressed flat to the floor.",
+      "balance": "Weight leaning into the hands."
+    },
+    {
+      "id": "stretch_hip_flexor_lunge",
+      "name": "Kneeling hip flexor stretch",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Low lunge, body side-on to the viewer.",
+      "torso": "Spine neutral; torso upright, hips pushed forward.",
+      "head": "Head level, gaze forward.",
+      "arms_hands": "Both hands resting on the front knee.",
+      "legs_feet": "Front foot flat with the knee bent past ninety degrees; back knee on the floor, back shin flat.",
+      "balance": "Weight sinking forward into the front hip."
+    },
+    {
+      "id": "stretch_butterfly_fold",
+      "name": "Butterfly groin stretch, folding forward",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Sitting on the floor, body facing the viewer.",
+      "torso": "Spine flexed; torso folded forward from the hips, back long.",
+      "head": "Crown points toward the feet below the hips; face angles down in three-quarter view to the viewer, chin tucked and neck following the forward fold.",
+      "arms_hands": "Hands holding the feet, elbows pressing down on the inner thighs.",
+      "legs_feet": "Soles pressed together, heels close to the groin, knees out wide near the floor.",
+      "balance": "Weight on the sit bones."
+    },
+    {
+      "id": "stretch_seated_spinal_twist",
+      "name": "Seated spinal twist (Ardha Matsyendrasana)",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Sitting on the floor, body facing the viewer.",
+      "torso": "Spine rotated; torso upright, twisted toward the raised knee.",
+      "head": "Head turned over the rear shoulder.",
+      "arms_hands": "Opposite elbow hooked outside the raised knee; the other hand planted on the floor behind the hips.",
+      "legs_feet": "One leg folded on the floor; the other knee raised with that foot planted outside the folded knee.",
+      "balance": "Weight on the sit bones."
+    },
+    {
+      "id": "stretch_knee_to_chest",
+      "name": "Lying knee-to-chest stretch",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Lying on the back, body side-on to the viewer.",
+      "torso": "Spine neutral; back flat on the floor.",
+      "head": "Crown points along the floor away from the torso; face points up in profile to the viewer, chin neutral and neck resting in line with the spine.",
+      "arms_hands": "Both hands clasped around the front of the bent shin, pulling the knee to the chest.",
+      "legs_feet": "One knee drawn to the chest; the other leg straight on the floor.",
+      "balance": "Weight on the back."
+    },
+    {
+      "id": "stretch_figure_four_supine",
+      "name": "Lying figure-four glute stretch",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Lying on the back, body side-on to the viewer.",
+      "torso": "Spine neutral; back flat on the floor.",
+      "head": "Crown points along the floor away from the torso; face points up in profile to the viewer, chin neutral and neck resting in line with the spine, eyes on the legs.",
+      "arms_hands": "Hands interlaced behind the thigh of the supporting leg, pulling it toward the chest.",
+      "legs_feet": "One ankle crossed over the opposite knee; that supporting leg bent and lifted, shin parallel to the floor.",
+      "balance": "Weight on the back."
+    },
+    {
+      "id": "stretch_neck_side_tilt",
+      "name": "Neck side tilt",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Seated or standing, body facing the viewer.",
+      "torso": "Spine neutral; torso upright, shoulders level.",
+      "head": "Head tilted sideways, ear toward the shoulder.",
+      "arms_hands": "Hand on the tilting side reaching over the top of the head, palm resting on the opposite ear; other arm hanging down.",
+      "legs_feet": "",
+      "balance": "Lower shoulder pressed down."
+    },
+    {
+      "id": "stretch_side_bend",
+      "name": "Standing side bend",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, body facing the viewer.",
+      "torso": "Spine side-bent; torso curved sideways into a crescent.",
+      "head": "Head in line with the curve, gaze forward.",
+      "arms_hands": "One arm arcing overhead toward the bend; the other hand sliding down the outer thigh.",
+      "legs_feet": "Feet together, legs straight.",
+      "balance": "Hips pushed slightly away from the bend."
+    },
+    {
+      "id": "stretch_chest_opener",
+      "name": "Chest opener, hands clasped behind",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Standing, body side-on to the viewer.",
+      "torso": "Spine extended; chest lifted and pushed forward, shoulder blades squeezed together.",
+      "head": "Head level, chin slightly up.",
+      "arms_hands": "Arms straight behind the back, fingers interlaced, hands lifted away from the buttocks.",
+      "legs_feet": "",
+      "balance": "Shoulders drawn back and down."
+    },
+    {
+      "id": "stretch_front_split",
+      "name": "Front split on the floor",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Sitting in a split, body side-on to the viewer.",
+      "torso": "Spine neutral; torso upright above the hips, hips square to the front.",
+      "head": "Head level, gaze forward.",
+      "arms_hands": "Fingertips resting on the floor either side of the hips.",
+      "legs_feet": "Front leg straight forward with the back of the leg on the floor; back leg straight behind, knee facing down.",
+      "balance": "Weight sunk into the split."
+    },
+    {
+      "id": "stretch_middle_split",
+      "name": "Middle split on the floor",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Sitting in a straddle split, body facing the viewer.",
+      "torso": "Spine neutral; torso upright, hips low to the floor.",
+      "head": "Head level, gaze at the viewer.",
+      "arms_hands": "Hands flat on the floor in front of the hips.",
+      "legs_feet": "Legs straight out to each side in one line, kneecaps facing up.",
+      "balance": "Weight sunk into the hips."
+    }
+  ]
+}

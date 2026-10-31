@@ -1,0 +1,209 @@
+{
+  "id": "parkour",
+  "name": "Parkour and freerunning",
+  "group": "sports",
+  "poses": [
+    {
+      "id": "pk_precision_rail",
+      "name": "Precision landing on a rail",
+      "framing": "full_body",
+      "props": [
+        "rail"
+      ],
+      "orientation": "Crouched on a rail, side-on to the viewer.",
+      "torso": "Spine flexed, torso leaning forward over the knees.",
+      "head": "Head down, eyes on the rail.",
+      "arms_hands": "Arms extended forward at shoulder height, elbows slightly bent, hands open.",
+      "legs_feet": "Balls of both feet on the rail side by side, heels hovering behind it, knees bent about ninety degrees.",
+      "balance": "Weight on the balls of the feet."
+    },
+    {
+      "id": "pk_kong_vault",
+      "name": "Kong vault mid-dive",
+      "framing": "full_body",
+      "props": [
+        "low wall"
+      ],
+      "orientation": "Diving over a low wall, side-on to the viewer.",
+      "torso": "Spine slightly flexed, body near horizontal above the wall.",
+      "head": "Crown points past the wall along the near-horizontal body; face angles toward the landing in profile to the viewer, chin slightly lifted, neck aligned with the spine.",
+      "arms_hands": "Both palms planted on the wall top shoulder-width apart, fingers forward and spread, straight arms bearing weight and pushing back.",
+      "legs_feet": "Knees tucked to the chest, passing between the arms, feet together.",
+      "balance": "Weight on the hands for an instant."
+    },
+    {
+      "id": "pk_speed_vault",
+      "name": "Speed vault",
+      "framing": "full_body",
+      "props": [
+        "low wall"
+      ],
+      "orientation": "Passing sideways over a low wall, side-on to the viewer, body near horizontal.",
+      "torso": "Spine side-bent, torso leaning toward the support hand.",
+      "head": "Crown points toward the landing along the near-horizontal body; face turns forward in profile to the viewer, chin slightly lifted, neck aligned with the spine.",
+      "arms_hands": "Support palm planted on the wall top under the shoulder, fingers spread forward, straight arm bearing weight; other arm forward for balance, hand open.",
+      "legs_feet": "Legs straight and together, swinging over the wall to the side, hips above it.",
+      "balance": "Weight briefly on the support hand."
+    },
+    {
+      "id": "pk_lazy_vault",
+      "name": "Lazy vault",
+      "framing": "full_body",
+      "props": [
+        "low wall"
+      ],
+      "orientation": "Crossing a low wall at an angle, side-on to the viewer.",
+      "torso": "Spine rotated, torso turning to face away from the wall.",
+      "head": "Crown points toward the landing over the turning torso; face angles forward in profile to the viewer, chin neutral, neck rotating with the spine.",
+      "arms_hands": "First palm presses the wall top beside the hip, fingers spread forward, straight arm bearing weight; other hand reaches back to push off the wall.",
+      "legs_feet": "Legs swinging over the wall one after the other, lead leg straight, trail leg following with the knee bent.",
+      "balance": "Weight on the first hand."
+    },
+    {
+      "id": "pk_dash_vault",
+      "name": "Dash vault",
+      "framing": "full_body",
+      "props": [
+        "low wall"
+      ],
+      "orientation": "Passing feet first over a low wall, side-on to the viewer.",
+      "torso": "Spine neutral, torso reclined about forty-five degrees.",
+      "head": "Crown points back along the reclined torso; face angles toward the landing in profile to the viewer, chin tucked, neck aligned with the spine.",
+      "arms_hands": "Both palms press the wall top beside and behind the hips, fingers spread forward, straight arms bearing weight as they push off.",
+      "legs_feet": "Legs straight and together, leading over the wall, toes pointed.",
+      "balance": "Weight briefly on the hands."
+    },
+    {
+      "id": "pk_tic_tac",
+      "name": "Wall run tic-tac",
+      "framing": "full_body",
+      "props": [
+        "wall"
+      ],
+      "orientation": "Kicking off a wall, side-on to the viewer, body angled away from it.",
+      "torso": "Spine neutral, torso upright, leaning away from the wall.",
+      "head": "Head turned toward the target, eyes up.",
+      "arms_hands": "Arms swinging up, elbows bent about ninety degrees, hands at shoulder height.",
+      "legs_feet": "Near foot planted on the wall at about hip height, knee bent about ninety degrees, ball of the foot pushing; other leg hanging below, knee bent.",
+      "balance": "Weight on the wall foot."
+    },
+    {
+      "id": "pk_cat_leap",
+      "name": "Cat leap hang",
+      "framing": "full_body",
+      "props": [
+        "wall"
+      ],
+      "orientation": "Hanging on a wall top, back to the viewer.",
+      "torso": "Spine neutral, body crouched against the wall.",
+      "head": "Crown points up along the hanging body; face angles toward the wall top away from the viewer, chin slightly lifted, neck aligned with the spine.",
+      "arms_hands": "Both hands grip the wall top shoulder-width apart, fingers curled over the edge, thumbs alongside; bent arms bear part of the hanging weight.",
+      "legs_feet": "Balls of both feet pressed on the wall face below, knees bent about ninety degrees, hips away from the wall.",
+      "balance": "Weight shared between the hands and the feet."
+    },
+    {
+      "id": "pk_climb_up",
+      "name": "Climb-up over a wall",
+      "framing": "full_body",
+      "props": [
+        "wall"
+      ],
+      "orientation": "Pressing up over a wall top, back to the viewer.",
+      "torso": "Spine flexed forward, chest above the wall top.",
+      "head": "Crown points forward past the wall top; face angles away from the viewer toward the landing, chin slightly lifted, neck aligned with the bent spine.",
+      "arms_hands": "Both palms press down on the wall top beside the chest, fingers spread forward, elbows bent and pointing back, arms straightening under the load.",
+      "legs_feet": "One foot on the wall face at hip height, knee bent; other leg hanging below.",
+      "balance": "Weight on the arms."
+    },
+    {
+      "id": "pk_roll",
+      "name": "Roll on landing",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Rolling diagonally on the ground, side-on to the viewer.",
+      "torso": "Spine flexed, rounded from one shoulder to the opposite hip.",
+      "head": "Crown points toward the floor ahead of the rolling shoulder; face turns away from that shoulder in profile to the viewer, chin tucked, neck rounded with the spine.",
+      "arms_hands": "Both palms touch down ahead on the rolling side, fingers spread; lead arm curves to guide the shoulder down, other palm briefly bearing weight.",
+      "legs_feet": "Knees bent and tucked, legs following the roll.",
+      "balance": "Weight on the back of the lead shoulder."
+    },
+    {
+      "id": "pk_drop_landing",
+      "name": "Drop landing",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Landing from a drop, facing the viewer.",
+      "torso": "Spine flexed, torso leaning forward.",
+      "head": "Head up, eyes forward.",
+      "arms_hands": "Fingertips of both hands touching the ground between the feet, arms straight.",
+      "legs_feet": "Feet shoulder-width apart, landing on the balls of the feet, heels hovering, knees bent past ninety degrees and in line with the toes.",
+      "balance": "Weight on the balls of the feet."
+    },
+    {
+      "id": "pk_gap_jump",
+      "name": "Gap jump, legs cycling",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Airborne over a gap, side-on to the viewer.",
+      "torso": "Spine neutral, torso upright to slightly forward.",
+      "head": "Head level, eyes on the landing.",
+      "arms_hands": "Arms forward at shoulder height, elbows slightly bent, hands open.",
+      "legs_feet": "Legs cycling: front knee driven up to hip height, rear leg extended back with the knee slightly bent.",
+      "balance": "Body in flight."
+    },
+    {
+      "id": "pk_underbar",
+      "name": "Underbar swing through",
+      "framing": "full_body",
+      "props": [
+        "rail"
+      ],
+      "orientation": "Swinging feet first under a rail, side-on to the viewer.",
+      "torso": "Spine extended, body near horizontal.",
+      "head": "Crown points back beneath the rail; face angles up toward the rail in profile to the viewer, chin slightly tucked, neck following the back arch.",
+      "arms_hands": "Both hands grip the rail overhand above the face, shoulder-width, fingers and thumbs wrapped; nearly straight arms bear the hanging weight.",
+      "legs_feet": "Legs straight and together, passing under the rail ahead, toes pointed.",
+      "balance": "Weight on the hands."
+    },
+    {
+      "id": "pk_side_flip",
+      "name": "Side flip",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Airborne, rotating sideways, facing the viewer.",
+      "torso": "Spine flexed and rounded.",
+      "head": "At the inverted moment, crown points down toward the ground; face angles upside down toward the viewer, chin tucked, neck rounded with the spine.",
+      "arms_hands": "Arms pulled in tight, elbows in, hands near the knees.",
+      "legs_feet": "Knees tucked to the chest, feet together.",
+      "balance": "Body rotating sideways in flight."
+    },
+    {
+      "id": "pk_rail_balance",
+      "name": "Balancing on a rail",
+      "framing": "full_body",
+      "props": [
+        "rail"
+      ],
+      "orientation": "Standing on a rail, side-on to the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head level, eyes forward along the rail.",
+      "arms_hands": "Arms out to the sides at shoulder height, elbows soft, hands open.",
+      "legs_feet": "One foot ahead of the other along the rail, both feet aligned with it, knees slightly bent.",
+      "balance": "Weight centered over the rail."
+    },
+    {
+      "id": "pk_ledge_crouch",
+      "name": "Crouched on a ledge looking down",
+      "framing": "full_body",
+      "props": [
+        "ledge"
+      ],
+      "orientation": "Crouched at the edge of a ledge, facing outward.",
+      "torso": "Spine flexed, torso leaning forward between the knees.",
+      "head": "Crown points down over the ledge, below the hips; face angles away from the viewer toward the drop, chin tucked, neck following the forward fold.",
+      "arms_hands": "Both hands grip the ledge between the feet, fingers curled over the edge, straight arms bearing part of the weight.",
+      "legs_feet": "Feet hip-width apart, balls of the feet on the edge, heels hovering, knees fully bent.",
+      "balance": "Weight on the balls of the feet and the hands."
+    }
+  ]
+}

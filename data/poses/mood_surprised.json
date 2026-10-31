@@ -1,0 +1,103 @@
+{
+  "id": "mood_surprised",
+  "name": "Mood: surprised",
+  "group": "mood",
+  "poses": [
+    {
+      "id": "emo_surprised_hands_mouth",
+      "name": "Surprised, hands to the mouth",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Standing, facing the viewer.",
+      "torso": "Spine extended, torso pulled back slightly.",
+      "head": "Head pulled back, eyes wide.",
+      "arms_hands": "Both hands pressed over the mouth, fingers together, elbows down.",
+      "legs_feet": "",
+      "balance": "Shoulders draw back."
+    },
+    {
+      "id": "surprised_jump_back",
+      "name": "Jumping back in surprise",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, facing the viewer.",
+      "torso": "Spine extended, leaning back.",
+      "head": "Head pulled back, eyes wide, mouth open.",
+      "arms_hands": "Arms raised, hands open at shoulder height, fingers spread.",
+      "legs_feet": "One foot lifted, stepping back.",
+      "balance": "Weight on the back foot."
+    },
+    {
+      "id": "surprised_hands_on_head",
+      "name": "Hands on the head, astonished",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine extended slightly.",
+      "head": "Eyes wide, mouth open.",
+      "arms_hands": "Both hands on top of the head, elbows out.",
+      "legs_feet": "",
+      "balance": "Shoulders raised."
+    },
+    {
+      "id": "surprised_eyebrows_palms_up",
+      "name": "Raised brows, palms up",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine extended slightly.",
+      "head": "Head pulled back, eyebrows raised, mouth open.",
+      "arms_hands": "Hands raised at shoulder height, palms up, fingers spread.",
+      "legs_feet": "",
+      "balance": "Shoulders lifted."
+    },
+    {
+      "id": "surprised_hand_on_chest",
+      "name": "Hand on the chest, startled",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine extended, torso pulled back.",
+      "head": "Head back, eyes wide.",
+      "arms_hands": "One hand pressed flat on the chest; other hand raised.",
+      "legs_feet": "",
+      "balance": "Shoulders draw back."
+    },
+    {
+      "id": "surprised_turning_toward",
+      "name": "Turning toward a sound",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, three-quarter to the viewer.",
+      "torso": "Spine rotated.",
+      "head": "Head whipped around, eyes wide.",
+      "arms_hands": "Arms frozen mid-motion, slightly raised.",
+      "legs_feet": "Feet planted, knees soft.",
+      "balance": "Weight on the back foot."
+    },
+    {
+      "id": "surprised_jaw_drop_pointing",
+      "name": "Jaw drop, pointing",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Mouth hanging open, eyes wide.",
+      "arms_hands": "One arm extended, index finger pointing; other hand at the cheek.",
+      "legs_feet": "",
+      "balance": "Shoulders raised."
+    },
+    {
+      "id": "surprised_cover_mouth_one_hand",
+      "name": "One hand over the mouth, eyes wide",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Three-quarter to the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Eyes wide.",
+      "arms_hands": "One hand over the mouth; other hand on the hip.",
+      "legs_feet": "",
+      "balance": "Shoulders raised."
+    }
+  ]
+}

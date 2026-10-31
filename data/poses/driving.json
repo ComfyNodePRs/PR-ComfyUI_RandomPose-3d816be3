@@ -1,0 +1,205 @@
+{
+  "id": "driving",
+  "name": "Driving (default left-hand drive)",
+  "group": "vehicles",
+  "poses": [
+    {
+      "id": "drv_nine_three",
+      "name": "Both hands at nine and three",
+      "framing": "upper_body",
+      "props": [
+        "steering wheel"
+      ],
+      "orientation": "Seated square to the steering wheel.",
+      "torso": "Spine neutral against the seat back, chest upright.",
+      "head": "Head level with the spine, gaze forward.",
+      "arms_hands": "Left hand at nine and right at three on the steering wheel; each thumb rests along the inner rim, fingers curl around the outer rim, wrists straight, elbows bent about 100 degrees.",
+      "legs_feet": "",
+      "balance": "Both shoulders level and relaxed."
+    },
+    {
+      "id": "drv_relaxed_twelve",
+      "name": "Relaxed, one hand at twelve",
+      "framing": "upper_body",
+      "props": [
+        "steering wheel"
+      ],
+      "orientation": "Seated facing the steering wheel.",
+      "torso": "Spine neutral against the seat back, chest slightly angled left.",
+      "head": "Head level with the spine, gaze forward.",
+      "arms_hands": "Left hand rests over the steering wheel at twelve, fingers curved over the rim and thumb inside, wrist nearly straight; left elbow bends about 110 degrees. Right forearm rests across the lap, hand open.",
+      "legs_feet": "",
+      "balance": "Left shoulder slightly raised, right shoulder relaxed."
+    },
+    {
+      "id": "drv_shoulder_check",
+      "name": "Shoulder check",
+      "framing": "upper_body",
+      "props": [
+        "steering wheel"
+      ],
+      "orientation": "Seated, torso turning toward the left shoulder.",
+      "torso": "Spine neutral with about 30 degrees of rotation through the upper back.",
+      "head": "Head turns farther left over the shoulder, chin level with the spine.",
+      "arms_hands": "Left hand holds the steering wheel at nine, right hand at three; fingers curl around the rim, thumbs rest inside, wrists straight, elbows bent.",
+      "legs_feet": "",
+      "balance": "Shoulders rotate together without leaning off the seat."
+    },
+    {
+      "id": "drv_reversing",
+      "name": "Reversing, arm over the seat",
+      "framing": "upper_body",
+      "props": [
+        "car seat",
+        "steering wheel"
+      ],
+      "orientation": "Seated, turned toward the passenger side.",
+      "torso": "Spine neutral with upper back rotated right about 45 degrees.",
+      "head": "Head turns over the right shoulder, chin level with the spine.",
+      "arms_hands": "Right hand lays open over the top of the car seat back, fingers spread and wrist straight; left hand grips the steering wheel at nine, fingers curled around the rim, thumb inside, elbow bent.",
+      "legs_feet": "",
+      "balance": "Shoulders rotate right while the pelvis stays seated."
+    },
+    {
+      "id": "drv_gear_shift",
+      "name": "Shifting a manual gear lever",
+      "framing": "upper_body",
+      "props": [
+        "gear lever",
+        "steering wheel"
+      ],
+      "orientation": "Seated in a left-hand-drive position.",
+      "torso": "Spine neutral against the seat back, right shoulder reaching slightly inward.",
+      "head": "Head level with the spine, gaze forward.",
+      "arms_hands": "Right hand cups the gear lever knob from above, four fingers curved around its far side, thumb opposed on the near side, wrist straight; right elbow bends about 100 degrees. Left hand grips the steering wheel at nine, fingers curled around the rim and thumb inside.",
+      "legs_feet": "",
+      "balance": "Shoulders remain level, right elbow close to the ribs."
+    },
+    {
+      "id": "drv_race_car",
+      "name": "Race car driver, reclined low",
+      "framing": "upper_body",
+      "props": [
+        "steering wheel"
+      ],
+      "orientation": "Seated low, facing the steering wheel.",
+      "torso": "Spine neutral against a reclined backrest, pelvis firmly seated.",
+      "head": "Head aligned with the spine, gaze forward.",
+      "arms_hands": "Both hands grip the steering wheel at nine and three, fingers wrapped around the rim, thumbs along the inner rim, wrists straight; elbows bent about 100 degrees.",
+      "legs_feet": "",
+      "balance": "Shoulders remain against the backrest and level."
+    },
+    {
+      "id": "drv_truck",
+      "name": "Truck driver, high seat",
+      "framing": "upper_body",
+      "props": [
+        "steering wheel"
+      ],
+      "orientation": "Seated high and square to the steering wheel.",
+      "torso": "Spine neutral and upright, pelvis fully seated.",
+      "head": "Head level above the spine, gaze ahead.",
+      "arms_hands": "Both hands hold the steering wheel at about nine and three; fingers wrap around the thick rim, thumbs inside, wrists nearly straight, elbows bent about 110 degrees.",
+      "legs_feet": "",
+      "balance": "Shoulders relaxed and evenly supported."
+    },
+    {
+      "id": "drv_tractor",
+      "name": "Tractor seated",
+      "framing": "full_body",
+      "props": [
+        "tractor"
+      ],
+      "orientation": "Seated square in the tractor.",
+      "torso": "Spine neutral with a slight forward hinge at the hips.",
+      "head": "Head level with the spine, gaze ahead.",
+      "arms_hands": "Left and right hands hold opposite sides of the tractor wheel, fingers curled around the rim and thumbs inside; elbows bent about 110 degrees, wrists straight.",
+      "legs_feet": "Both hips bear weight on the seat; knees bend about 100 degrees, feet planted on separate tractor footrests.",
+      "balance": "Seat and both feet support the body; shoulders remain level."
+    },
+    {
+      "id": "drv_boat_helm",
+      "name": "Boat helm standing",
+      "framing": "full_body",
+      "props": [
+        "boat helm"
+      ],
+      "orientation": "Standing facing the boat helm.",
+      "torso": "Spine neutral with a slight hinge at the hips.",
+      "head": "Head level with the spine, gaze ahead.",
+      "arms_hands": "Both hands grip opposite sides of the boat helm, fingers wrapped around the rim, thumbs opposed, wrists straight; elbows bent about 100 degrees.",
+      "legs_feet": "Feet a little wider than the hips, knees bent about 20 degrees, both soles flat.",
+      "balance": "Weight divided across both feet; hands steady the upper body without carrying it."
+    },
+    {
+      "id": "drv_jet_ski",
+      "name": "Jet ski standing crouch",
+      "framing": "full_body",
+      "props": [
+        "jet ski"
+      ],
+      "orientation": "Standing in a shallow crouch over the jet ski.",
+      "torso": "Spine neutral, torso hinged forward about 25 degrees from the hips.",
+      "head": "Head lifted in line with the spine, gaze forward.",
+      "arms_hands": "Both hands grip the jet ski handlebars, fingers curled around each grip, thumbs opposed underneath, wrists straight; elbows bent about 100 degrees.",
+      "legs_feet": "Feet parallel on the jet ski footwells, hip-width apart, knees bent about 40 degrees, heels down.",
+      "balance": "Weight shared through both feet; hands stabilize against motion."
+    },
+    {
+      "id": "drv_go_kart",
+      "name": "Go-kart low",
+      "framing": "full_body",
+      "props": [
+        "go-kart"
+      ],
+      "orientation": "Seated low in the go-kart.",
+      "torso": "Spine neutral against the reclined seat, pelvis firmly supported.",
+      "head": "Head aligned with the spine, gaze ahead.",
+      "arms_hands": "Both hands grasp opposite sides of the go-kart wheel, fingers curled around the rim, thumbs inside, wrists straight; elbows bent about 110 degrees.",
+      "legs_feet": "Both legs reach forward, knees bent about 30 degrees, feet on separate pedals with heels supported.",
+      "balance": "Seat carries most weight; both heels stay braced."
+    },
+    {
+      "id": "drv_arm_out_window",
+      "name": "Passenger arm out the window",
+      "framing": "upper_body",
+      "props": [
+        "car door"
+      ],
+      "orientation": "Seated beside the car door.",
+      "torso": "Spine neutral, torso turned slightly toward the door.",
+      "head": "Head turns toward the open side while remaining level with the spine.",
+      "arms_hands": "Right forearm rests on the car door edge, elbow bent about 100 degrees; right wrist hangs loose and fingers relax open. Left forearm lies across the lap, hand open.",
+      "legs_feet": "",
+      "balance": "Right shoulder drops toward its elbow support; left shoulder stays relaxed."
+    },
+    {
+      "id": "drv_getting_in",
+      "name": "Getting into a car",
+      "framing": "full_body",
+      "props": [
+        "car"
+      ],
+      "orientation": "Half turned, ducking into the car.",
+      "torso": "Spine neutral but hinged forward about 45 degrees at the hips.",
+      "head": "Head tucked in line with the spine to clear the opening.",
+      "arms_hands": "Left hand grips the car door frame, four fingers curled over the edge and thumb braced beneath, wrist straight; right hand rests open on the near thigh.",
+      "legs_feet": "Outside foot planted flat under the hip with knee bent about 30 degrees; inside knee bent about 90 degrees, foot placed on the car floor.",
+      "balance": "Most weight remains on the outside foot; left hand steadies the transfer."
+    },
+    {
+      "id": "drv_mirror_adjust",
+      "name": "Adjusting the rear-view mirror",
+      "framing": "upper_body",
+      "props": [
+        "rear-view mirror"
+      ],
+      "orientation": "Seated facing the rear-view mirror.",
+      "torso": "Spine neutral with a small forward reach from the right shoulder.",
+      "head": "Head level with the spine, gaze at the rear-view mirror.",
+      "arms_hands": "Right thumb and index finger pinch the lower edge of the rear-view mirror, other fingers curled clear, wrist neutral; left hand rests open on the thigh.",
+      "legs_feet": "",
+      "balance": "Shoulders remain level, with no lean from the seat."
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "id": "cycling",
+  "name": "Cycling",
+  "group": "sports",
+  "poses": [
+    {
+      "id": "cyc_hoods",
+      "name": "Road bike on the hoods",
+      "framing": "full_body",
+      "props": [
+        "road bike"
+      ],
+      "orientation": "Seated on a road bike, side-on to the viewer.",
+      "torso": "Spine neutral and long, torso hinged forward from the hips about forty-five degrees.",
+      "head": "Head up, eyes ahead.",
+      "arms_hands": "Hands on the brake hoods, palms on top, thumbs wrapped around the inside, index and middle fingers resting on the brake levers; elbows bent about fifteen degrees.",
+      "legs_feet": "Down-stroke leg near the bottom of the stroke, knee bent about thirty degrees; other knee up at about ninety degrees near the top. Balls of the feet on the pedals.",
+      "balance": "Weight on the saddle and pedals, light on the hands."
+    },
+    {
+      "id": "cyc_drops_tuck",
+      "name": "Drops aero tuck",
+      "framing": "full_body",
+      "props": [
+        "road bike"
+      ],
+      "orientation": "Seated low on a road bike, side-on to the viewer.",
+      "torso": "Spine flexed, back flat and near horizontal, hips rolled forward.",
+      "head": "Crown points forward; face turns ahead in profile; chin slightly lifted; neck follows the near-horizontal back.",
+      "arms_hands": "Hands in the curves of the drops, fingers wrapped, thumbs under, index fingers over the brake levers; elbows bent about ninety degrees and tucked in.",
+      "legs_feet": "Pedaling, front crank forward with that knee bent about ninety degrees close to the top tube; other leg extending toward the bottom of the stroke.",
+      "balance": "Weight forward, shared between saddle nose, pedals, and hands."
+    },
+    {
+      "id": "cyc_climb_standing",
+      "name": "Out-of-saddle climbing",
+      "framing": "full_body",
+      "props": [
+        "road bike"
+      ],
+      "orientation": "Standing out of the saddle on a road bike, side-on to the viewer, bike leaning away from the down-stroke leg.",
+      "torso": "Spine neutral, torso inclined forward about forty degrees, hips over the saddle nose.",
+      "head": "Head up, eyes on the road ahead.",
+      "arms_hands": "Hands on the brake hoods, fingers wrapped, thumbs inside; arms slightly bent, rocking the bars side to side.",
+      "legs_feet": "Down-stroke leg pushing nearly straight, crank forward and dropping; other knee bent about ninety degrees, rising.",
+      "balance": "Weight on the down-stroke pedal."
+    },
+    {
+      "id": "cyc_tt_aero",
+      "name": "Time-trial aero bars",
+      "framing": "full_body",
+      "props": [
+        "time trial bike"
+      ],
+      "orientation": "Seated on a time-trial bike, side-on to the viewer.",
+      "torso": "Spine flexed with a flat back near horizontal, hips rotated forward on the saddle nose.",
+      "head": "Crown points forward along the bike; face turns forward in profile to the viewer; chin slightly lifted; neck extends gently from the near-horizontal back.",
+      "arms_hands": "Forearms resting on the aero pads, upper arms near vertical, elbows bent about ninety degrees; hands forward on the extensions, fingers wrapped, thumbs on top, wrists straight.",
+      "legs_feet": "Pedaling, front knee bent about ninety degrees near the top of the stroke, other leg extending down.",
+      "balance": "Weight forward on the forearms and saddle nose."
+    },
+    {
+      "id": "cyc_track_sprint",
+      "name": "Track sprint",
+      "framing": "full_body",
+      "props": [
+        "track bike"
+      ],
+      "orientation": "Sprinting out of the saddle on a track bike, side-on to the viewer.",
+      "torso": "Spine flexed, torso low and forward over the bars, hips above the saddle nose.",
+      "head": "Crown points forward over the bars; face turns forward in profile to the viewer; chin slightly lifted; neck follows the low forward spine.",
+      "arms_hands": "Hands in the drops, fingers wrapped tight, thumbs under; elbows bent about ninety degrees and out, arms pulling against each pedal stroke.",
+      "legs_feet": "Down-stroke leg driving nearly straight, other knee high at about ninety degrees.",
+      "balance": "Weight over the cranks."
+    },
+    {
+      "id": "cyc_mtb_attack",
+      "name": "Mountain bike attack position",
+      "framing": "full_body",
+      "props": [
+        "mountain bike"
+      ],
+      "orientation": "Standing on a mountain bike, side-on to the viewer, in the attack position.",
+      "torso": "Spine neutral, hinged forward from the hips, chest low over the stem, hips back over the saddle.",
+      "head": "Head up, eyes on the trail ahead.",
+      "arms_hands": "Elbows bent about ninety degrees and flared out; hands wrapped around the grips, thumbs under, index fingers on the brake levers.",
+      "legs_feet": "Pedals level, both knees bent about forty-five degrees, heels dropped below the pedals.",
+      "balance": "Weight on the pedals, centered between the wheels."
+    },
+    {
+      "id": "cyc_mtb_descent",
+      "name": "MTB descent, hips behind the saddle",
+      "framing": "full_body",
+      "props": [
+        "mountain bike"
+      ],
+      "orientation": "Standing on a mountain bike on a steep descent, side-on to the viewer.",
+      "torso": "Spine neutral, torso inclined forward, chest low.",
+      "head": "Head up, eyes on the trail well ahead.",
+      "arms_hands": "Arms extended with elbows slightly bent, hands wrapped around the grips, index fingers on the brake levers.",
+      "legs_feet": "Pedals level, knees bent about sixty degrees, heels dropped, hips pushed back behind the saddle.",
+      "balance": "Weight back over the rear wheel, carried through the pedals."
+    },
+    {
+      "id": "cyc_bmx_bunny_hop",
+      "name": "BMX bunny hop",
+      "framing": "full_body",
+      "props": [
+        "BMX bike"
+      ],
+      "orientation": "Airborne on a BMX bike, side-on to the viewer, both wheels off the ground.",
+      "torso": "Spine flexed, torso low and forward over the bars.",
+      "head": "Crown points forward over the bars; face turns forward in profile to the viewer; chin slightly lifted; neck follows the low forward spine.",
+      "arms_hands": "Elbows bent about ninety degrees, hands wrapped around the grips, thumbs under, pulling the bars up toward the chest.",
+      "legs_feet": "Feet on level pedals, knees tucked up about ninety degrees toward the chest, bike pulled up under the body.",
+      "balance": "Body suspended at the peak, bike level under the feet."
+    },
+    {
+      "id": "cyc_bmx_tabletop",
+      "name": "BMX tabletop",
+      "framing": "full_body",
+      "props": [
+        "BMX bike"
+      ],
+      "orientation": "Airborne on a BMX bike, three-quarter to the viewer, bike laid flat sideways under the body.",
+      "torso": "Spine rotated, hips twisted to lay the bike over, chest staying above it.",
+      "head": "Crown points forward toward the landing; face turns toward the landing, three-quarter to the viewer; chin level; neck follows the rotated torso.",
+      "arms_hands": "Hands wrapped around the grips, bars turned so the bike lies flat; one elbow bent tight to the chest, the other arm extended.",
+      "legs_feet": "Feet on the pedals, knees bent about ninety degrees, inside knee pushing the frame down flat.",
+      "balance": "Body suspended mid-air."
+    },
+    {
+      "id": "cyc_city_upright",
+      "name": "Casual city bike",
+      "framing": "full_body",
+      "props": [
+        "city bike"
+      ],
+      "orientation": "Seated upright on a city bike, side-on to the viewer.",
+      "torso": "Spine neutral, torso near vertical.",
+      "head": "Head level, eyes ahead.",
+      "arms_hands": "Arms slightly bent, hands wrapped around the grips, thumbs under, wrists straight.",
+      "legs_feet": "Pedaling, one leg near the bottom of the stroke with a slight knee bend, other knee bent about ninety degrees, balls of the feet on the pedals.",
+      "balance": "Weight on the saddle."
+    },
+    {
+      "id": "cyc_track_stand",
+      "name": "Track stand balance",
+      "framing": "full_body",
+      "props": [
+        "road bike"
+      ],
+      "orientation": "Standing on still pedals on a road bike, side-on to the viewer, bike stationary.",
+      "torso": "Spine neutral, torso inclined slightly forward.",
+      "head": "Head up, eyes ahead.",
+      "arms_hands": "Hands on the brake hoods, fingers wrapped, thumbs inside; front wheel turned slightly to one side.",
+      "legs_feet": "Pedals level, lead foot forward, knees bent about thirty degrees, thighs off the saddle.",
+      "balance": "Weight balanced over the pedals, small pressure changes on the lead pedal correcting the balance."
+    },
+    {
+      "id": "cyc_walk_bike",
+      "name": "Walking a bike",
+      "framing": "full_body",
+      "props": [
+        "bicycle"
+      ],
+      "orientation": "Walking beside a bicycle, side-on to the viewer.",
+      "torso": "Spine neutral, torso upright, angled slightly toward the bike.",
+      "head": "Head level, eyes ahead.",
+      "arms_hands": "One hand on the handlebar grip, fingers wrapped; other hand resting palm down on the saddle; both elbows slightly bent.",
+      "legs_feet": "Mid-stride, front heel landing, rear foot pushing off on the toes, knees slightly bent.",
+      "balance": "Weight on the front foot, bike rolling alongside."
+    },
+    {
+      "id": "cyc_clip_in",
+      "name": "Clipping in, one foot down",
+      "framing": "full_body",
+      "props": [
+        "road bike"
+      ],
+      "orientation": "Astride a road bike, side-on to the viewer, stopped.",
+      "torso": "Spine neutral, torso upright, straddling the top tube in front of the saddle.",
+      "head": "Head tipped down, eyes on the pedal.",
+      "arms_hands": "Hands on the brake hoods, fingers wrapped, index fingers on the brake levers, elbows slightly bent.",
+      "legs_feet": "Ground leg straight, foot flat on the ground beside the bike; other foot on the raised pedal at about two o'clock, ball of the foot pressing down to clip in, knee bent about eighty degrees.",
+      "balance": "Weight on the ground foot."
+    }
+  ]
+}

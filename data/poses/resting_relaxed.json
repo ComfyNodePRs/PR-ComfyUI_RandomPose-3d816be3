@@ -1,0 +1,129 @@
+{
+  "id": "resting_relaxed",
+  "name": "Resting and relaxed",
+  "poses": [
+    {
+      "id": "asleep_sitting_up",
+      "name": "Asleep sitting up",
+      "framing": "full_body",
+      "props": [
+        "chair"
+      ],
+      "orientation": "Seated in a chair, body facing the viewer.",
+      "torso": "Spine flexed; torso slumped back, shoulders loose.",
+      "head": "Head dropped to one side onto the shoulder, eyes closed, mouth slightly open.",
+      "arms_hands": "Arms limp in the lap, hands open.",
+      "legs_feet": "Legs apart, feet flat on the floor.",
+      "balance": "Weight sunk into the chair."
+    },
+    {
+      "id": "slumped_armchair",
+      "name": "Slumped in an armchair",
+      "framing": "full_body",
+      "props": [
+        "armchair"
+      ],
+      "orientation": "Seated deep in an armchair, body three-quarter turned to the viewer.",
+      "torso": "Spine neutral; torso slid low, lower back off the backrest.",
+      "head": "Head resting against the chair back, gaze up.",
+      "arms_hands": "Forearms along the armrests, hands hanging off the ends.",
+      "legs_feet": "Legs stretched forward, ankles crossed on the floor.",
+      "balance": "Weight sunk into the seat."
+    },
+    {
+      "id": "napping_head_on_desk",
+      "name": "Napping with the head on a desk",
+      "framing": "full_body",
+      "props": [
+        "desk",
+        "chair"
+      ],
+      "orientation": "Seated at a desk, body side-on to the viewer.",
+      "torso": "Spine flexed; torso folded forward over the desk.",
+      "head": "Crown points toward the desk edge; one cheek rests on the folded forearms, face in profile to the viewer, chin tucked and neck following the forward fold, eyes closed.",
+      "arms_hands": "Forearms stacked on the desk as a pillow.",
+      "legs_feet": "Feet flat under the desk, knees bent.",
+      "balance": "Weight on the desk and seat."
+    },
+    {
+      "id": "sit_against_wall_knees_up",
+      "name": "Sitting against a wall, knees up",
+      "framing": "full_body",
+      "props": [
+        "wall"
+      ],
+      "orientation": "Sitting on the ground, back against a wall, body facing the viewer.",
+      "torso": "Spine neutral; back resting flat against the wall.",
+      "head": "Head leaning back against the wall, gaze forward.",
+      "arms_hands": "Forearms resting on top of the knees, hands dangling.",
+      "legs_feet": "Knees bent up, feet flat on the ground hip-width apart.",
+      "balance": "Weight on the sit bones and back."
+    },
+    {
+      "id": "sit_against_tree",
+      "name": "Sitting against a tree trunk",
+      "framing": "full_body",
+      "props": [
+        "tree trunk"
+      ],
+      "orientation": "Sitting on the ground, back against a tree, body three-quarter turned to the viewer.",
+      "torso": "Spine neutral; back resting against the trunk.",
+      "head": "Head tilted back against the bark, eyes closed.",
+      "arms_hands": "One hand resting on the raised knee; the other hand on the ground beside the hip.",
+      "legs_feet": "One knee bent up, the other leg stretched out on the ground.",
+      "balance": "Weight on the sit bones and trunk."
+    },
+    {
+      "id": "lounging_on_steps",
+      "name": "Lounging on steps",
+      "framing": "full_body",
+      "props": [
+        "steps"
+      ],
+      "orientation": "Sitting on a step, body facing the viewer.",
+      "torso": "Spine neutral; torso leaning back.",
+      "head": "Head tilted, gaze at the viewer.",
+      "arms_hands": "Elbows resting on the step behind, forearms flat.",
+      "legs_feet": "Feet on a lower step, knees apart and bent.",
+      "balance": "Weight on the seat and elbows."
+    },
+    {
+      "id": "hammock_lying",
+      "name": "Lying in a hammock",
+      "framing": "full_body",
+      "props": [
+        "hammock"
+      ],
+      "orientation": "Lying in a hammock, body side-on to the viewer.",
+      "torso": "Spine neutral; torso cradled in the curve of the hammock, hips lowest.",
+      "head": "Crown points along the hammock; face turns up in profile to the viewer, eyes closed, chin neutral, neck resting in line with the spine.",
+      "arms_hands": "Hands interlaced behind the head.",
+      "legs_feet": "Legs extended along the hammock, one ankle crossed over the other.",
+      "balance": "Weight suspended in the sling."
+    },
+    {
+      "id": "waking_stretch_yawn",
+      "name": "Waking stretch with a yawn",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Sitting upright, body facing the viewer.",
+      "torso": "Spine extended; torso stretched tall, chest lifted.",
+      "head": "Head tilted back, eyes closed, mouth open in a yawn.",
+      "arms_hands": "Both arms stretched straight overhead, fingers interlaced, palms pressed toward the ceiling.",
+      "legs_feet": "",
+      "balance": "Shoulders raised high into the stretch."
+    },
+    {
+      "id": "beach_sit_arms_around_knees",
+      "name": "Sitting on sand, looking into the distance",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Sitting on the ground, body side-on to the viewer.",
+      "torso": "Spine flexed; torso upright, slightly rounded.",
+      "head": "Head turned away toward the far distance.",
+      "arms_hands": "Arms loosely around the knees, one hand holding the other wrist.",
+      "legs_feet": "Knees bent up, feet flat and slightly apart.",
+      "balance": "Weight on the sit bones."
+    }
+  ]
+}

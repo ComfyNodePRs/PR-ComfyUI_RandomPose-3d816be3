@@ -1,0 +1,234 @@
+{
+  "id": "fishing_hunting",
+  "name": "Fishing and hunting",
+  "group": "sports",
+  "poses": [
+    {
+      "id": "fish_spin_cast",
+      "name": "Spinning-rod overhead cast at release",
+      "framing": "full_body",
+      "props": [
+        "spinning rod"
+      ],
+      "orientation": "Standing, side-on to the viewer, at release.",
+      "torso": "Spine rotating forward, torso upright.",
+      "head": "Head up, eyes on the target ahead.",
+      "arms_hands": "Rod hand on the handle with the reel stem between the middle and ring fingers, thumb on top, arm extended forward at eye level, rod tip at ten o'clock; index finger lifting off the line; other hand on the rod butt, pulling it toward the chest.",
+      "legs_feet": "Feet shoulder-width apart, foot opposite the rod hand forward, knees slightly bent.",
+      "balance": "Weight on the front foot."
+    },
+    {
+      "id": "fish_fly_false_cast",
+      "name": "Fly-fishing false cast",
+      "framing": "full_body",
+      "props": [
+        "fly rod"
+      ],
+      "orientation": "Standing, side-on to the viewer.",
+      "torso": "Spine neutral, torso upright, rod shoulder turned slightly back.",
+      "head": "Head turned over the shoulder, eyes following the line behind.",
+      "arms_hands": "Rod hand gripping the cork, thumb on top pointing up the rod, wrist firm, elbow bent about ninety degrees near shoulder height, rod stopped at one o'clock; line hand low by the hip, fingers pinching the line and pulling it down.",
+      "legs_feet": "Feet hip-width apart, knees slightly bent.",
+      "balance": "Weight even on both feet."
+    },
+    {
+      "id": "fish_reeling",
+      "name": "Reeling in, rod bent upward",
+      "framing": "full_body",
+      "props": [
+        "fishing rod"
+      ],
+      "orientation": "Standing, side-on to the viewer, rod raised.",
+      "torso": "Spine extended, torso leaning back about fifteen degrees.",
+      "head": "Head up, eyes on the line.",
+      "arms_hands": "Rod butt braced against the hip; rod hand wrapped around the handle above the reel, thumb on top, rod angled up about sixty degrees; other hand turning the reel crank, fingers on the knob.",
+      "legs_feet": "Feet shoulder-width apart, front knee bent about thirty degrees, rear leg braced.",
+      "balance": "Weight on the back foot."
+    },
+    {
+      "id": "fish_holding_catch",
+      "name": "Holding up a caught fish",
+      "framing": "upper_body",
+      "props": [
+        "fish"
+      ],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral, torso upright, square to the viewer.",
+      "head": "Head level, smiling, eyes on the viewer.",
+      "arms_hands": "Fish held horizontally at chest height, elbows bent; one hand under the belly, palm up, fingers spread; other hand wrapped around the narrow base of the tail, thumb on top.",
+      "legs_feet": "",
+      "balance": "Shoulders level."
+    },
+    {
+      "id": "fish_netting",
+      "name": "Netting a fish",
+      "framing": "full_body",
+      "props": [
+        "landing net",
+        "fishing rod"
+      ],
+      "orientation": "Leaning forward, side-on to the viewer.",
+      "torso": "Spine flexed forward about forty-five degrees.",
+      "head": "Head down, eyes on the net.",
+      "arms_hands": "Net hand gripping the end of the net handle, arm extended forward and down, net low in front; rod hand raised high to the side, gripping the handle, rod tip back.",
+      "legs_feet": "Front knee bent about sixty degrees, rear leg extended behind, both feet flat.",
+      "balance": "Weight on the front foot."
+    },
+    {
+      "id": "fish_ice_jig",
+      "name": "Ice fishing, seated jigging",
+      "framing": "full_body",
+      "props": [
+        "ice fishing rod",
+        "bucket"
+      ],
+      "orientation": "Seated on an upturned bucket, three-quarter to the viewer.",
+      "torso": "Spine flexed forward, forearms near the thighs.",
+      "head": "Head down, eyes on the rod tip.",
+      "arms_hands": "Short rod held low over the knees in one hand, fingers wrapped around the handle, wrist flicking up to jig; other hand resting on the thigh.",
+      "legs_feet": "Feet flat shoulder-width apart, knees bent about ninety degrees.",
+      "balance": "Weight on the seat."
+    },
+    {
+      "id": "fish_surf_cast",
+      "name": "Surf casting two-handed",
+      "framing": "full_body",
+      "props": [
+        "surf rod"
+      ],
+      "orientation": "Side-on to the viewer, mid forward cast.",
+      "torso": "Spine rotating toward the cast, torso upright.",
+      "head": "Head up, eyes up and out along the cast.",
+      "arms_hands": "Upper hand on the handle above the reel, pushing forward; lower hand at the butt, pulling down toward the chest; both arms swinging overhead, rod about forty-five degrees ahead.",
+      "legs_feet": "Feet wider than shoulder-width, front foot toward the cast; rear knee bent, rear heel lifting.",
+      "balance": "Weight shifting onto the front foot."
+    },
+    {
+      "id": "fish_baiting_hook",
+      "name": "Baiting a hook",
+      "framing": "hands",
+      "props": [
+        "fishing hook",
+        "bait"
+      ],
+      "orientation": "Both hands close-up, palms facing each other.",
+      "torso": "",
+      "head": "",
+      "arms_hands": "One hand pinching the hook shank between the thumb pad and index fingertip, point facing up, other three fingers curled into the palm; other hand holding the bait between thumb and index finger, middle finger behind it, threading it onto the point.",
+      "legs_feet": "",
+      "balance": ""
+    },
+    {
+      "id": "hunt_rifle_standing",
+      "name": "Hunting rifle shouldered, standing",
+      "framing": "full_body",
+      "props": [
+        "rifle"
+      ],
+      "orientation": "Bladed stance, side-on to the viewer, support side toward the target.",
+      "torso": "Spine neutral, torso upright, leaning slightly forward.",
+      "head": "Cheek resting on the stock, eye behind the scope.",
+      "arms_hands": "Stock butt in the pocket of the firing shoulder; support hand under the fore-end, palm up, fingers relaxed; firing hand around the wrist of the stock, thumb over the top, elbow raised near shoulder level; pad of the index finger on the trigger, firing.",
+      "legs_feet": "Feet shoulder-width apart, front foot toward the target, knees soft.",
+      "balance": "Weight slightly forward on the front foot."
+    },
+    {
+      "id": "hunt_seated_rest",
+      "name": "Seated rest shot",
+      "framing": "full_body",
+      "props": [
+        "rifle"
+      ],
+      "orientation": "Seated on the ground, angled about thirty degrees off the target line.",
+      "torso": "Spine flexed forward, torso leaning over the knees.",
+      "head": "Cheek on the stock, eye behind the scope.",
+      "arms_hands": "Elbows resting just in front of the knees; rifle shouldered, support hand under the fore-end, firing hand around the wrist of the stock, pad of the index finger on the trigger, firing.",
+      "legs_feet": "Knees raised and apart, feet flat, heels dug in.",
+      "balance": "Weight on the seat, arms braced on the knees."
+    },
+    {
+      "id": "hunt_prone_pack",
+      "name": "Prone, rifle rested on a pack",
+      "framing": "full_body",
+      "props": [
+        "rifle",
+        "backpack"
+      ],
+      "orientation": "Prone, angled slightly off the target line, side-on to the viewer.",
+      "torso": "Spine neutral, torso flat, chest slightly raised on the elbows.",
+      "head": "Crown points forward; face aims at target in profile, cheek on stock; chin tucked; neck aligns with spine.",
+      "arms_hands": "Fore-end resting on a pack; support hand under the rear of the stock, fist closed; firing hand around the wrist of the stock, pad of the index finger on the trigger, firing; both elbows on the ground.",
+      "legs_feet": "Legs extended behind, about shoulder-width apart, toes turned out, inner edges of the feet on the ground.",
+      "balance": "Weight on the torso and both elbows."
+    },
+    {
+      "id": "hunt_binocular_crouch",
+      "name": "Scanning with binoculars from a crouch",
+      "framing": "full_body",
+      "props": [
+        "binoculars"
+      ],
+      "orientation": "Crouched, three-quarter to the viewer.",
+      "torso": "Spine flexed, torso upright between the knees.",
+      "head": "Head level, eyes at the eyepieces.",
+      "arms_hands": "Both hands holding the binoculars to the eyes, fingers wrapped over the barrels, thumbs underneath, elbows resting on the knees.",
+      "legs_feet": "Knees fully bent, feet shoulder-width apart, heels raised.",
+      "balance": "Weight on the balls of the feet, arms braced on the knees."
+    },
+    {
+      "id": "hunt_port_arms_carry",
+      "name": "Two-handed safe carry (port arms)",
+      "framing": "full_body",
+      "props": [
+        "rifle"
+      ],
+      "orientation": "Walking, facing the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head up, eyes forward.",
+      "arms_hands": "Rifle held diagonally across the chest, muzzle up and toward the support side; support hand around the fore-end at shoulder height; firing hand around the wrist of the stock at waist height, trigger finger straight along the frame outside the guard.",
+      "legs_feet": "Mid-stride: front heel landing, rear foot pushing off.",
+      "balance": "Weight forward."
+    },
+    {
+      "id": "hunt_still_step",
+      "name": "Still-hunting slow step",
+      "framing": "full_body",
+      "props": [
+        "rifle"
+      ],
+      "orientation": "Crouched slightly, side-on to the viewer, moving forward slowly.",
+      "torso": "Spine flexed, torso inclined forward about twenty degrees.",
+      "head": "Head up, eyes scanning ahead.",
+      "arms_hands": "Rifle in a ready carry in front of the body, muzzle up and forward; support hand on the fore-end; firing hand around the wrist of the stock, trigger finger straight along the frame outside the guard.",
+      "legs_feet": "Rear knee bent about thirty degrees; front foot placing heel first, toes still raised.",
+      "balance": "Weight on the rear foot."
+    },
+    {
+      "id": "hunt_bow_kneel",
+      "name": "Bowhunting from a kneel, drawing",
+      "framing": "full_body",
+      "props": [
+        "compound bow",
+        "arrow"
+      ],
+      "orientation": "Kneeling, side-on to the viewer, bow side toward the target.",
+      "torso": "Spine neutral, torso upright, shoulders in line with the target.",
+      "head": "Head turned toward the target, eye aligned with the sight.",
+      "arms_hands": "Bow arm extended toward the target, elbow straight but unlocked, hand pressed into the grip, fingers relaxed; draw hand pulled back to anchor at the jaw corner, elbow high in line with the arrow.",
+      "legs_feet": "Draw-side knee down, shin flat, toes tucked under; other foot flat ahead, knee bent about ninety degrees.",
+      "balance": "Weight on the down knee and front foot."
+    },
+    {
+      "id": "hunt_kneel_examine",
+      "name": "Kneeling over implied game",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Kneeling, three-quarter to the viewer.",
+      "torso": "Spine flexed forward about thirty degrees.",
+      "head": "Head down, eyes on the hands.",
+      "arms_hands": "Near hand resting flat on the implied animal's flank, fingers spread; other hand gripping and lifting an implied antler, fingers wrapped, wrist straight.",
+      "legs_feet": "One knee down, shin flat; other foot flat, knee bent about ninety degrees.",
+      "balance": "Weight forward over the front foot and down knee."
+    }
+  ]
+}

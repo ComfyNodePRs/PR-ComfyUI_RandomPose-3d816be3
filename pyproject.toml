@@ -1,0 +1,16 @@
+[project]
+name = "comfyui_randompose"
+description = "Compose seeded pose prompts from a curated pose and hand gesture library."
+version = "1.1.1"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/bradsec/ComfyUI_RandomPose"
+#  Used by Comfy Registry https://comfyregistry.org
+
+[tool.comfy]
+PublisherId = "bradsec"
+DisplayName = "ComfyUI_RandomPose"
+Icon = ""

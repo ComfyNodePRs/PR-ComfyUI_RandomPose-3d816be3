@@ -1,0 +1,164 @@
+{
+  "id": "music_concert",
+  "name": "Music: concert and stage",
+  "group": "music",
+  "poses": [
+    {
+      "id": "con_monitor_foot",
+      "name": "Power stance, foot on a monitor",
+      "framing": "full_body",
+      "props": [
+        "electric guitar",
+        "stage monitor"
+      ],
+      "orientation": "Standing three-quarter to the viewer, electric guitar across the hips.",
+      "torso": "Spine neutral with a forward hinge from the hips.",
+      "head": "Head tips down with the spine toward the guitar neck.",
+      "arms_hands": "Fretting thumb behind the neck, four fingertips curved onto strings; picking elbow near the ribs, wrist loose, thumb and index together over the strings, other fingers curled.",
+      "legs_feet": "Lead knee bent about ninety degrees, lead foot flat on the stage monitor; rear knee soft, rear foot flat behind.",
+      "balance": "Most weight stays on the rear foot; raised foot stabilizes without pressing the monitor forward."
+    },
+    {
+      "id": "con_guitar_overhead",
+      "name": "Guitar held overhead",
+      "framing": "full_body",
+      "props": [
+        "electric guitar"
+      ],
+      "orientation": "Standing facing the viewer, electric guitar horizontal above the head.",
+      "torso": "Spine neutral, ribs stacked over the pelvis.",
+      "head": "Head balanced above the spine, gaze up toward the guitar.",
+      "arms_hands": "Both elbows bent about twenty degrees; one hand wraps the neck with thumb opposed to four fingers, the other grips the guitar body edge with thumb above and fingers beneath, wrists nearly straight.",
+      "legs_feet": "Feet wider than hips, knees softly bent, both soles flat.",
+      "balance": "Weight shared through both mid-feet beneath the raised guitar."
+    },
+    {
+      "id": "con_knee_slide",
+      "name": "Knee slide with guitar",
+      "framing": "full_body",
+      "props": [
+        "electric guitar"
+      ],
+      "orientation": "Sliding forward on both knees, electric guitar across the hips.",
+      "torso": "Spine neutral with a small backward lean from the hips.",
+      "head": "Head follows the spine, chin level.",
+      "arms_hands": "Fretting thumb behind the neck and four fingertips over the strings; picking elbow bent, wrist loose, thumb and index together over the strings, other fingers curled.",
+      "legs_feet": "Both knees and front shins contact the ground, knees about ninety degrees, feet trailing with toes pointed back.",
+      "balance": "Weight rides on both knees and shins; hips stay above them."
+    },
+    {
+      "id": "con_jump_split",
+      "name": "Rock jump splits",
+      "framing": "full_body",
+      "props": [
+        "electric guitar"
+      ],
+      "orientation": "Airborne three-quarter to the viewer, electric guitar held across the front hips.",
+      "torso": "Spine neutral, pelvis level between the legs.",
+      "head": "Head follows the spine, gaze forward.",
+      "arms_hands": "One hand wraps the guitar neck, thumb opposite four fingers; other arm clamps the guitar body lightly against the torso, palm over its rim and fingers curled around the edge, both elbows bent.",
+      "legs_feet": "Lead leg kicks forward with knee almost straight, rear leg reaches back with knee softly bent, feet pointed in opposite directions.",
+      "balance": "Airborne with no support contact; limbs counterbalance the guitar."
+    },
+    {
+      "id": "con_mic_to_crowd",
+      "name": "Microphone extended forward",
+      "framing": "upper_body",
+      "props": [
+        "microphone"
+      ],
+      "orientation": "Facing three-quarter to the viewer.",
+      "torso": "Spine neutral with a small forward hinge from the hips.",
+      "head": "Head turns with the upper torso toward the extended arm, chin level.",
+      "arms_hands": "One arm reaches forward at shoulder height, elbow nearly straight, hand wrapped around the microphone barrel with thumb opposite four fingers and its head pointing outward; other arm hangs bent near the ribs, hand open.",
+      "legs_feet": "",
+      "balance": "Shoulders level despite the extended arm."
+    },
+    {
+      "id": "con_stage_dive",
+      "name": "Stage dive leap",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Airborne in a shallow forward arc, chest facing down.",
+      "torso": "Spine slightly extended from the hips, pelvis behind the chest.",
+      "head": "Crown points along the forward flight path; face angles forward and down in profile to the viewer, chin neutral, neck aligned with the spine.",
+      "arms_hands": "Both arms reach forward and outward at shoulder height, elbows softly bent, palms down and fingers spread.",
+      "legs_feet": "Both hips extended, knees bent about twenty degrees, feet trailing behind and apart.",
+      "balance": "No support contact; arms and trailing legs counterbalance the forward fall."
+    },
+    {
+      "id": "con_headbang",
+      "name": "Headbanging",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing with the torso folded forward.",
+      "torso": "Spine flexed from the hips and upper back, not twisted.",
+      "head": "Crown points down below the shoulders toward the floor; face angles down in profile to the viewer, chin tucked, neck following the fold.",
+      "arms_hands": "Both arms hang below the shoulders with elbows soft, hands open and fingers loose.",
+      "legs_feet": "Feet wider than hips, knees bent about thirty degrees, soles flat.",
+      "balance": "Weight stays over both mid-feet while the head swings down."
+    },
+    {
+      "id": "con_bow",
+      "name": "Standing bow with arms outward",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing three-quarter to the viewer, bowing from the hips.",
+      "torso": "Spine neutral, torso hinged forward about sixty degrees.",
+      "head": "Crown points forward along the bowed torso; face angles down in three-quarter view to the viewer, chin tucked, neck aligned with the spine.",
+      "arms_hands": "Both arms extend outward about thirty degrees from the body, elbows soft, palms down and fingers straight but relaxed.",
+      "legs_feet": "Feet hip-width apart, knees unlocked, both soles flat.",
+      "balance": "Weight shared over both mid-feet with hips moving slightly back."
+    },
+    {
+      "id": "con_arms_wide_edge",
+      "name": "Arms wide at shoulder height",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing three-quarter to the viewer.",
+      "torso": "Spine neutral with the chest lifted, lower back unarched.",
+      "head": "Head balanced above the spine, chin slightly raised.",
+      "arms_hands": "Both arms spread horizontally at shoulder height, elbows soft, palms forward and fingers open.",
+      "legs_feet": "Feet wider than hips, knees softly bent, both soles flat.",
+      "balance": "Weight shared through both mid-feet."
+    },
+    {
+      "id": "con_crowd_hands_up",
+      "name": "Crowd member, hands in the air",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Back three-quarter to the viewer.",
+      "torso": "Spine neutral with a slight lift through the chest.",
+      "head": "Head balanced above the spine, gaze upward.",
+      "arms_hands": "Both arms reach overhead in a V, elbows nearly straight, palms forward and fingers spread.",
+      "legs_feet": "",
+      "balance": "Shoulders rotate upward with the arms while remaining relaxed."
+    },
+    {
+      "id": "con_crowd_on_shoulders",
+      "name": "Crowd member on shoulders",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Seated high, facing three-quarter to the viewer.",
+      "torso": "Spine neutral, pelvis stacked under the ribs.",
+      "head": "Head balanced above the spine, gaze forward.",
+      "arms_hands": "Both arms rise into a broad V, elbows nearly straight, palms forward and fingers spread.",
+      "legs_feet": "",
+      "balance": "Shoulders level; pelvis remains centered over an implied support below the frame."
+    },
+    {
+      "id": "con_phone_light_raised",
+      "name": "Phone light raised",
+      "framing": "upper_body",
+      "props": [
+        "phone"
+      ],
+      "orientation": "Facing three-quarter to the viewer.",
+      "torso": "Spine neutral with ribs stacked over the pelvis.",
+      "head": "Head balanced over the spine, gaze toward the raised phone.",
+      "arms_hands": "One arm reaches above shoulder height, elbow soft; thumb crosses the front of the phone, index and middle fingers wrap its back, ring and little fingers support below, wrist nearly straight; other arm hangs loose, hand open.",
+      "legs_feet": "",
+      "balance": "Shoulders stay level, raised arm supported without leaning."
+    }
+  ]
+}

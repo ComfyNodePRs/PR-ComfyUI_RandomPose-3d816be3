@@ -1,0 +1,137 @@
+{
+  "id": "cinematic_action",
+  "name": "Cinematic: action",
+  "group": "cinematic",
+  "poses": [
+    {
+      "id": "cin_walk_from_blast",
+      "name": "Walking away from an explosion",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Walking toward the viewer.",
+      "torso": "Spine neutral, upright.",
+      "head": "Head level, eyes forward, not looking back; neck follows the spinal curve.",
+      "arms_hands": "Lead arm swings back with elbow bent about 30 degrees; rear arm swings forward, both hands loose and open.",
+      "legs_feet": "Lead foot lands heel first a stride ahead; rear heel lifts, both knees soft.",
+      "balance": "Weight transfers from rear toes to lead foot; no backward lean."
+    },
+    {
+      "id": "cin_dive_sideways",
+      "name": "Diving sideways mid-air",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Horizontal in the air.",
+      "torso": "Spine extended.",
+      "head": "Crown points forward along the dive; face turns forward in profile to the viewer; chin slightly lifted; neck follows the extended horizontal spine.",
+      "arms_hands": "Lead arm reaches beyond the head, elbow nearly straight and palm open; trailing arm bends across the chest, fingers together.",
+      "legs_feet": "Hips extend, legs trail side by side with knees bent about 20 degrees and toes pointed.",
+      "balance": "Airborne after a lateral push; no contact until landing."
+    },
+    {
+      "id": "cin_slide_under_gap",
+      "name": "Sliding under a closing gap",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Sliding on one hip.",
+      "torso": "Spine extended, leaning back.",
+      "head": "Crown points back above the sliding torso; face turns forward in profile to the viewer; chin tucked; neck follows the leaned-back upper spine.",
+      "arms_hands": "Rear palm presses the floor behind the hip, fingers spread, elbow bent; lead forearm shields the face.",
+      "legs_feet": "Lead leg extends heel first; rear knee folds about 100 degrees with its outer calf sliding on the floor.",
+      "balance": "Weight slides on the outer hip, rear palm, and rear calf."
+    },
+    {
+      "id": "cin_aim_corner",
+      "name": "Two-handed aim around a corner",
+      "framing": "upper_body",
+      "props": [
+        "pistol",
+        "wall corner"
+      ],
+      "orientation": "Leaning past a corner.",
+      "torso": "Spine side-bent.",
+      "head": "Eye over the sights; neck follows the spinal curve.",
+      "arms_hands": "Firing hand wraps the pistol grip with index straight along the frame outside the guard; support fingers wrap the firing hand, thumbs aligned forward, wrists straight, muzzle level.",
+      "legs_feet": "",
+      "balance": "Shoulders square behind the extended arms; inside shoulder stays behind the wall corner."
+    },
+    {
+      "id": "cin_run_at_camera",
+      "name": "Running toward the viewer",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Sprinting toward the viewer.",
+      "torso": "Spine flexed forward.",
+      "head": "Head up; neck follows the spinal curve.",
+      "arms_hands": "Arms pump opposite the legs, elbows near 90 degrees, hands relaxed and clear of the torso.",
+      "legs_feet": "Lead knee drives to hip height; rear leg extends at push-off, rear toes leave the floor.",
+      "balance": "Weight passes over the planted forefoot before the airborne phase."
+    },
+    {
+      "id": "cin_hang_ledge",
+      "name": "Hanging from a ledge one-handed",
+      "framing": "full_body",
+      "props": [
+        "ledge"
+      ],
+      "orientation": "Hanging.",
+      "torso": "Spine neutral.",
+      "head": "Crown points up toward the ledge; face turns up in profile to the viewer; chin slightly lifted; neck continues the hanging spine.",
+      "arms_hands": "Supporting hand hooks four fingers over the ledge, thumb opposing the edge, wrist straight; free arm reaches toward it with fingers spread.",
+      "legs_feet": "Both knees bend about 30 degrees and feet hang clear, slightly apart.",
+      "balance": "The supporting fingers, palm, shoulder, and lat bear the suspended weight."
+    },
+    {
+      "id": "cin_roll_to_cover",
+      "name": "Rolling to cover",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Mid-roll on the shoulder.",
+      "torso": "Spine flexed.",
+      "head": "Crown points toward the rolling shoulder; face turns inward toward the chest, away from the viewer; chin tucked; neck rounds with the upper spine, clear of the floor.",
+      "arms_hands": "Near forearm crosses the chest; far hand cups the back of the head, elbows tucked.",
+      "legs_feet": "Both knees fold toward the chest about 100 degrees; feet stay clear during the roll.",
+      "balance": "Weight rolls over the rounded rear shoulder and upper back, not the neck."
+    },
+    {
+      "id": "cin_back_to_back_ready",
+      "name": "Back to a wall, weapon ready",
+      "framing": "full_body",
+      "props": [
+        "pistol",
+        "wall"
+      ],
+      "orientation": "Back flat to a wall.",
+      "torso": "Spine neutral.",
+      "head": "Head turns toward the open side while neck rotates above the neutral spine.",
+      "arms_hands": "Firing hand wraps the pistol grip, index straight along the frame; support hand cups it, thumbs forward, wrists straight; muzzle angles safely down.",
+      "legs_feet": "Feet stand shoulder-width apart, knees bent about 20 degrees, heels grounded.",
+      "balance": "Both feet carry weight; upper back touches the wall lightly."
+    },
+    {
+      "id": "cin_kick_door",
+      "name": "Kicking a door",
+      "framing": "full_body",
+      "props": [
+        "door"
+      ],
+      "orientation": "On one leg.",
+      "torso": "Spine flexed back.",
+      "head": "Eyes on the door; neck follows the spinal curve.",
+      "arms_hands": "Both elbows bend about 90 degrees; hands open beside the ribs for counterbalance.",
+      "legs_feet": "Supporting foot plants flat with knee bent 25 degrees; kicking knee drives then heel presses the door, ankle flexed.",
+      "balance": "Supporting foot bears weight; torso stays over that foot at contact."
+    },
+    {
+      "id": "cin_leap_between_roofs",
+      "name": "Leaping between rooftops",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Airborne.",
+      "torso": "Spine extended.",
+      "head": "Head forward; neck follows the spinal curve.",
+      "arms_hands": "Both arms swing forward at shoulder height, elbows soft, hands open.",
+      "legs_feet": "Lead hip flexes about 60 degrees and knee bends 30; rear leg trails with knee bent 45 and toes pointed.",
+      "balance": "Airborne from the rear-foot push, pelvis level until the lead-foot landing."
+    }
+  ]
+}

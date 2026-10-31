@@ -1,0 +1,118 @@
+{
+  "id": "held_everyday_objects",
+  "name": "Held everyday objects",
+  "poses": [
+    {
+      "id": "ho_phone_ear",
+      "name": "Phone to the ear",
+      "framing": "upper_body",
+      "props": [
+        "phone"
+      ],
+      "orientation": "Three-quarter to the viewer.",
+      "torso": "Spine neutral and upright, shoulders relaxed.",
+      "head": "Head tilts slightly right while neck follows the spine, gaze ahead.",
+      "arms_hands": "Right hand holds the phone vertically against right ear, fingers wrapping its far edge, thumb on near edge, wrist neutral; left arm hangs with open hand below frame.",
+      "legs_feet": "",
+      "balance": "Shoulders remain level beneath the tilted head."
+    },
+    {
+      "id": "ho_coffee",
+      "name": "Coffee cup",
+      "framing": "upper_body",
+      "props": [
+        "coffee cup"
+      ],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral and upright.",
+      "head": "Head stacked over spine, gaze toward the cup.",
+      "arms_hands": "Right index finger curls through the coffee cup handle, thumb rests above it and middle finger supports below; wrist neutral, cup upright at chest height. Left hand cups its base with fingers curved.",
+      "legs_feet": "",
+      "balance": "Shoulders relaxed and level."
+    },
+    {
+      "id": "ho_book_standing",
+      "name": "Reading a book standing",
+      "framing": "upper_body",
+      "props": [
+        "book"
+      ],
+      "orientation": "Facing the viewer, shoulders square.",
+      "torso": "Spine neutral with a small forward neck-free hip hinge.",
+      "head": "Head inclines from the neck in line with the upper spine, eyes toward the pages.",
+      "arms_hands": "Left palm supports the open book's left cover, fingers spread under it; right thumb supports the right cover, fingers spread beneath its edge, wrists neutral and elbows bent about ninety degrees.",
+      "legs_feet": "",
+      "balance": "Shoulders level; elbows stay close to the ribs."
+    },
+    {
+      "id": "ho_umbrella",
+      "name": "Holding an umbrella",
+      "framing": "full_body",
+      "props": [
+        "umbrella"
+      ],
+      "orientation": "Standing three-quarter to the viewer.",
+      "torso": "Spine neutral and upright.",
+      "head": "Head follows spine, gaze ahead.",
+      "arms_hands": "Right hand wraps the umbrella handle with all fingers and opposed thumb, wrist neutral; shaft rises vertically beside the right shoulder above the head. Left arm hangs loose with open fingers.",
+      "legs_feet": "Feet shoulder-width apart, knees soft, both soles flat.",
+      "balance": "Weight even through both feet."
+    },
+    {
+      "id": "ho_shopping_bags",
+      "name": "Carrying shopping bags",
+      "framing": "full_body",
+      "props": [
+        "shopping bags"
+      ],
+      "orientation": "Walking three-quarter to the viewer.",
+      "torso": "Spine neutral and upright, shoulders level despite the load.",
+      "head": "Head follows spine, gaze ahead.",
+      "arms_hands": "Each hand curls four fingers through shopping bag handles, thumbs closing over the index fingers, wrists straight; arms hang beside the hips with elbows nearly straight.",
+      "legs_feet": "Left foot plants ahead with knee about twenty degrees bent; right foot trails on its ball.",
+      "balance": "Weight bears mainly on left foot during the stride."
+    },
+    {
+      "id": "ho_suitcase",
+      "name": "Rolling a suitcase",
+      "framing": "full_body",
+      "props": [
+        "suitcase"
+      ],
+      "orientation": "Walking away three-quarter to the viewer.",
+      "torso": "Spine neutral, right shoulder slightly back without twisting the waist.",
+      "head": "Head aligned with spine, gaze ahead.",
+      "arms_hands": "Right fingers wrap the suitcase pull handle with thumb opposed, wrist neutral; handle trails behind right hip at a shallow angle. Left arm swings forward with open hand.",
+      "legs_feet": "Left foot plants ahead, knee soft; right foot trails on its ball.",
+      "balance": "Weight bears on left foot; suitcase rolls behind without supporting the body."
+    },
+    {
+      "id": "ho_bouquet",
+      "name": "Holding a bouquet",
+      "framing": "upper_body",
+      "props": [
+        "bouquet"
+      ],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral and upright, elbows tucked.",
+      "head": "Head tilts lightly while neck follows the spine, gaze toward the bouquet.",
+      "arms_hands": "Right hand wraps the bouquet stems at the navel, fingers closed and thumb opposed; left hand cups around right fingers, wrists straight, stems slant down slightly left.",
+      "legs_feet": "",
+      "balance": "Shoulders level and relaxed."
+    },
+    {
+      "id": "ho_balloon",
+      "name": "Holding a balloon",
+      "framing": "full_body",
+      "props": [
+        "balloon"
+      ],
+      "orientation": "Standing three-quarter to the viewer.",
+      "torso": "Spine neutral and upright.",
+      "head": "Head tilts up slightly with upper spine, gaze along the string.",
+      "arms_hands": "Right thumb and index finger pinch the balloon string at shoulder height, other fingers loosely curled, wrist neutral; string rises vertically. Left arm hangs with open hand.",
+      "legs_feet": "Feet shoulder-width, knees soft, both soles flat.",
+      "balance": "Weight even through both feet."
+    }
+  ]
+}

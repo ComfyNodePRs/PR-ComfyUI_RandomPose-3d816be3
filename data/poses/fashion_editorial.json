@@ -1,0 +1,204 @@
+{
+  "id": "fashion_editorial",
+  "name": "Fashion and editorial model",
+  "poses": [
+    {
+      "id": "fash_contrapposto",
+      "name": "Contrapposto stance",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, body three-quarter to the viewer.",
+      "torso": "Spine side-bent gently into an S-curve, hip of the weighted leg raised, opposite shoulder lowered.",
+      "head": "Head tilted slightly toward the raised hip, gaze at the viewer.",
+      "arms_hands": "Arm on the weighted side hanging relaxed; other hand resting lightly on the front of the thigh.",
+      "legs_feet": "Weighted leg straight; other knee bent and relaxed forward, that foot on the ball.",
+      "balance": "Weight almost fully on the straight leg."
+    },
+    {
+      "id": "fash_hand_on_hip_power",
+      "name": "Hand-on-hip power stance",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, body square to the viewer.",
+      "torso": "Spine neutral, chest open, shoulders back.",
+      "head": "Chin slightly raised, gaze direct.",
+      "arms_hands": "One hand on the hip, fingers forward, elbow pointing out; other arm straight at the side.",
+      "legs_feet": "Feet shoulder-width apart, both knees straight.",
+      "balance": "Weight even, grounded."
+    },
+    {
+      "id": "fash_back_turned_glance",
+      "name": "Back turned, glance over the shoulder",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing with the back to the viewer.",
+      "torso": "Spine rotated, upper torso twisting toward the viewer.",
+      "head": "Head turned over the near shoulder, chin close to it, eyes on the viewer.",
+      "arms_hands": "Near arm relaxed at the side; far hand resting on the far hip.",
+      "legs_feet": "Feet hip-width apart, one knee relaxed.",
+      "balance": "Weight on the straight leg."
+    },
+    {
+      "id": "fash_runway_walk",
+      "name": "Runway walk toward the viewer",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Walking straight toward the viewer.",
+      "torso": "Spine neutral, shoulders back, hips swinging.",
+      "head": "Head level, chin slightly down, gaze straight ahead.",
+      "arms_hands": "Arms swinging close to the body with a small range, hands relaxed.",
+      "legs_feet": "Each foot placed directly in front of the other on one line; front heel landing, rear heel lifting.",
+      "balance": "Weight shifting onto the front foot."
+    },
+    {
+      "id": "fash_angular_elbows",
+      "name": "Angular editorial, elbows out",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Standing, body square to the viewer.",
+      "torso": "Spine side-bent slightly, one shoulder raised.",
+      "head": "Head tilted, chin angled down, gaze direct.",
+      "arms_hands": "Both hands behind the head, elbows bent sharply and pointing out to the sides.",
+      "legs_feet": "",
+      "balance": "Shoulders uneven."
+    },
+    {
+      "id": "fash_crossed_leg_lean",
+      "name": "Standing lean, legs crossed",
+      "framing": "full_body",
+      "props": [
+        "wall"
+      ],
+      "orientation": "Leaning one shoulder against a wall, body three-quarter to the viewer.",
+      "torso": "Spine side-bent toward the wall.",
+      "head": "Head resting near the wall, gaze at the viewer.",
+      "arms_hands": "Arms folded loosely across the waist.",
+      "legs_feet": "Outer leg crossed in front of the inner leg at the ankles, toes of the crossed foot touching the floor.",
+      "balance": "Weight on the inner leg and the wall."
+    },
+    {
+      "id": "fash_squat_crouch",
+      "name": "Editorial crouch on the heels",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Squatting low, body facing the viewer.",
+      "torso": "Spine flexed slightly, torso upright between the knees.",
+      "head": "Chin resting on stacked forearms, gaze at the viewer.",
+      "arms_hands": "Forearms crossed on top of the knees.",
+      "legs_feet": "Feet apart on the balls, heels raised, knees fully bent and wide.",
+      "balance": "Weight balanced on the balls of the feet."
+    },
+    {
+      "id": "fash_hand_collarbone",
+      "name": "Hand on the collarbone",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Standing, body three-quarter to the viewer.",
+      "torso": "Spine neutral, chest open.",
+      "head": "Head turned toward the viewer, chin slightly lowered.",
+      "arms_hands": "One hand resting flat on the collarbone, fingers together; other arm relaxed at the side.",
+      "legs_feet": "",
+      "balance": "Shoulders relaxed."
+    },
+    {
+      "id": "fash_chin_down_gaze_up",
+      "name": "Chin down, gaze up",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Standing, body square to the viewer.",
+      "torso": "Spine neutral, shoulders relaxed.",
+      "head": "Chin dropped toward the chest, eyes looking up at the viewer from under the brow.",
+      "arms_hands": "Arms relaxed at the sides.",
+      "legs_feet": "",
+      "balance": "Shoulders level."
+    },
+    {
+      "id": "fash_wall_foot_up",
+      "name": "Leaning on a wall, one foot up",
+      "framing": "full_body",
+      "props": [
+        "wall"
+      ],
+      "orientation": "Back against a wall, body facing the viewer.",
+      "torso": "Spine neutral, shoulders and buttocks on the wall.",
+      "head": "Head turned slightly, gaze at the viewer.",
+      "arms_hands": "Hands flat against the wall behind the hips.",
+      "legs_feet": "One leg straight; other knee bent with the sole flat against the wall.",
+      "balance": "Weight on the straight leg and the wall."
+    },
+    {
+      "id": "fash_floor_knees_up_draped",
+      "name": "Seated on the floor, knees up, one arm draped",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Sitting on the floor, body three-quarter to the viewer.",
+      "torso": "Spine flexed slightly, torso leaning back.",
+      "head": "Head tilted, gaze at the viewer.",
+      "arms_hands": "One forearm draped over the raised knees, hand hanging; other hand on the floor behind.",
+      "legs_feet": "Knees bent up, feet flat and together.",
+      "balance": "Weight on the seat and rear hand."
+    },
+    {
+      "id": "fash_dynamic_jump",
+      "name": "Editorial jump",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Airborne, body facing the viewer.",
+      "torso": "Spine extended, chest open.",
+      "head": "Head turned to one side, gaze sideways.",
+      "arms_hands": "One arm flung up, other arm swept down and back.",
+      "legs_feet": "One knee bent up in front, other leg straight below, feet off the ground.",
+      "balance": "Body suspended mid-air."
+    },
+    {
+      "id": "fash_high_stool_cross",
+      "name": "High stool, legs crossed",
+      "framing": "full_body",
+      "props": [
+        "stool"
+      ],
+      "orientation": "Perched on a high stool, body three-quarter to the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head turned to the viewer.",
+      "arms_hands": "Hands resting on the top knee, one over the other.",
+      "legs_feet": "Legs crossed at the knee, both feet angled down to one side.",
+      "balance": "Weight on the seat."
+    },
+    {
+      "id": "fash_profile_s_curve",
+      "name": "Side profile S-curve",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing in profile to the viewer.",
+      "torso": "Spine extended gently, chest forward, hips pushed back.",
+      "head": "Head in profile, chin lifted.",
+      "arms_hands": "Arms hanging relaxed behind the line of the body.",
+      "legs_feet": "Front knee bent slightly forward, rear leg straight.",
+      "balance": "Weight on the rear leg."
+    },
+    {
+      "id": "fash_masc_hands_clasped_forward_lean",
+      "name": "Masculine editorial forward lean, hands clasped",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Seated, body square to the viewer.",
+      "torso": "Spine flexed slightly, torso leaning forward.",
+      "head": "Head level, gaze direct.",
+      "arms_hands": "Elbows on the knees, hands loosely clasped in front of the body.",
+      "legs_feet": "",
+      "balance": "Weight forward."
+    },
+    {
+      "id": "fash_masc_wide_stance_arms_folded",
+      "name": "Masculine wide stance, arms folded",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, body square to the viewer.",
+      "torso": "Spine neutral, shoulders squared.",
+      "head": "Chin level, gaze direct.",
+      "arms_hands": "Arms folded across the chest, hands under the opposite upper arms.",
+      "legs_feet": "Feet wider than the shoulders, toes slightly out.",
+      "balance": "Weight even and grounded."
+    }
+  ]
+}

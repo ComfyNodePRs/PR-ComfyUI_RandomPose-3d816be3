@@ -1,0 +1,119 @@
+{
+  "id": "snowboarding",
+  "name": "Snowboarding",
+  "group": "sports",
+  "poses": [
+    {
+      "id": "snow_heelside",
+      "name": "Heelside carve",
+      "framing": "full_body",
+      "props": [
+        "snowboard"
+      ],
+      "orientation": "Carving on the heel edge, chest facing downhill toward the viewer, board across the slope.",
+      "torso": "Spine flexed slightly, hips dropped low as if sitting back.",
+      "head": "Head turned over the lead shoulder, eyes in the direction of travel.",
+      "arms_hands": "Lead arm extended toward the board's nose at hip height, rear arm low and slightly back, hands open and relaxed.",
+      "legs_feet": "Feet across the board at shoulder width, both knees bent about sixty degrees, ankles flexed, toes lifted so the heel edge bites.",
+      "balance": "Weight on the heels, slightly more on the lead foot."
+    },
+    {
+      "id": "snow_toeside",
+      "name": "Toeside carve",
+      "framing": "full_body",
+      "props": [
+        "snowboard"
+      ],
+      "orientation": "Carving on the toe edge, chest facing up the slope, back to the downhill side.",
+      "torso": "Spine flexed slightly, torso inclined toward the slope.",
+      "head": "Head turned over the lead shoulder, eyes toward the turn exit.",
+      "arms_hands": "Lead hand low and forward, fingertips trailing near the snow; rear arm bent, hand at hip height.",
+      "legs_feet": "Feet across the board at shoulder width, knees bent about seventy degrees and driven toward the slope, heels lifted slightly so the toe edge bites.",
+      "balance": "Weight on the balls of the feet over the toe edge."
+    },
+    {
+      "id": "snow_indy",
+      "name": "Indy grab",
+      "framing": "full_body",
+      "props": [
+        "snowboard"
+      ],
+      "orientation": "Airborne off a jump, side-on to the viewer.",
+      "torso": "Spine flexed, torso compact over the board.",
+      "head": "Head turned over the lead shoulder toward the landing.",
+      "arms_hands": "Rear hand reaching down between the feet, fingers curled under the toe edge, thumb on top of the board; lead arm extended forward at shoulder height, hand open.",
+      "legs_feet": "Both knees tucked up toward the chest about ninety degrees, board level under the feet.",
+      "balance": "Body suspended at the peak."
+    },
+    {
+      "id": "snow_butter",
+      "name": "Buttering press",
+      "framing": "full_body",
+      "props": [
+        "snowboard"
+      ],
+      "orientation": "Pressing the board's nose, side-on to the viewer.",
+      "torso": "Spine flexed slightly, torso shifted over the lead foot.",
+      "head": "Head over the lead shoulder, eyes on the nose.",
+      "arms_hands": "Arms out from the sides at hip height, elbows soft, hands open.",
+      "legs_feet": "Lead knee bent about seventy degrees over the nose, rear leg nearly straight, lifting the tail off the snow, board flexed.",
+      "balance": "Weight on the lead foot, tail lifted clear."
+    },
+    {
+      "id": "snow_switch",
+      "name": "Riding switch",
+      "framing": "full_body",
+      "props": [
+        "snowboard"
+      ],
+      "orientation": "Riding with the usual rear foot leading, side-on to the viewer.",
+      "torso": "Spine neutral, torso upright, shoulders in line with the board.",
+      "head": "Head turned over the usual rear shoulder, now leading, eyes in the direction of travel.",
+      "arms_hands": "Arms relaxed and slightly out from the sides at hip height, elbows soft, hands open.",
+      "legs_feet": "Feet across the board at shoulder width, both knees bent about thirty degrees.",
+      "balance": "Weight centered between both feet."
+    },
+    {
+      "id": "snow_sit_rest",
+      "name": "Sitting on the slope, board strapped",
+      "framing": "full_body",
+      "props": [
+        "snowboard"
+      ],
+      "orientation": "Seated on the snow, facing the viewer, board across the slope below.",
+      "torso": "Spine flexed, torso leaning forward.",
+      "head": "Head up, eyes on the slope ahead.",
+      "arms_hands": "Forearms resting across the tops of the knees, hands hanging loose and open.",
+      "legs_feet": "Both feet in the bindings, knees bent about ninety degrees and apart, board resting on its heel edge.",
+      "balance": "Weight on the buttocks and the board's heel edge."
+    },
+    {
+      "id": "snow_ollie",
+      "name": "Snowboard ollie",
+      "framing": "full_body",
+      "props": [
+        "snowboard"
+      ],
+      "orientation": "Airborne after an ollie, side-on to the viewer.",
+      "torso": "Spine flexed slightly, torso centered over the board.",
+      "head": "Head over the lead shoulder, eyes on the landing.",
+      "arms_hands": "Arms out from the sides at chest height, elbows soft, hands open for balance.",
+      "legs_feet": "Both knees tucked up about ninety degrees, board level under the feet.",
+      "balance": "Body suspended at the peak."
+    },
+    {
+      "id": "snow_strapping_in",
+      "name": "Strapping in, seated",
+      "framing": "full_body",
+      "props": [
+        "snowboard"
+      ],
+      "orientation": "Seated on the snow, side-on to the viewer, board across the slope.",
+      "torso": "Spine flexed, torso leaning forward over the knees.",
+      "head": "Head down, eyes on the hands.",
+      "arms_hands": "Both hands at the rear binding, fingers wrapped around the ratchet, thumbs pressing down to tighten it.",
+      "legs_feet": "Knees bent about ninety degrees, lead foot already in its binding, rear foot set in the rear binding, board on its heel edge.",
+      "balance": "Weight on the buttocks."
+    }
+  ]
+}

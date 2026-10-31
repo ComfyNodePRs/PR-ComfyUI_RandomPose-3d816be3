@@ -1,0 +1,185 @@
+{
+  "id": "basketball",
+  "name": "Basketball",
+  "group": "sports",
+  "poses": [
+    {
+      "id": "bb_triple_threat",
+      "name": "Triple-threat stance",
+      "framing": "full_body",
+      "props": [
+        "basketball"
+      ],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine flexed slightly, torso forward.",
+      "head": "Head up, eyes forward.",
+      "arms_hands": "Ball held at the hip on the shooting side, shooting hand behind the ball, guide hand on the side.",
+      "legs_feet": "Feet shoulder-width apart, knees bent about forty-five degrees.",
+      "balance": "Weight on the balls of the feet."
+    },
+    {
+      "id": "bb_jump_shot_set",
+      "name": "Jump shot set point",
+      "framing": "full_body",
+      "props": [
+        "basketball"
+      ],
+      "orientation": "Airborne, three-quarter to the viewer.",
+      "torso": "Spine neutral, torso vertical.",
+      "head": "Head up, eyes on the rim.",
+      "arms_hands": "Ball above the forehead on the shooting hand, elbow under the ball at ninety degrees, wrist cocked back; guide hand on the side of the ball.",
+      "legs_feet": "Legs straight, toes pointed down.",
+      "balance": "Body rising."
+    },
+    {
+      "id": "bb_jump_shot_release",
+      "name": "Jump shot release, follow-through",
+      "framing": "full_body",
+      "props": [
+        "basketball"
+      ],
+      "orientation": "Airborne, three-quarter to the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head up, eyes on the rim.",
+      "arms_hands": "Shooting arm fully extended up, wrist flexed down in a goose neck, fingers pointing at the floor; guide hand open and off to the side.",
+      "legs_feet": "Legs straight, toes pointed.",
+      "balance": "Body at the peak."
+    },
+    {
+      "id": "bb_free_throw",
+      "name": "Free throw",
+      "framing": "full_body",
+      "props": [
+        "basketball"
+      ],
+      "orientation": "Standing three-quarter to the viewer, facing forward.",
+      "torso": "Spine neutral.",
+      "head": "Eyes raised toward the target.",
+      "arms_hands": "Ball at the set point above the forehead, shooting elbow under the ball.",
+      "legs_feet": "Feet shoulder-width apart, shooting-side foot slightly forward, knees bent.",
+      "balance": "Weight on the balls of the feet."
+    },
+    {
+      "id": "bb_crossover",
+      "name": "Crossover dribble, low",
+      "framing": "full_body",
+      "props": [
+        "basketball"
+      ],
+      "orientation": "Low crouch, facing the viewer.",
+      "torso": "Spine flexed, torso low.",
+      "head": "Head up, eyes forward.",
+      "arms_hands": "Ball bouncing low across the front of the body from one hand to the other; receiving hand open low.",
+      "legs_feet": "Feet wide, knees deeply bent.",
+      "balance": "Weight shifting sideways."
+    },
+    {
+      "id": "bb_layup",
+      "name": "Layup takeoff",
+      "framing": "full_body",
+      "props": [
+        "basketball"
+      ],
+      "orientation": "Airborne, side-on to the viewer.",
+      "torso": "Spine extended, body stretched up.",
+      "head": "Eyes on the backboard.",
+      "arms_hands": "Shooting arm extended up with the ball on the fingertips.",
+      "legs_feet": "Knee on the shooting-hand side driven up to hip height; takeoff leg extended below.",
+      "balance": "Body rising off one foot."
+    },
+    {
+      "id": "bb_dunk_one_hand",
+      "name": "One-handed dunk",
+      "framing": "full_body",
+      "props": [
+        "basketball"
+      ],
+      "orientation": "Airborne at the rim, three-quarter to the viewer.",
+      "torso": "Spine extended.",
+      "head": "Head up, eyes on the rim.",
+      "arms_hands": "Dunking arm fully extended up, hand over the rim pushing the ball down; other arm down for balance.",
+      "legs_feet": "Knees bent, legs trailing.",
+      "balance": "Body at the peak."
+    },
+    {
+      "id": "bb_dunk_two_hand",
+      "name": "Two-handed dunk",
+      "framing": "full_body",
+      "props": [
+        "basketball"
+      ],
+      "orientation": "Airborne at the rim, facing the viewer.",
+      "torso": "Spine extended.",
+      "head": "Head up.",
+      "arms_hands": "Both arms extended overhead, hands gripping the ball over the rim.",
+      "legs_feet": "Knees bent, feet together.",
+      "balance": "Body at the peak."
+    },
+    {
+      "id": "bb_chest_pass",
+      "name": "Chest pass",
+      "framing": "full_body",
+      "props": [
+        "basketball"
+      ],
+      "orientation": "Stepping forward, side-on to the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Eyes on the target.",
+      "arms_hands": "Arms fully extended forward at chest height, thumbs rotated down, palms facing out after release.",
+      "legs_feet": "Front foot stepping forward, knees bent.",
+      "balance": "Weight onto the front foot."
+    },
+    {
+      "id": "bb_rebound",
+      "name": "Rebound jump",
+      "framing": "full_body",
+      "props": [
+        "basketball"
+      ],
+      "orientation": "Airborne, facing the viewer.",
+      "torso": "Spine extended.",
+      "head": "Head up, eyes on the ball.",
+      "arms_hands": "Both arms extended overhead, hands gripping the ball.",
+      "legs_feet": "Legs straight, feet apart.",
+      "balance": "Body at the peak."
+    },
+    {
+      "id": "bb_defensive_stance",
+      "name": "Defensive stance",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Low crouch, facing the viewer.",
+      "torso": "Spine flexed slightly, back flat.",
+      "head": "Head up, eyes forward.",
+      "arms_hands": "Arms out to the sides, one hand high and one low, palms forward.",
+      "legs_feet": "Feet wider than shoulders, knees bent about ninety degrees.",
+      "balance": "Weight on the balls of the feet."
+    },
+    {
+      "id": "bb_box_out",
+      "name": "Boxing out",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Back toward an implied opponent, facing the viewer.",
+      "torso": "Spine flexed slightly, buttocks pushed back.",
+      "head": "Head turned up.",
+      "arms_hands": "Arms raised out wide, elbows bent ninety degrees, hands up.",
+      "legs_feet": "Feet wide, knees bent.",
+      "balance": "Weight low, braced back."
+    },
+    {
+      "id": "bb_finger_spin",
+      "name": "Spinning the ball on a finger",
+      "framing": "upper_body",
+      "props": [
+        "basketball"
+      ],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head tilted up, eyes on the ball.",
+      "arms_hands": "One index finger pointing straight up with the ball balanced on the tip; other hand open beside it ready to slap the spin.",
+      "legs_feet": "",
+      "balance": "Shoulders level."
+    }
+  ]
+}

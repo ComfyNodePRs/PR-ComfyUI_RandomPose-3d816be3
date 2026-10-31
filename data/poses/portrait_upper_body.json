@@ -1,0 +1,128 @@
+{
+  "id": "portrait_upper_body",
+  "name": "Portrait and upper body",
+  "poses": [
+    {
+      "id": "portrait_direct_gaze",
+      "name": "Direct gaze, square on",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Head and shoulders square to the viewer.",
+      "torso": "Spine neutral, shoulders level and relaxed.",
+      "head": "Head level, eyes on the viewer, soft closed-mouth smile.",
+      "arms_hands": "Arms relaxed at the sides out of the frame.",
+      "legs_feet": "",
+      "balance": "Shoulders even."
+    },
+    {
+      "id": "portrait_three_quarter_hand_face",
+      "name": "Three-quarter turn, hand on the face",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Torso three-quarter to the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head turned toward the viewer, cheek resting lightly on the fingers.",
+      "arms_hands": "One elbow bent and raised, fingertips touching the jaw; other arm relaxed below the frame.",
+      "legs_feet": "",
+      "balance": "Shoulders relaxed."
+    },
+    {
+      "id": "portrait_over_shoulder",
+      "name": "Over-the-shoulder portrait",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Back three-quarter to the viewer.",
+      "torso": "Spine rotated, near shoulder in the foreground.",
+      "head": "Head turned over the near shoulder, eyes on the viewer.",
+      "arms_hands": "Arms relaxed below the frame.",
+      "legs_feet": "",
+      "balance": "Near shoulder lowered."
+    },
+    {
+      "id": "portrait_chin_on_fist",
+      "name": "Chin resting on a fist",
+      "framing": "upper_body",
+      "props": [
+        "table"
+      ],
+      "orientation": "Seated at a table, body facing the viewer.",
+      "torso": "Spine flexed slightly, torso leaning forward.",
+      "head": "Chin resting on a loose fist, gaze at the viewer.",
+      "arms_hands": "One elbow on the table, fist under the chin; other forearm flat on the table.",
+      "legs_feet": "",
+      "balance": "Shoulders tilt toward the supported elbow."
+    },
+    {
+      "id": "portrait_arms_crossed",
+      "name": "Arms crossed portrait",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Torso square to the viewer.",
+      "torso": "Spine neutral, shoulders back.",
+      "head": "Head tilted slightly, eyes on the viewer.",
+      "arms_hands": "Arms crossed over the chest, hands tucked under the upper arms.",
+      "legs_feet": "",
+      "balance": "Shoulders level."
+    },
+    {
+      "id": "portrait_profile",
+      "name": "Profile portrait",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Head and shoulders in full profile.",
+      "torso": "Spine neutral.",
+      "head": "Head level in profile, eyes forward.",
+      "arms_hands": "Arms relaxed below the frame.",
+      "legs_feet": "",
+      "balance": "Shoulders level."
+    },
+    {
+      "id": "portrait_looking_up_away",
+      "name": "Looking up and away",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Torso three-quarter to the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Chin raised, head turned away, eyes looking up toward a distant point.",
+      "arms_hands": "Arms relaxed below the frame.",
+      "legs_feet": "",
+      "balance": "Shoulders relaxed."
+    },
+    {
+      "id": "portrait_hands_under_chin",
+      "name": "Hands clasped under the chin",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Torso square to the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Chin resting on the backs of the clasped hands, eyes on the viewer.",
+      "arms_hands": "Fingers interlaced, elbows close together below.",
+      "legs_feet": "",
+      "balance": "Shoulders relaxed."
+    },
+    {
+      "id": "portrait_eyes_lowered",
+      "name": "Eyes lowered",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Torso three-quarter to the viewer.",
+      "torso": "Spine neutral, shoulders soft.",
+      "head": "Head tilted forward, eyelids lowered, gaze down.",
+      "arms_hands": "Arms relaxed below the frame.",
+      "legs_feet": "",
+      "balance": "Shoulders relaxed."
+    },
+    {
+      "id": "portrait_head_tilt_hand_in_hair",
+      "name": "Head tilt, hand in hair",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Torso three-quarter to the viewer.",
+      "torso": "Spine side-bent slightly.",
+      "head": "Head tilted toward the raised hand, eyes on the viewer.",
+      "arms_hands": "One hand raised, fingers resting in the hair at the side of the head; other arm relaxed.",
+      "legs_feet": "",
+      "balance": "Raised shoulder lifted."
+    }
+  ]
+}

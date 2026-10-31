@@ -1,0 +1,175 @@
+{
+  "id": "motorcycle",
+  "name": "Motorcycle riding",
+  "group": "sports",
+  "poses": [
+    {
+      "id": "moto_cruiser",
+      "name": "Cruiser seat",
+      "framing": "full_body",
+      "props": [
+        "cruiser motorcycle"
+      ],
+      "orientation": "Seated on a cruiser motorcycle, side-on to the viewer.",
+      "torso": "Spine neutral, torso upright to slightly reclined.",
+      "head": "Head level, eyes ahead.",
+      "arms_hands": "Arms reaching forward and slightly up to wide handlebars, elbows slightly bent; hands wrapped around both grips, thumbs under, wrists straight.",
+      "legs_feet": "Legs extended forward, knees bent about forty-five degrees, balls of the feet on the forward pegs.",
+      "balance": "Weight on the seat."
+    },
+    {
+      "id": "moto_sport_tuck",
+      "name": "Sport bike tuck",
+      "framing": "full_body",
+      "props": [
+        "sport motorcycle"
+      ],
+      "orientation": "Tucked on a sport motorcycle, side-on to the viewer.",
+      "torso": "Spine flexed, chest low over the tank.",
+      "head": "Chin low over the tank, eyes up and ahead.",
+      "arms_hands": "Elbows bent and tucked in toward the knees, forearms near horizontal, hands wrapped around the grips, fingers relaxed.",
+      "legs_feet": "Balls of the feet on the rear-set pegs, knees bent about ninety degrees and squeezing the tank.",
+      "balance": "Weight forward, held through the knees on the tank."
+    },
+    {
+      "id": "moto_knee_down",
+      "name": "Cornering knee-down",
+      "framing": "full_body",
+      "props": [
+        "sport motorcycle"
+      ],
+      "orientation": "Cornering on a sport motorcycle, three-quarter to the viewer.",
+      "torso": "Spine side-bent, hips hung off the seat to the inside, upper body low.",
+      "head": "Head low, turned toward the corner exit.",
+      "arms_hands": "Inside elbow bent and low, outside arm reaching across the tank; both hands wrapped around the grips, light on the bars.",
+      "legs_feet": "Inside knee pointing out about forty-five degrees and skimming the ground, ball of the inside foot on the peg; outside knee locked against the tank, outside foot on the peg.",
+      "balance": "Weight on the inside peg and the outside knee against the tank."
+    },
+    {
+      "id": "moto_offroad_standing",
+      "name": "Standing on pegs off-road",
+      "framing": "full_body",
+      "props": [
+        "dirt bike"
+      ],
+      "orientation": "Standing on the pegs of a dirt bike, side-on to the viewer.",
+      "torso": "Spine neutral, hinged forward from the hips, chest over the handlebars.",
+      "head": "Head up, eyes on the ground ahead.",
+      "arms_hands": "Elbows bent and raised out to the sides; hands wrapped around the grips, index fingers covering the brake and clutch levers.",
+      "legs_feet": "Balls of the feet on the pegs, knees bent about thirty degrees and pinching the bike.",
+      "balance": "Weight over the pegs."
+    },
+    {
+      "id": "moto_wheelie",
+      "name": "Wheelie lean-back",
+      "framing": "full_body",
+      "props": [
+        "motorcycle"
+      ],
+      "orientation": "Seated on a motorcycle, side-on to the viewer, front wheel lifted.",
+      "torso": "Spine neutral, torso leaning back with the bike.",
+      "head": "Head level, eyes ahead.",
+      "arms_hands": "Arms straight to the bars, hands wrapped around both grips, throttle hand holding steady.",
+      "legs_feet": "Balls of the feet on the pegs, knees bent about eighty degrees and gripping the tank, rear-brake foot hovering over its pedal.",
+      "balance": "Weight back over the rear wheel, held at the balance point."
+    },
+    {
+      "id": "moto_mx_jump",
+      "name": "Motocross mid-air",
+      "framing": "full_body",
+      "props": [
+        "dirt bike"
+      ],
+      "orientation": "Airborne on a dirt bike, side-on to the viewer.",
+      "torso": "Spine flexed slightly, hips back over the seat, chest over the bars.",
+      "head": "Head up, eyes on the landing.",
+      "arms_hands": "Elbows bent and raised out, hands wrapped around the grips.",
+      "legs_feet": "Standing on the pegs, knees bent about forty-five degrees and squeezing the seat and tank.",
+      "balance": "Body airborne with the bike, weight on the pegs."
+    },
+    {
+      "id": "moto_foot_down",
+      "name": "Stopped, one foot down",
+      "framing": "full_body",
+      "props": [
+        "motorcycle"
+      ],
+      "orientation": "Stopped, seated on a motorcycle, side-on to the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head turned to look to the side.",
+      "arms_hands": "Both hands wrapped around the grips, fingers relaxed, elbows slightly bent.",
+      "legs_feet": "Left foot flat on the ground, leg nearly straight; right foot on its peg, covering the rear brake pedal.",
+      "balance": "Weight on the seat and the ground foot."
+    },
+    {
+      "id": "moto_kick_start",
+      "name": "Kick-starting",
+      "framing": "full_body",
+      "props": [
+        "motorcycle"
+      ],
+      "orientation": "Standing astride a motorcycle, side-on to the viewer.",
+      "torso": "Spine flexed slightly, torso over the tank.",
+      "head": "Head down, eyes on the kick lever.",
+      "arms_hands": "Both hands on the grips, fingers wrapped, arms slightly bent, steadying the bike.",
+      "legs_feet": "Support foot on the ground, knee slightly bent; kicking foot on the kick lever at the top of its arc, knee bent about ninety degrees, driving down.",
+      "balance": "Weight driving down through the kicking foot."
+    },
+    {
+      "id": "moto_lean_parked",
+      "name": "Leaning on a parked bike, arms crossed",
+      "framing": "full_body",
+      "props": [
+        "motorcycle"
+      ],
+      "orientation": "Standing facing the viewer, buttocks resting against the seat of a parked motorcycle.",
+      "torso": "Spine neutral, torso upright, leaning back slightly.",
+      "head": "Head level, eyes on the viewer.",
+      "arms_hands": "Arms folded across the chest, each hand tucked over the opposite upper arm.",
+      "legs_feet": "Legs straight and angled forward, ankles crossed, feet about two foot-lengths from the bike.",
+      "balance": "Weight shared between the seat and the feet."
+    },
+    {
+      "id": "moto_sideways_seat",
+      "name": "Sitting sideways on a parked bike",
+      "framing": "full_body",
+      "props": [
+        "motorcycle"
+      ],
+      "orientation": "Seated sideways on a parked motorcycle, facing the viewer.",
+      "torso": "Spine flexed slightly, torso leaning forward.",
+      "head": "Head level, eyes on the viewer.",
+      "arms_hands": "Both hands resting on the knees, palms down, fingers relaxed.",
+      "legs_feet": "Both legs on one side, knees bent about ninety degrees, feet flat on the ground hip-width apart.",
+      "balance": "Weight on the seat."
+    },
+    {
+      "id": "moto_throttle",
+      "name": "Throttle twist close-up",
+      "framing": "arms_hands",
+      "props": [
+        "motorcycle handlebar"
+      ],
+      "orientation": "Right hand on the throttle grip, side view.",
+      "torso": "",
+      "head": "",
+      "arms_hands": "Right hand wrapped around the throttle grip, all four fingers curled over the top, thumb under the grip; wrist rolled down and back, knuckles dropping as the throttle opens.",
+      "legs_feet": "",
+      "balance": ""
+    },
+    {
+      "id": "moto_clutch",
+      "name": "Clutch pull close-up",
+      "framing": "arms_hands",
+      "props": [
+        "motorcycle handlebar"
+      ],
+      "orientation": "Left hand on the grip, side view.",
+      "torso": "",
+      "head": "",
+      "arms_hands": "Left hand on the grip, index and middle fingers hooked over the clutch lever and pulling it toward the grip, ring and little fingers wrapped around the grip, thumb under, wrist straight.",
+      "legs_feet": "",
+      "balance": ""
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "id": "mood_relaxed",
+  "name": "Mood: relaxed",
+  "group": "mood",
+  "poses": [
+    {
+      "id": "relax_hands_behind_head",
+      "name": "Leaning back, hands behind the head",
+      "framing": "upper_body",
+      "props": [
+        "chair"
+      ],
+      "orientation": "Seated, facing the viewer.",
+      "torso": "Spine extended, leaning back.",
+      "head": "Head resting in the hands.",
+      "arms_hands": "Fingers interlaced behind the head, elbows wide.",
+      "legs_feet": "",
+      "balance": "Shoulders rest against the chair back."
+    },
+    {
+      "id": "relax_feet_up_desk",
+      "name": "Feet up on a desk",
+      "framing": "full_body",
+      "props": [
+        "chair",
+        "desk"
+      ],
+      "orientation": "Reclined in a chair, side-on to the viewer.",
+      "torso": "Spine flexed, leaning far back.",
+      "head": "Crown points back against the chair; face angles up in profile to the viewer, chin slightly lifted, neck following the reclined spine.",
+      "arms_hands": "Hands laced behind the head.",
+      "legs_feet": "Legs straight out, heels on the desk, ankles crossed.",
+      "balance": "Weight on the chair back and heels."
+    },
+    {
+      "id": "relax_sprawled_sofa",
+      "name": "Sprawled on a sofa",
+      "framing": "full_body",
+      "props": [
+        "sofa"
+      ],
+      "orientation": "Lying across a sofa, facing the viewer.",
+      "torso": "Spine flexed, slumped.",
+      "head": "Crown points toward the armrest; face turns toward the viewer, chin neutral, neck following the slumped spine.",
+      "arms_hands": "One arm hanging off the front edge; other arm over the backrest.",
+      "legs_feet": "One leg on the seat, other foot on the floor.",
+      "balance": "Weight sunk in the cushions."
+    },
+    {
+      "id": "relax_arm_over_chair_back",
+      "name": "Arm hooked over a chair back",
+      "framing": "upper_body",
+      "props": [
+        "chair"
+      ],
+      "orientation": "Seated sideways, three-quarter to the viewer.",
+      "torso": "Spine rotated.",
+      "head": "Head turned to the viewer.",
+      "arms_hands": "One arm draped over the chair back, hand hanging; other hand on the thigh.",
+      "legs_feet": "",
+      "balance": "Shoulders rotated toward the draped arm."
+    },
+    {
+      "id": "relax_slouch_railing",
+      "name": "Slouched against a railing",
+      "framing": "full_body",
+      "props": [
+        "railing"
+      ],
+      "orientation": "Back against a railing, facing the viewer.",
+      "torso": "Spine flexed, slouched.",
+      "head": "Head tilted, gaze down.",
+      "arms_hands": "Elbows propped back on the top rail.",
+      "legs_feet": "Legs extended forward, ankles crossed.",
+      "balance": "Weight on the elbows and heels."
+    },
+    {
+      "id": "relax_grass_arms_out",
+      "name": "Lying in grass, arms out",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Lying on the back, viewed from above.",
+      "torso": "Spine neutral.",
+      "head": "Crown points away along the ground; face turns slightly toward the viewer, chin neutral, neck aligned with the spine, eyes closed.",
+      "arms_hands": "Arms spread out on the ground, palms up.",
+      "legs_feet": "Legs extended, one knee bent.",
+      "balance": "Whole body resting."
+    },
+    {
+      "id": "relax_porch_step_elbows_knees",
+      "name": "On a porch step, elbows on the knees",
+      "framing": "full_body",
+      "props": [
+        "step"
+      ],
+      "orientation": "Sitting on a step, facing the viewer.",
+      "torso": "Spine flexed slightly.",
+      "head": "Head level, gaze forward.",
+      "arms_hands": "Forearms on the knees, hands loose.",
+      "legs_feet": "Feet on the step below, knees apart.",
+      "balance": "Weight on the seat."
+    },
+    {
+      "id": "relax_hammock_leg_dangle",
+      "name": "Leg dangling from a hammock",
+      "framing": "full_body",
+      "props": [
+        "hammock"
+      ],
+      "orientation": "Lying in a hammock, side-on to the viewer.",
+      "torso": "Spine flexed in the sling.",
+      "head": "Crown points along the hammock away from the torso; face angles up in profile to the viewer, chin neutral, neck following the sling curve.",
+      "arms_hands": "One arm hanging out over the edge.",
+      "legs_feet": "One leg dangling over the side, foot touching the ground.",
+      "balance": "Weight in the hammock."
+    },
+    {
+      "id": "relax_lean_back_on_hands",
+      "name": "Leaning back on the hands",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Sitting on the ground, facing the viewer.",
+      "torso": "Spine extended slightly.",
+      "head": "Crown points back above the shoulders; face angles up toward the viewer, chin lifted, neck continuing the slight back arch.",
+      "arms_hands": "Arms straight behind, palms pressed flat with fingers spread backward, bearing part of the weight.",
+      "legs_feet": "Knees bent up, feet flat and apart.",
+      "balance": "Weight on the seat and hands."
+    },
+    {
+      "id": "relax_stretched_chair",
+      "name": "Stretched out in a chair",
+      "framing": "full_body",
+      "props": [
+        "chair"
+      ],
+      "orientation": "Seated, facing the viewer.",
+      "torso": "Spine flexed, slid low in the seat.",
+      "head": "Head resting on the backrest.",
+      "arms_hands": "Arms hanging down by the sides of the chair.",
+      "legs_feet": "Legs stretched straight out, ankles crossed.",
+      "balance": "Weight sunk in the seat."
+    }
+  ]
+}

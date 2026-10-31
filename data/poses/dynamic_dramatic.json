@@ -1,0 +1,102 @@
+{
+  "id": "dynamic_dramatic",
+  "name": "Dynamic and dramatic",
+  "poses": [
+    {
+      "id": "dyn_falling_backward",
+      "name": "Falling backward, off balance",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Tipping backward, side-on to the viewer.",
+      "torso": "Spine extended, torso tilted back about forty-five degrees.",
+      "head": "Crown points back toward the floor; face turns upward and back in profile to the viewer; chin lifted; neck follows the backward-tilted spine.",
+      "arms_hands": "Both arms flung forward and up, fingers spread, grasping at air.",
+      "legs_feet": "One foot still on the ground, the other leg kicked up in front.",
+      "balance": "Weight past the heel, falling."
+    },
+    {
+      "id": "dyn_kneeling_skyward",
+      "name": "Kneeling, reaching to the sky",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Kneeling upright, body facing the viewer.",
+      "torso": "Spine extended, chest lifted.",
+      "head": "Head tipped back, face upward.",
+      "arms_hands": "Both arms reaching straight up, hands open.",
+      "legs_feet": "Both knees on the ground, shins flat behind.",
+      "balance": "Weight on the knees."
+    },
+    {
+      "id": "dyn_lean_into_wind",
+      "name": "Leaning into a strong wind",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, side-on to the viewer.",
+      "torso": "Spine flexed slightly, torso leaning forward about thirty degrees.",
+      "head": "Head ducked down, eyes squinting forward.",
+      "arms_hands": "One forearm raised in front of the face; other arm held tight across the body.",
+      "legs_feet": "Front knee bent, rear leg straight and braced back.",
+      "balance": "Weight pressed forward into the wind."
+    },
+    {
+      "id": "dyn_victory_fists_overhead",
+      "name": "Victory roar, fists overhead",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, body facing the viewer.",
+      "torso": "Spine extended, chest pushed up.",
+      "head": "Head thrown back, mouth open wide in a shout.",
+      "arms_hands": "Both arms raised with elbows bent, fists clenched beside the head.",
+      "legs_feet": "Feet planted wide, knees slightly bent.",
+      "balance": "Weight low and even."
+    },
+    {
+      "id": "dyn_lunging_reach",
+      "name": "Lunging forward, reaching out",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Deep lunge, side-on to the viewer.",
+      "torso": "Spine neutral, torso inclined forward.",
+      "head": "Head up, eyes on the outstretched hand.",
+      "arms_hands": "Front arm reaching straight forward at shoulder height, fingers spread; rear arm swept back.",
+      "legs_feet": "Front knee bent about ninety degrees; rear leg straight, heel raised.",
+      "balance": "Weight forward on the front foot."
+    },
+    {
+      "id": "dyn_arch_back_arms_flung",
+      "name": "Arching back, arms flung open",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, three-quarter to the viewer.",
+      "torso": "Spine extended into a deep backward arch.",
+      "head": "Crown points back toward the floor; face turns upward and back toward the viewer; chin lifted; neck follows the deep upper-back arc.",
+      "arms_hands": "Arms flung wide and back at shoulder height, hands open.",
+      "legs_feet": "Feet hip-width apart, knees bent forward for balance.",
+      "balance": "Weight on the balls of the feet."
+    },
+    {
+      "id": "dyn_stumble_forward",
+      "name": "Stumbling forward",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Pitching forward, side-on to the viewer.",
+      "torso": "Spine flexed, torso falling forward past the feet.",
+      "head": "Head up, eyes wide on the ground.",
+      "arms_hands": "Both arms thrown forward, palms out to catch the fall.",
+      "legs_feet": "One foot catching the ground far forward, the other foot trailing behind.",
+      "balance": "Weight ahead of the support, falling."
+    },
+    {
+      "id": "dyn_spin_turn",
+      "name": "Mid-spin turn",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Turning on one foot, three-quarter to the viewer.",
+      "torso": "Spine rotated, torso following the spin.",
+      "head": "Head whipping around ahead of the shoulders.",
+      "arms_hands": "Arms flung out to the sides from the rotation, hands loose.",
+      "legs_feet": "Pivot foot on the ball; other leg lifted and swinging around, knee bent.",
+      "balance": "Weight on the ball of the pivot foot."
+    }
+  ]
+}

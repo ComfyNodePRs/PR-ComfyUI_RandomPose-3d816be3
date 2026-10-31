@@ -1,0 +1,155 @@
+{
+  "id": "cinematic_superhero",
+  "name": "Cinematic: superhero",
+  "group": "cinematic",
+  "poses": [
+    {
+      "id": "sh_fists_hips",
+      "name": "Heroic stand, fists on hips",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing.",
+      "torso": "Spine extended, chest lifted.",
+      "head": "Chin up; neck follows the spinal curve.",
+      "arms_hands": "Both fists rest on the hip crests, thumbs outside fingers, elbows flared about 45 degrees.",
+      "legs_feet": "Feet wider than hips, knees soft, toes turned slightly out.",
+      "balance": "Both feet carry weight evenly under the upright pelvis."
+    },
+    {
+      "id": "sh_flight_fist",
+      "name": "Flight, one fist forward",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Horizontal.",
+      "torso": "Spine extended.",
+      "head": "Crown points forward along the flight path; face turns forward in profile to the viewer; chin slightly lifted; neck follows the extended horizontal spine.",
+      "arms_hands": "Lead fist extends forward with elbow nearly straight and thumb outside; trailing arm reaches back, palm open.",
+      "legs_feet": "Both legs trail together, knees soft, ankles extended, toes pointed.",
+      "balance": "Airborne with no contact; torso and legs form a near-horizontal line."
+    },
+    {
+      "id": "sh_flight_up",
+      "name": "Flight upward",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Vertical.",
+      "torso": "Spine extended.",
+      "head": "Head up; neck follows the spinal curve.",
+      "arms_hands": "Both arms reach overhead, elbows almost straight, palms facing inward, fingers together.",
+      "legs_feet": "Legs extend side by side, knees straight, ankles pointed.",
+      "balance": "Airborne with no contact; arms and trunk align with upward travel."
+    },
+    {
+      "id": "sh_energy_blast",
+      "name": "Energy blast, palms thrust",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Stance.",
+      "torso": "Spine flexed forward.",
+      "head": "Eyes forward; neck follows the spinal curve.",
+      "arms_hands": "Both arms push forward at chest height, elbows slightly bent, palms out, fingers spread.",
+      "legs_feet": "Lead foot plants wide with knee bent about 60 degrees; rear leg straight and heel down.",
+      "balance": "Weight shared between feet, slightly toward the lead foot."
+    },
+    {
+      "id": "sh_forearm_shield",
+      "name": "Shielding with a forearm",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine flexed.",
+      "head": "Head behind the forearm; neck follows the spinal curve.",
+      "arms_hands": "Near forearm crosses in front of the face, elbow bent 90 degrees, palm outward; far hand braces the near elbow.",
+      "legs_feet": "",
+      "balance": "Shoulders hunch behind the forearm, neck tucked between them."
+    },
+    {
+      "id": "sh_lift_overhead",
+      "name": "Lifting a heavy object overhead",
+      "framing": "full_body",
+      "props": [
+        "heavy object"
+      ],
+      "orientation": "Standing.",
+      "torso": "Spine extended.",
+      "head": "Head up; neck follows the spinal curve.",
+      "arms_hands": "Both palms press beneath the heavy object, fingers curled around its lower edge, thumbs opposing; elbows nearly straight and wrists stacked.",
+      "legs_feet": "Feet wider than hips, knees bent about 30 degrees, heels flat.",
+      "balance": "Both feet bear the load beneath the object, ribs stacked above pelvis."
+    },
+    {
+      "id": "sh_rooftop_perch",
+      "name": "Rooftop crouch",
+      "framing": "full_body",
+      "props": [
+        "ledge"
+      ],
+      "orientation": "Crouched on a ledge.",
+      "torso": "Spine flexed.",
+      "head": "Crown points down toward the ledge; face turns down in profile to the viewer; chin tucked; neck follows the crouched spine.",
+      "arms_hands": "Near palm grips the ledge edge with four fingers and opposing thumb; far forearm rests on the raised thigh.",
+      "legs_feet": "One foot plants flat on the ledge; other foot rests on the ball with both knees bent deeply.",
+      "balance": "Both feet bear weight; ledge hand supplies a third stabilizing contact."
+    },
+    {
+      "id": "sh_catch",
+      "name": "Catching a falling object",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing.",
+      "torso": "Spine flexed.",
+      "head": "Head up; neck follows the spinal curve.",
+      "arms_hands": "Both arms form a cradle at chest height, elbows bent about 90 degrees, palms facing each other, fingers open.",
+      "legs_feet": "Feet wide, both knees bent about 60 degrees, heels grounded.",
+      "balance": "Both feet take the imagined load; pelvis sinks between them."
+    },
+    {
+      "id": "sh_power_up",
+      "name": "Power-up stance",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing.",
+      "torso": "Spine extended.",
+      "head": "Head back; neck follows the spinal curve.",
+      "arms_hands": "Fists close at the hips, thumbs outside, elbows bent 20 degrees and drawn back.",
+      "legs_feet": "Feet shoulder-width apart, knees bent 30 degrees, soles flat.",
+      "balance": "Both feet share weight; trunk stays centered during the lift."
+    },
+    {
+      "id": "sh_telekinesis",
+      "name": "Telekinesis, hand outstretched",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Eyes focused; neck follows the spinal curve.",
+      "arms_hands": "Near arm extends at shoulder height, palm forward and fingers spread; far arm bends at the side with open hand.",
+      "legs_feet": "",
+      "balance": "Shoulders stay level behind the extended arm."
+    },
+    {
+      "id": "sh_hover",
+      "name": "Hovering upright",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Floating.",
+      "torso": "Spine neutral.",
+      "head": "Head level; neck follows the spinal curve.",
+      "arms_hands": "Arms float 20 degrees from the sides, elbows soft, palms down, fingers long.",
+      "legs_feet": "Both legs hang parallel, knees soft, ankles extended, toes down.",
+      "balance": "Airborne with no support contact, pelvis centered under the ribcage."
+    },
+    {
+      "id": "crouch_superhero_landing",
+      "name": "Superhero landing",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Landed low, body facing the viewer.",
+      "torso": "Spine flexed, torso bent forward.",
+      "head": "Crown points forward over the planted foot; face turns up toward the viewer from under the brow; chin tucked; neck follows the forward-bent spine.",
+      "arms_hands": "One fist presses knuckles to the floor, thumb outside fingers and wrist straight; other arm extends backward, open hand.",
+      "legs_feet": "Front foot plants flat outside the shoulder with knee bent 90 degrees; rear knee and shin touch down behind.",
+      "balance": "Front foot, rear knee and shin carry weight; fist adds a light third support."
+    }
+  ]
+}

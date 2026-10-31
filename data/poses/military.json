@@ -1,0 +1,275 @@
+{
+  "id": "military",
+  "name": "Military",
+  "poses": [
+    {
+      "id": "mil_attention",
+      "name": "Position of attention",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, body square to the viewer.",
+      "torso": "Spine neutral, chest lifted, shoulders level and drawn back.",
+      "head": "Head erect, chin in, eyes straight ahead.",
+      "arms_hands": "Arms hanging straight, fingers curled loosely with the thumbs pointing down along the outer thighs.",
+      "legs_feet": "Heels together on line, toes turned out about forty-five degrees, knees straight but not locked.",
+      "balance": "Weight even on heels and balls of both feet."
+    },
+    {
+      "id": "mil_parade_rest",
+      "name": "Parade rest",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, body square to the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head erect, eyes straight ahead.",
+      "arms_hands": "Hands at the small of the back, one hand resting in the palm of the other, fingers extended and joined.",
+      "legs_feet": "Feet about shoulder-width apart, legs straight but not locked.",
+      "balance": "Weight even on both feet."
+    },
+    {
+      "id": "mil_at_ease",
+      "name": "At ease",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, body square to the viewer.",
+      "torso": "Spine neutral, torso relaxed.",
+      "head": "Head turned slightly, gaze relaxed.",
+      "arms_hands": "Hands loosely clasped behind the back.",
+      "legs_feet": "Feet apart, one foot planted in place.",
+      "balance": "Weight shifted onto the planted foot."
+    },
+    {
+      "id": "mil_hand_salute",
+      "name": "Hand salute",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Standing at attention, body square to the viewer.",
+      "torso": "Spine neutral, chest lifted.",
+      "head": "Head erect, eyes forward.",
+      "arms_hands": "Saluting hand raised, fingers and thumb extended and joined, palm down, fingertip touching the brow just above the outer eye; upper arm horizontal, forearm angled about forty-five degrees; other arm straight at the side.",
+      "legs_feet": "",
+      "balance": "Shoulders level."
+    },
+    {
+      "id": "mil_present_arms_rifle",
+      "name": "Present arms with a rifle",
+      "framing": "full_body",
+      "props": [
+        "rifle"
+      ],
+      "orientation": "Standing at attention, body square to the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head erect, eyes forward.",
+      "arms_hands": "Rifle held vertically in front of the body, muzzle up, sights toward the viewer; one hand gripping the handguard at chest height, the other gripping below at waist height, trigger finger straight along the frame.",
+      "legs_feet": "Heels together, toes out about forty-five degrees.",
+      "balance": "Weight even."
+    },
+    {
+      "id": "mil_order_arms",
+      "name": "Order arms with a rifle",
+      "framing": "full_body",
+      "props": [
+        "rifle"
+      ],
+      "orientation": "Standing at attention, body square to the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head erect, eyes forward.",
+      "arms_hands": "Rifle butt resting on the ground beside one foot, barrel vertical; that hand holding the handguard at hip level; other arm straight at the side.",
+      "legs_feet": "Heels together, toes out about forty-five degrees.",
+      "balance": "Weight even."
+    },
+    {
+      "id": "mil_marching",
+      "name": "Marching mid-step",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Marching, body side-on to the viewer.",
+      "torso": "Spine neutral, chest lifted.",
+      "head": "Head erect, eyes forward.",
+      "arms_hands": "Arms swinging naturally, the arm opposite the forward leg swung forward with the fist at waist level, other arm back.",
+      "legs_feet": "Forward leg stepping out with the heel about to strike; rear foot pushing off.",
+      "balance": "Weight transferring forward."
+    },
+    {
+      "id": "mil_right_face_turn",
+      "name": "Facing movement mid-turn",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, body rotating a quarter turn, three-quarter to the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head erect, eyes forward with the turn.",
+      "arms_hands": "Arms straight at the sides.",
+      "legs_feet": "Pivoting on the heel of one foot and the ball of the other, both knees straight.",
+      "balance": "Weight on the pivot points."
+    },
+    {
+      "id": "mil_kneel_firing",
+      "name": "Kneeling firing position",
+      "framing": "full_body",
+      "props": [
+        "rifle"
+      ],
+      "orientation": "Kneeling, body angled forty-five degrees to the target, side-on to the viewer.",
+      "torso": "Spine flexed slightly forward.",
+      "head": "Cheek on the stock, eye aligned with the sights.",
+      "arms_hands": "Rifle shouldered; support elbow resting just in front of the front knee, hand under the handguard; firing hand on the grip, index finger on the trigger.",
+      "legs_feet": "Front foot flat with the knee bent and raised; rear knee on the ground, buttock resting on the rear heel.",
+      "balance": "Weight on the rear heel and front foot."
+    },
+    {
+      "id": "mil_prone_firing_bipod",
+      "name": "Prone firing position with a bipod",
+      "framing": "full_body",
+      "props": [
+        "rifle with bipod"
+      ],
+      "orientation": "Lying prone behind a rifle, angled slightly to the line of fire, side-on to the viewer.",
+      "torso": "Spine neutral, torso flat on the ground.",
+      "head": "Crown points toward the target along the grounded torso; face turns into the rifle stock in profile to the viewer, chin tucked, neck aligned with the spine.",
+      "arms_hands": "Bipod legs on the ground ahead; firing hand on the grip, support hand under the stock near the shoulder, elbows on the ground.",
+      "legs_feet": "Legs spread behind, firing-side knee drawn slightly out, insides of the feet flat on the ground.",
+      "balance": "Weight on the torso and elbows."
+    },
+    {
+      "id": "mil_low_ready",
+      "name": "Standing low ready",
+      "framing": "full_body",
+      "props": [
+        "rifle"
+      ],
+      "orientation": "Standing in a staggered stance, body square to the viewer.",
+      "torso": "Spine flexed slightly forward, shoulders over the hips.",
+      "head": "Head up, eyes scanning over the weapon.",
+      "arms_hands": "Rifle stock in the shoulder, muzzle angled down about forty-five degrees; support hand on the handguard, trigger finger straight along the receiver outside the trigger guard.",
+      "legs_feet": "Feet shoulder-width apart, support-side foot slightly forward, knees bent.",
+      "balance": "Weight slightly forward on the balls of the feet."
+    },
+    {
+      "id": "mil_patrol_high_ready",
+      "name": "Patrolling at the high ready",
+      "framing": "full_body",
+      "props": [
+        "rifle"
+      ],
+      "orientation": "Walking forward, three-quarter to the viewer.",
+      "torso": "Spine flexed slightly forward.",
+      "head": "Head up, eyes level just above the sights.",
+      "arms_hands": "Rifle stock in the shoulder, muzzle just below eye level pointing forward; trigger finger straight along the receiver.",
+      "legs_feet": "Mid-step, knees bent, feet rolling heel to toe.",
+      "balance": "Weight low and moving."
+    },
+    {
+      "id": "mil_crouch_move",
+      "name": "Moving in a crouch",
+      "framing": "full_body",
+      "props": [
+        "rifle"
+      ],
+      "orientation": "Moving forward bent low, side-on to the viewer.",
+      "torso": "Spine flexed, torso lowered about forty-five degrees.",
+      "head": "Head up, eyes forward.",
+      "arms_hands": "Rifle held across the chest, muzzle angled down and forward; trigger finger straight along the receiver.",
+      "legs_feet": "Knees deeply bent, one foot stepping ahead of the other.",
+      "balance": "Weight forward over the front foot."
+    },
+    {
+      "id": "mil_take_knee_scan",
+      "name": "Taking a knee, scanning",
+      "framing": "full_body",
+      "props": [
+        "rifle"
+      ],
+      "orientation": "Kneeling on one knee, three-quarter to the viewer.",
+      "torso": "Spine neutral, torso upright, rotated toward the scan direction.",
+      "head": "Head turned, eyes scanning over the weapon.",
+      "arms_hands": "Rifle held at the low ready, stock in the shoulder; trigger finger straight along the receiver.",
+      "legs_feet": "Front foot flat with the knee bent at ninety degrees; rear knee on the ground, toes tucked.",
+      "balance": "Weight on the rear knee and front foot."
+    },
+    {
+      "id": "mil_hand_signal_halt",
+      "name": "Hand signal: freeze (raised fist)",
+      "framing": "full_body",
+      "props": [
+        "rifle"
+      ],
+      "orientation": "Standing, three-quarter to the viewer.",
+      "torso": "Spine neutral, torso still.",
+      "head": "Head turned forward, eyes on the terrain ahead.",
+      "arms_hands": "One arm raised with the upper arm horizontal and the forearm vertical, hand closed in a fist; other hand on the rifle grip, trigger finger straight.",
+      "legs_feet": "Feet planted, knees slightly bent.",
+      "balance": "Weight even."
+    },
+    {
+      "id": "mil_grenade_throw",
+      "name": "Overhand grenade throw",
+      "framing": "full_body",
+      "props": [
+        "grenade"
+      ],
+      "orientation": "Standing side-on to the target and the viewer.",
+      "torso": "Spine extended and rotated back, chest open.",
+      "head": "Head turned toward the target.",
+      "arms_hands": "Throwing arm cocked back behind the head, elbow bent, grenade gripped in the palm; non-throwing arm pointing at the target.",
+      "legs_feet": "Non-throwing-side foot forward toward the target, rear knee bent.",
+      "balance": "Weight on the rear foot, about to transfer forward."
+    },
+    {
+      "id": "mil_fireman_carry",
+      "name": "Fireman's carry",
+      "framing": "full_body",
+      "props": [
+        "carried casualty"
+      ],
+      "orientation": "Standing under a load, body side-on to the viewer.",
+      "torso": "Spine neutral, torso inclined forward about twenty degrees.",
+      "head": "Head up, eyes forward.",
+      "arms_hands": "Casualty draped across both shoulders; one arm wrapped around the casualty's leg and holding the casualty's wrist at chest level; other arm free and slightly out for balance.",
+      "legs_feet": "Knees slightly bent, feet shoulder-width apart in a short step.",
+      "balance": "Weight centered under the load."
+    },
+    {
+      "id": "mil_binoculars",
+      "name": "Looking through binoculars",
+      "framing": "upper_body",
+      "props": [
+        "binoculars"
+      ],
+      "orientation": "Standing, three-quarter to the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head level, eyes to the eyepieces.",
+      "arms_hands": "Both hands holding the binoculars to the eyes, elbows bent and pointing down and slightly out.",
+      "legs_feet": "",
+      "balance": "Shoulders relaxed."
+    },
+    {
+      "id": "mil_radio_handset",
+      "name": "Speaking into a radio handset",
+      "framing": "upper_body",
+      "props": [
+        "radio handset",
+        "rifle"
+      ],
+      "orientation": "Three-quarter to the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head tilted toward the handset, eyes forward.",
+      "arms_hands": "One hand holding the handset against the ear and mouth, elbow raised and bent; other hand on the rifle grip.",
+      "legs_feet": "",
+      "balance": "Shoulders level."
+    },
+    {
+      "id": "mil_sentry",
+      "name": "Sentry at post",
+      "framing": "full_body",
+      "props": [
+        "rifle"
+      ],
+      "orientation": "Standing still, body facing the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head erect, eyes forward.",
+      "arms_hands": "Rifle held diagonally across the chest, muzzle up toward one shoulder; both hands on the weapon, trigger finger straight along the receiver.",
+      "legs_feet": "Feet shoulder-width apart, knees straight but not locked.",
+      "balance": "Weight even."
+    }
+  ]
+}

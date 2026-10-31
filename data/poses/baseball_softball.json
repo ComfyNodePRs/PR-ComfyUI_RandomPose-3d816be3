@@ -1,0 +1,246 @@
+{
+  "id": "baseball_softball",
+  "name": "Baseball and softball",
+  "group": "sports",
+  "poses": [
+    {
+      "id": "base_batting_stance",
+      "name": "Baseball batting stance",
+      "framing": "full_body",
+      "props": [
+        "baseball bat"
+      ],
+      "orientation": "Side-on to the viewer, facing home plate.",
+      "torso": "Spine flexed slightly at the hips.",
+      "head": "Head turned toward the pitcher, both eyes level.",
+      "arms_hands": "Hands together on the bat handle near the rear shoulder, knuckles of both hands aligned, bat angled up and back about forty-five degrees, rear elbow raised.",
+      "legs_feet": "Feet slightly wider than shoulders, knees bent.",
+      "balance": "Weight balanced, slightly on the rear foot."
+    },
+    {
+      "id": "base_load_stride",
+      "name": "Load and stride",
+      "framing": "full_body",
+      "props": [
+        "baseball bat"
+      ],
+      "orientation": "Side-on to the viewer.",
+      "torso": "Spine rotated slightly back.",
+      "head": "Eyes on the pitcher.",
+      "arms_hands": "Hands pushed back behind the rear shoulder, bat angled up.",
+      "legs_feet": "Front foot striding forward onto the toes; rear knee bent.",
+      "balance": "Weight loaded on the rear leg."
+    },
+    {
+      "id": "base_contact",
+      "name": "Swing at contact",
+      "framing": "full_body",
+      "props": [
+        "baseball bat"
+      ],
+      "orientation": "Side-on to the viewer.",
+      "torso": "Spine rotated, hips open toward the pitcher.",
+      "head": "Head down, eyes on the contact point.",
+      "arms_hands": "Arms extending, bat level through the hitting zone, top hand palm up, bottom hand palm down.",
+      "legs_feet": "Front leg braced straight; rear heel up, rear knee turned in.",
+      "balance": "Weight on the front leg."
+    },
+    {
+      "id": "base_follow_through",
+      "name": "Full swing follow-through",
+      "framing": "full_body",
+      "props": [
+        "baseball bat"
+      ],
+      "orientation": "Hips and chest facing the pitcher, three-quarter to the viewer.",
+      "torso": "Spine rotated fully.",
+      "head": "Head turned toward the field.",
+      "arms_hands": "Bat wrapped around behind the front shoulder, both hands still on the handle or top hand released.",
+      "legs_feet": "Rear foot on the toes, rear knee turned in.",
+      "balance": "Weight on the front leg."
+    },
+    {
+      "id": "base_bunt",
+      "name": "Bunt",
+      "framing": "full_body",
+      "props": [
+        "baseball bat"
+      ],
+      "orientation": "Squared to the pitcher, facing the viewer.",
+      "torso": "Spine flexed slightly.",
+      "head": "Eyes along the bat.",
+      "arms_hands": "Bat held level at chest height, bottom hand on the handle, top hand slid up the barrel with the fingers behind it, thumb on top.",
+      "legs_feet": "Feet parallel, knees bent.",
+      "balance": "Weight forward."
+    },
+    {
+      "id": "base_windup_kick",
+      "name": "Pitcher windup leg kick",
+      "framing": "full_body",
+      "props": [
+        "baseball",
+        "glove"
+      ],
+      "orientation": "Side-on to the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head level, eyes on the plate.",
+      "arms_hands": "Hands together at the chest, ball hidden in the glove.",
+      "legs_feet": "Pivot leg straight on the rubber; lead knee lifted to hip height.",
+      "balance": "Weight on the pivot leg."
+    },
+    {
+      "id": "base_arm_cocked",
+      "name": "Pitcher stride, arm cocked",
+      "framing": "full_body",
+      "props": [
+        "baseball",
+        "glove"
+      ],
+      "orientation": "Side-on to the viewer.",
+      "torso": "Spine extended, chest open.",
+      "head": "Eyes on the plate.",
+      "arms_hands": "Throwing arm raised behind the head, elbow at shoulder height bent ninety degrees, ball facing away; glove arm pointing at the plate.",
+      "legs_feet": "Lead foot landing far forward; pivot leg extended behind.",
+      "balance": "Weight transferring forward."
+    },
+    {
+      "id": "base_pitch_release",
+      "name": "Pitch release",
+      "framing": "full_body",
+      "props": [
+        "baseball",
+        "glove"
+      ],
+      "orientation": "Facing the plate, three-quarter to the viewer.",
+      "torso": "Spine flexed forward, torso over the front knee.",
+      "head": "Eyes on the plate.",
+      "arms_hands": "Throwing arm extended forward at release, fingers on top of the ball; glove tucked to the chest.",
+      "legs_feet": "Front knee bent; rear leg lifting behind.",
+      "balance": "Weight on the front leg."
+    },
+    {
+      "id": "base_softball_windmill",
+      "name": "Softball windmill release",
+      "framing": "full_body",
+      "props": [
+        "softball",
+        "glove"
+      ],
+      "orientation": "Side-on to the viewer.",
+      "torso": "Spine neutral, upright.",
+      "head": "Eyes on the plate.",
+      "arms_hands": "Throwing arm straight and swinging down past the hip, hand releasing under the ball; glove arm pointing forward.",
+      "legs_feet": "Long stride, front foot planted.",
+      "balance": "Weight driving forward."
+    },
+    {
+      "id": "base_catcher_signs",
+      "name": "Catcher crouch giving signs",
+      "framing": "full_body",
+      "props": [
+        "glove"
+      ],
+      "orientation": "Squatting, facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head up.",
+      "arms_hands": "Throwing hand between the thighs, fingers showing a sign; glove resting on the knee.",
+      "legs_feet": "Knees fully bent, heels raised.",
+      "balance": "Weight on the balls of the feet."
+    },
+    {
+      "id": "base_catcher_throwdown",
+      "name": "Catcher throw-down",
+      "framing": "full_body",
+      "props": [
+        "baseball",
+        "glove"
+      ],
+      "orientation": "Rising from a crouch, side-on to the viewer.",
+      "torso": "Spine rotated.",
+      "head": "Eyes on second base.",
+      "arms_hands": "Throwing arm cocked by the ear; glove arm pointing forward.",
+      "legs_feet": "Lead foot stepping forward, rear knee rising.",
+      "balance": "Weight driving forward."
+    },
+    {
+      "id": "base_fielder_ready",
+      "name": "Fielder ready crouch",
+      "framing": "full_body",
+      "props": [
+        "glove"
+      ],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine flexed, back flat.",
+      "head": "Eyes forward.",
+      "arms_hands": "Hands out in front at knee height, glove open.",
+      "legs_feet": "Feet wide, knees bent.",
+      "balance": "Weight on the balls of the feet."
+    },
+    {
+      "id": "base_grounder",
+      "name": "Fielding a grounder",
+      "framing": "full_body",
+      "props": [
+        "glove"
+      ],
+      "orientation": "Low, facing the viewer.",
+      "torso": "Spine flexed.",
+      "head": "Eyes on the ball at the glove.",
+      "arms_hands": "Glove open on the ground in front, bare hand held over it.",
+      "legs_feet": "Feet wide, knees deeply bent.",
+      "balance": "Weight forward."
+    },
+    {
+      "id": "base_diving_catch",
+      "name": "Diving catch",
+      "framing": "full_body",
+      "props": [
+        "glove"
+      ],
+      "orientation": "Horizontal, chest down, side-on to the viewer.",
+      "torso": "Spine extended.",
+      "head": "Crown points forward toward the glove; face turns forward and down in profile to the viewer; chin slightly lifted; neck follows the extended spine.",
+      "arms_hands": "Glove arm extended fully forward; other arm tucked.",
+      "legs_feet": "Legs trailing behind.",
+      "balance": "Body airborne."
+    },
+    {
+      "id": "base_headfirst_slide",
+      "name": "Headfirst slide",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Prone, sliding, side-on to the viewer.",
+      "torso": "Spine extended.",
+      "head": "Crown points forward toward the base; face turns forward in profile to the viewer; chin slightly lifted; neck follows the extended spine.",
+      "arms_hands": "Both arms extended forward, hands reaching.",
+      "legs_feet": "Legs straight behind, slightly apart.",
+      "balance": "Weight on the chest."
+    },
+    {
+      "id": "base_feetfirst_slide",
+      "name": "Feet-first slide",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Sliding on the back, side-on to the viewer.",
+      "torso": "Spine extended slightly, torso leaning back.",
+      "head": "Crown points back above the sliding torso; face turns forward toward the base in profile to the viewer; chin tucked; neck follows the raised upper spine.",
+      "arms_hands": "Arms raised up behind.",
+      "legs_feet": "Lead leg straight forward; other leg bent beneath.",
+      "balance": "Weight on the hip."
+    },
+    {
+      "id": "base_fly_ball",
+      "name": "Catching a fly ball overhead",
+      "framing": "full_body",
+      "props": [
+        "glove"
+      ],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine extended.",
+      "head": "Head tilted back, eyes up.",
+      "arms_hands": "Glove raised overhead, pocket facing up; bare hand beside it.",
+      "legs_feet": "Feet apart, knees soft.",
+      "balance": "Weight even."
+    }
+  ]
+}

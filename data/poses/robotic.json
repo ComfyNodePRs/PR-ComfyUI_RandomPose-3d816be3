@@ -1,0 +1,153 @@
+{
+  "id": "robotic",
+  "name": "Robotic",
+  "group": "performance",
+  "poses": [
+    {
+      "id": "rob_robot_dance",
+      "name": "Robot dance",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing.",
+      "torso": "Spine neutral, rigid.",
+      "head": "Head level; neck follows the spinal curve.",
+      "arms_hands": "Both elbows fix at 90 degrees with upper arms at shoulder height, forearms vertical, palms flat, fingers together.",
+      "legs_feet": "Feet hip-width apart, knees bent 15 degrees, heels flat.",
+      "balance": "Both feet share weight while shoulder joints isolate the movement."
+    },
+    {
+      "id": "rob_stiff_walk",
+      "name": "Mechanical walk",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Walking.",
+      "torso": "Spine neutral, rigid.",
+      "head": "Head level; neck follows the spinal curve.",
+      "arms_hands": "Arms stay straight beside the hips, palms flat, fingers together, moving only from the shoulders.",
+      "legs_feet": "Lead foot lands flat with knee nearly straight; rear heel lifts, rear knee soft.",
+      "balance": "Weight passes onto the lead foot before the rear foot lifts."
+    },
+    {
+      "id": "rob_head_tick",
+      "name": "Head turned ninety degrees",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine rigid.",
+      "head": "Head turned ninety degrees; neck follows the spinal curve.",
+      "arms_hands": "Both arms hang straight at the sides, hands flat, fingers together.",
+      "legs_feet": "",
+      "balance": "Shoulders stay square while neck rotates about 70 degrees above a fixed spine."
+    },
+    {
+      "id": "rob_t_pose",
+      "name": "T-pose calibration",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head level; neck follows the spinal curve.",
+      "arms_hands": "Both arms extend horizontally at shoulder height, elbows straight, palms down, fingers together.",
+      "legs_feet": "Feet hip-width apart, knees soft and soles flat.",
+      "balance": "Both feet support weight beneath level shoulders."
+    },
+    {
+      "id": "rob_a_pose",
+      "name": "A-pose",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head level; neck follows the spinal curve.",
+      "arms_hands": "Both arms extend 45 degrees down from the shoulders, elbows straight, palms toward thighs, fingers together.",
+      "legs_feet": "Feet hip-width apart, knees soft, heels grounded.",
+      "balance": "Both feet carry weight with pelvis centered."
+    },
+    {
+      "id": "rob_powered_down",
+      "name": "Powered-down slump",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing.",
+      "torso": "Spine flexed.",
+      "head": "Head dropped; neck follows the spinal curve.",
+      "arms_hands": "Both arms hang, elbows flexed slightly, wrists limp and fingers loose.",
+      "legs_feet": "Feet apart, knees bent about 40 degrees, soles flat.",
+      "balance": "Both feet support the slump; pelvis stays above the base."
+    },
+    {
+      "id": "rob_booting_up",
+      "name": "Booting up halfway",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Rising.",
+      "torso": "Spine flexed.",
+      "head": "Head rising; neck follows the spinal curve.",
+      "arms_hands": "Both arms rise from the thighs to chest height, elbows bent about 90 degrees, palms inward.",
+      "legs_feet": "Feet hip-width apart, knees extend from 50 to 20 degrees, heels down.",
+      "balance": "Both feet bear weight throughout the rise."
+    },
+    {
+      "id": "rob_scanning",
+      "name": "Scanning, palm out",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head level; neck follows the spinal curve.",
+      "arms_hands": "Near arm extends forward at shoulder height, palm out, fingers straight and together; far arm hangs at side.",
+      "legs_feet": "",
+      "balance": "Shoulders stay level behind the raised arm."
+    },
+    {
+      "id": "rob_seated_90",
+      "name": "Seated at ninety degrees",
+      "framing": "full_body",
+      "props": [
+        "chair"
+      ],
+      "orientation": "Seated.",
+      "torso": "Spine neutral.",
+      "head": "Head level; neck follows the spinal curve.",
+      "arms_hands": "Both palms rest flat on the thighs, fingers straight forward, elbows bent about 90 degrees.",
+      "legs_feet": "Hips on chair, knees bent 90 degrees, feet flat below knees.",
+      "balance": "Chair seat bears torso weight; feet stabilize the legs."
+    },
+    {
+      "id": "rob_assembly_reach",
+      "name": "Assembly-line reach",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head turned; neck follows the spinal curve.",
+      "arms_hands": "Near arm extends horizontally, elbow straight and palm down, fingers together; far arm hangs at side.",
+      "legs_feet": "",
+      "balance": "Shoulders remain level as near shoulder flexes to 90 degrees."
+    },
+    {
+      "id": "rob_malfunction",
+      "name": "Malfunction twitch",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing.",
+      "torso": "Spine side-bent.",
+      "head": "Head jerked; neck follows the spinal curve.",
+      "arms_hands": "Near arm jerks upward with elbow bent 90 degrees, fingers splayed; far arm hangs stiff.",
+      "legs_feet": "Feet wide, one knee bends 30 degrees while the other stays soft, heels down.",
+      "balance": "Weight shifts over the bent knee without leaving the base."
+    },
+    {
+      "id": "rob_sync_salute",
+      "name": "Synchronized salute",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head level; neck follows the spinal curve.",
+      "arms_hands": "Right fingertips touch the brow, fingers together and straight, wrist neutral; elbow bends about 90 degrees; left arm stays straight at side.",
+      "legs_feet": "",
+      "balance": "Shoulders stay level beneath the raised forearm."
+    }
+  ]
+}

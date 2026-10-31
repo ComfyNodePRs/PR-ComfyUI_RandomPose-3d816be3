@@ -1,0 +1,137 @@
+{
+  "id": "cinematic_western",
+  "name": "Cinematic: western",
+  "group": "cinematic",
+  "poses": [
+    {
+      "id": "wes_draw_stance",
+      "name": "Gunslinger draw stance",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Eyes narrowed; neck follows the spinal curve.",
+      "arms_hands": "Dominant hand hovers open near the outer hip, fingers curved and index straight; other hand hangs clear at the opposite side.",
+      "legs_feet": "Feet wider than hips, knees bent about 20 degrees, both heels down.",
+      "balance": "Weight split across both feet, pelvis centered for a lateral step."
+    },
+    {
+      "id": "wes_fence_lean",
+      "name": "Leaning on a fence post",
+      "framing": "full_body",
+      "props": [
+        "fence"
+      ],
+      "orientation": "Leaning.",
+      "torso": "Spine neutral.",
+      "head": "Head turned; neck follows the spinal curve.",
+      "arms_hands": "Both forearms rest on the fence top, elbows bent 90 degrees, hands loosely clasped.",
+      "legs_feet": "One foot flat beneath the hip; other foot rests lightly on a lower fence rail, knee bent.",
+      "balance": "Grounded foot carries weight; forearms carry a small share through the fence."
+    },
+    {
+      "id": "wes_lasso",
+      "name": "Swinging a lasso",
+      "framing": "full_body",
+      "props": [
+        "lasso"
+      ],
+      "orientation": "Standing.",
+      "torso": "Spine extended.",
+      "head": "Head up; neck follows the spinal curve.",
+      "arms_hands": "Throwing hand wraps the lasso tail with four fingers, thumb pinning it, wrist circling; other hand curls around the coils at hip height.",
+      "legs_feet": "Feet stand wide, knees bent 25 degrees, heels down.",
+      "balance": "Both feet carry weight; pelvis turns slightly beneath the circling arm."
+    },
+    {
+      "id": "wes_saloon_door",
+      "name": "Pushing through saloon doors",
+      "framing": "full_body",
+      "props": [
+        "saloon doors"
+      ],
+      "orientation": "Stepping in.",
+      "torso": "Spine neutral.",
+      "head": "Head level; neck follows the spinal curve.",
+      "arms_hands": "Each palm presses one saloon door at chest height, fingers spread, elbows bent about 30 degrees.",
+      "legs_feet": "Lead foot lands flat beyond the doorway, rear heel raised, knees soft.",
+      "balance": "Lead foot takes weight while both palms push the doors."
+    },
+    {
+      "id": "wes_porch_rocking",
+      "name": "Rocking on a porch",
+      "framing": "full_body",
+      "props": [
+        "rocking chair"
+      ],
+      "orientation": "Seated.",
+      "torso": "Spine neutral.",
+      "head": "Head back; neck follows the spinal curve.",
+      "arms_hands": "Both palms rest on the rocking chair arms, fingers curled over the ends.",
+      "legs_feet": "Hips sit deep in the chair, knees bent about 90 degrees, feet flat ahead.",
+      "balance": "Chair seat and back bear weight; feet steady the rocking motion."
+    },
+    {
+      "id": "wes_squinting_horizon",
+      "name": "Squinting at the horizon",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Profile.",
+      "torso": "Spine neutral.",
+      "head": "Eyes squinting; neck follows the spinal curve.",
+      "arms_hands": "Near hand shades the brow with palm down and fingers together, elbow bent about 90 degrees; far arm hangs.",
+      "legs_feet": "",
+      "balance": "Shoulders remain level as the neck extends slightly."
+    },
+    {
+      "id": "wes_thumbs_belt",
+      "name": "Thumbs hooked at the hips",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing.",
+      "torso": "Spine neutral.",
+      "head": "Chin up; neck follows the spinal curve.",
+      "arms_hands": "Each thumb hooks just above the front hip while four fingers curl against the abdomen, wrists bent slightly.",
+      "legs_feet": "Feet shoulder-width apart, knees soft, soles flat.",
+      "balance": "Both feet share weight; pelvis stays centered."
+    },
+    {
+      "id": "wes_rifle_rest",
+      "name": "Rifle resting on the shoulder",
+      "framing": "full_body",
+      "props": [
+        "rifle"
+      ],
+      "orientation": "Standing.",
+      "torso": "Spine neutral.",
+      "head": "Head level; neck follows the spinal curve.",
+      "arms_hands": "Firing hand wraps the rifle stock at the grip, index straight along the frame outside the guard; other hand supports the fore-end, fingers wrapped and thumb opposed; barrel angles up behind the shoulder.",
+      "legs_feet": "Feet shoulder-width apart, knees soft, heels flat.",
+      "balance": "Both feet bear weight; shoulder supports the rifle while both hands control it."
+    },
+    {
+      "id": "wes_kneeling_campfire",
+      "name": "Kneeling at a campfire",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Kneeling.",
+      "torso": "Spine flexed.",
+      "head": "Head down; neck follows the spinal curve.",
+      "arms_hands": "Both palms face forward at knee height, fingers spread, elbows bent about 80 degrees.",
+      "legs_feet": "One knee and shin rest on floor, front foot flat with knee bent 90 degrees.",
+      "balance": "Rear knee and shin plus front foot bear weight, pelvis over the triangle."
+    },
+    {
+      "id": "wes_walk_off",
+      "name": "Walking off alone",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Walking away.",
+      "torso": "Spine neutral.",
+      "head": "Head level; neck follows the spinal curve.",
+      "arms_hands": "Arms swing opposite the legs, elbows soft and hands open.",
+      "legs_feet": "Lead foot lands heel first, rear heel lifts, both knees soft.",
+      "balance": "Weight transfers onto the lead foot, trunk upright over it."
+    }
+  ]
+}

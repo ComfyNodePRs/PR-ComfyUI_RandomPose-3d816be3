@@ -1,0 +1,143 @@
+{
+  "id": "mood_angry",
+  "name": "Mood: angry",
+  "group": "mood",
+  "poses": [
+    {
+      "id": "aggr_lean_chest_out",
+      "name": "Leaning forward, chest out, fists clenched",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, facing the viewer.",
+      "torso": "Spine extended, chest pushed forward.",
+      "head": "Head forward, chin down, glaring.",
+      "arms_hands": "Arms straight down and slightly out, fists clenched.",
+      "legs_feet": "Feet planted wide, front knee bent.",
+      "balance": "Weight forward."
+    },
+    {
+      "id": "aggr_squared_up",
+      "name": "Squared up, shoulders raised",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Square to the viewer.",
+      "torso": "Spine neutral, shoulders raised and drawn up.",
+      "head": "Head lowered, eyes up.",
+      "arms_hands": "Arms tense, held away from the sides, fists clenched.",
+      "legs_feet": "",
+      "balance": "Shoulders high."
+    },
+    {
+      "id": "aggr_finger_jab",
+      "name": "Pointing finger jabbing forward",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer, leaning in.",
+      "torso": "Spine flexed forward.",
+      "head": "Head thrust forward, mouth open.",
+      "arms_hands": "One arm extended, index finger stabbing forward, other fingers curled; other fist at the side.",
+      "legs_feet": "",
+      "balance": "Weight forward."
+    },
+    {
+      "id": "aggr_fist_slam_table",
+      "name": "Slamming a fist on a table",
+      "framing": "upper_body",
+      "props": [
+        "table"
+      ],
+      "orientation": "Standing at a table, facing the viewer.",
+      "torso": "Spine flexed, leaning over the table.",
+      "head": "Head forward, jaw clenched.",
+      "arms_hands": "One fist slammed on the table, arm straight; other hand flat on the table.",
+      "legs_feet": "",
+      "balance": "Weight on the hands."
+    },
+    {
+      "id": "aggr_arms_spread_challenge",
+      "name": "Arms spread wide, challenging",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, facing the viewer.",
+      "torso": "Spine extended, chest out.",
+      "head": "Head forward, chin raised.",
+      "arms_hands": "Arms spread wide to the sides, palms open forward.",
+      "legs_feet": "Feet wide.",
+      "balance": "Weight forward."
+    },
+    {
+      "id": "aggr_stalking_forward",
+      "name": "Stalking forward, head lowered",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Walking toward the viewer.",
+      "torso": "Spine flexed, shoulders hunched.",
+      "head": "Head lowered, eyes up and locked forward.",
+      "arms_hands": "Arms swinging slightly, fists clenched.",
+      "legs_feet": "Long slow stride.",
+      "balance": "Weight forward."
+    },
+    {
+      "id": "aggr_shouting_clawed",
+      "name": "Shouting, hands clawed",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine flexed forward.",
+      "head": "Head thrust forward, mouth wide open.",
+      "arms_hands": "Both hands raised at chest height, fingers bent like claws.",
+      "legs_feet": "",
+      "balance": "Weight forward."
+    },
+    {
+      "id": "aggr_kicking_object",
+      "name": "Kicking an object",
+      "framing": "full_body",
+      "props": [
+        "bin"
+      ],
+      "orientation": "Standing on one leg, side-on to the viewer.",
+      "torso": "Spine flexed slightly back.",
+      "head": "Head down, eyes on the target.",
+      "arms_hands": "Arms flung out for balance.",
+      "legs_feet": "Kicking leg swung forward through the object; standing knee bent.",
+      "balance": "Weight on the standing foot."
+    },
+    {
+      "id": "aggr_stomping",
+      "name": "Stomping",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, facing the viewer.",
+      "torso": "Spine flexed forward.",
+      "head": "Head down.",
+      "arms_hands": "Fists clenched at the sides.",
+      "legs_feet": "One knee raised high, foot about to slam down.",
+      "balance": "Weight on the other foot."
+    },
+    {
+      "id": "aggr_cracking_knuckles",
+      "name": "Cracking the knuckles",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral, chest out.",
+      "head": "Head tilted, chin down, glaring.",
+      "arms_hands": "Hands interlaced in front of the chest, palms pushed out, knuckles bent back.",
+      "legs_feet": "",
+      "balance": "Shoulders squared."
+    },
+    {
+      "id": "emo_angry_fists",
+      "name": "Angry, fists at the sides",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, facing the viewer.",
+      "torso": "Spine neutral, shoulders squared and raised.",
+      "head": "Head lowered, glaring forward, jaw clenched.",
+      "arms_hands": "Arms straight at the sides, fists clenched tight.",
+      "legs_feet": "Feet planted wide.",
+      "balance": "Weight forward."
+    }
+  ]
+}

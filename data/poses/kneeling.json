@@ -1,0 +1,114 @@
+{
+  "id": "kneeling",
+  "name": "Kneeling",
+  "poses": [
+    {
+      "id": "kneel_upright",
+      "name": "Upright kneeling",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Kneeling, body facing the viewer.",
+      "torso": "Spine neutral; torso upright, hips stacked over the knees, thighs vertical.",
+      "head": "Head level, eyes forward.",
+      "arms_hands": "Arms relaxed at the sides.",
+      "legs_feet": "Both knees on the floor hip-width apart, shins flat behind, tops of the feet on the floor.",
+      "balance": "Weight balanced on both knees."
+    },
+    {
+      "id": "kneel_seiza",
+      "name": "Seiza, seated on the heels",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Kneeling, body side-on to the viewer.",
+      "torso": "Spine neutral; torso upright, back straight.",
+      "head": "Head level, gaze forward and slightly down.",
+      "arms_hands": "Hands rest palm down on the tops of the thighs.",
+      "legs_feet": "Knees together on the floor, shins flat, buttocks resting on the heels, tops of the feet flat.",
+      "balance": "Weight settled down onto the heels."
+    },
+    {
+      "id": "kneel_one_knee",
+      "name": "One knee down, genuflect",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Kneeling, body side-on to the viewer.",
+      "torso": "Spine neutral; torso upright above the hips.",
+      "head": "Head level, eyes forward and slightly up.",
+      "arms_hands": "Forearm of the front arm resting across the raised front knee; rear arm relaxed at the side.",
+      "legs_feet": "Front foot flat with the knee bent at ninety degrees; rear knee on the floor, rear toes tucked under.",
+      "balance": "Weight split between the front foot and the rear knee."
+    },
+    {
+      "id": "kneel_hands_on_floor",
+      "name": "Kneeling with hands on the floor",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Kneeling on all fours, body side-on to the viewer.",
+      "torso": "Spine neutral; back flat like a tabletop, parallel to the floor.",
+      "head": "Crown points forward along the level back; face angles down toward the floor in profile to the viewer, chin neutral, neck aligned with the spine.",
+      "arms_hands": "Arms straight; palms press flat under the shoulders, fingers spread forward, bearing weight through the arms.",
+      "legs_feet": "Knees under the hips, shins flat behind, tops of the feet down.",
+      "balance": "Weight shared evenly by hands and knees."
+    },
+    {
+      "id": "kneel_lean_back",
+      "name": "Kneeling and leaning back",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Kneeling, body side-on to the viewer.",
+      "torso": "Spine neutral; torso leaning back at about thirty degrees from vertical in one straight line from knees to head.",
+      "head": "Chin tucked slightly, eyes forward.",
+      "arms_hands": "Arms reach back, hands resting on the heels.",
+      "legs_feet": "Knees on the floor hip-width apart, shins flat, toes tucked under.",
+      "balance": "Weight on the knees, counterbalanced by the hands."
+    },
+    {
+      "id": "kneel_arms_raised",
+      "name": "Kneeling with arms raised",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Kneeling upright, body facing the viewer.",
+      "torso": "Spine extended; torso upright, chest lifted.",
+      "head": "Head tilted back, face turned upward.",
+      "arms_hands": "Both arms raised overhead in a wide V, palms open and facing up.",
+      "legs_feet": "Both knees on the floor, shins flat behind.",
+      "balance": "Weight on both knees."
+    },
+    {
+      "id": "kneel_prayer",
+      "name": "Kneeling in prayer",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Kneeling upright, body side-on to the viewer.",
+      "torso": "Spine neutral; torso upright, shoulders softened.",
+      "head": "Head bowed forward, eyes closed.",
+      "arms_hands": "Palms pressed together in front of the chest, fingertips pointing up, elbows down.",
+      "legs_feet": "Both knees on the floor, shins flat behind.",
+      "balance": "Weight on both knees."
+    },
+    {
+      "id": "kneel_side_sit",
+      "name": "Kneeling side-sit on one hip",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Sitting low, body facing the viewer at a slight angle.",
+      "torso": "Spine neutral; torso upright, leaning slightly toward the supporting hand.",
+      "head": "Head tilted slightly, gaze forward.",
+      "arms_hands": "One hand planted on the floor beside the hip; the other hand resting on the folded knees.",
+      "legs_feet": "Both legs folded to one side, knees together, feet tucked beside the opposite hip.",
+      "balance": "Weight on one hip and the planted hand."
+    },
+    {
+      "id": "kneel_forward_bow",
+      "name": "Kneeling bow, forehead to the floor",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Kneeling, body side-on to the viewer.",
+      "torso": "Spine flexed; torso folded fully forward over the thighs, back rounded.",
+      "head": "Crown points toward the floor between the hands; face points down with forehead touching the floor, hidden from the viewer, chin tucked, neck rounded with the spine.",
+      "arms_hands": "Arms bent, palms flat on the floor in front of the head, fingers pointing forward; forearms and elbows take the load.",
+      "legs_feet": "Knees together, buttocks on the heels, tops of the feet flat.",
+      "balance": "Weight resting on the heels and forearms."
+    }
+  ]
+}

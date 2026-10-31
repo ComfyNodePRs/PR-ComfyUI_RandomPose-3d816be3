@@ -1,0 +1,126 @@
+{
+  "id": "jazz_dance",
+  "name": "Jazz dance",
+  "poses": [
+    {
+      "id": "jazz_hands_stance",
+      "name": "Jazz hands stance",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, body facing the viewer.",
+      "torso": "Spine extended slightly, chest open.",
+      "head": "Head level, chin up.",
+      "arms_hands": "Both arms extended low and out to the sides, palms forward, all fingers spread wide.",
+      "legs_feet": "Feet apart, one knee bent and turned in.",
+      "balance": "Weight on the straight leg."
+    },
+    {
+      "id": "jazz_kick_front",
+      "name": "Jazz high kick to the front",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing on one leg, side-on to the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head level, gaze forward.",
+      "arms_hands": "Arms extended out to the sides at shoulder height.",
+      "legs_feet": "Supporting leg straight; kicking leg straight and raised to head height, toes pointed.",
+      "balance": "Full weight on the supporting foot."
+    },
+    {
+      "id": "jazz_layout",
+      "name": "Jazz layout",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Balancing on one leg, side-on to the viewer.",
+      "torso": "Spine extended, torso tilted back toward horizontal.",
+      "head": "Crown points back along the near-horizontal torso; face angles up toward the viewer, chin gently lifted, neck continuing the back arch.",
+      "arms_hands": "Arms extended overhead in line with the torso.",
+      "legs_feet": "Supporting leg bent slightly; other leg straight and raised in front, toes pointed.",
+      "balance": "Full weight on the supporting foot."
+    },
+    {
+      "id": "jazz_isolation_hip",
+      "name": "Jazz hip isolation",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, body facing the viewer.",
+      "torso": "Spine neutral, hips shifted to one side, ribcage held still.",
+      "head": "Head level, gaze forward.",
+      "arms_hands": "Arms bent with the elbows down, hands up and open at shoulder height.",
+      "legs_feet": "Feet apart, knees bent.",
+      "balance": "Weight on the leg under the shifted hip."
+    },
+    {
+      "id": "jazz_fan_kick_turn",
+      "name": "Jazz pivot turn",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Turning, three-quarter to the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head spotting the viewer.",
+      "arms_hands": "Arms extended to the sides.",
+      "legs_feet": "Feet apart on the balls of the feet, knees bent.",
+      "balance": "Weight on the balls of both feet."
+    },
+    {
+      "id": "jazz_stag_pose",
+      "name": "Jazz stag pose",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, body three-quarter to the viewer.",
+      "torso": "Spine extended, torso tall.",
+      "head": "Head turned toward the raised hand.",
+      "arms_hands": "One arm raised high, fingers spread; other arm low to the side.",
+      "legs_feet": "Supporting leg straight; other knee bent and turned out, toes pointed by the supporting knee.",
+      "balance": "Weight on the supporting foot."
+    },
+    {
+      "id": "jazz_slide_split",
+      "name": "Jazz slide into split",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Sliding to the floor, side-on to the viewer.",
+      "torso": "Spine extended, torso upright.",
+      "head": "Head lifted, gaze forward.",
+      "arms_hands": "Arms raised in a high V.",
+      "legs_feet": "Front leg straight forward on the floor; back knee bent, shin on the floor behind.",
+      "balance": "Weight sinking into the split."
+    },
+    {
+      "id": "jazz_contraction_arms",
+      "name": "Jazz contraction, arms forward",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, side-on to the viewer.",
+      "torso": "Spine flexed into a C-curve.",
+      "head": "Head dropped forward.",
+      "arms_hands": "Arms reaching forward, hands flexed.",
+      "legs_feet": "Feet parallel, knees bent.",
+      "balance": "Weight on the heels."
+    },
+    {
+      "id": "jazz_chorus_line",
+      "name": "Chorus line kick, arms at shoulders",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing on one leg, body facing the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head level, gaze at the viewer.",
+      "arms_hands": "Arms extended straight out to the sides at shoulder height, hands flat.",
+      "legs_feet": "Supporting leg straight; other leg kicked straight forward to waist height.",
+      "balance": "Full weight on the supporting foot."
+    },
+    {
+      "id": "jazz_hitch_kick",
+      "name": "Hitch kick, mid-air",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Airborne, side-on to the viewer.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head lifted.",
+      "arms_hands": "Arms raised overhead.",
+      "legs_feet": "One leg kicked straight forward high; other leg bent beneath.",
+      "balance": "Body suspended at the peak."
+    }
+  ]
+}

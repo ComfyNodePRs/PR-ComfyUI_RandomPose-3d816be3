@@ -1,0 +1,162 @@
+{
+  "id": "judo",
+  "name": "Judo",
+  "poses": [
+    {
+      "id": "judo_ritsurei",
+      "name": "Standing bow (ritsurei)",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing side-on in a formal bow.",
+      "torso": "Spine neutral while hinging about thirty degrees at the hips.",
+      "head": "Head follows the forward-tilted spine, eyes down several feet ahead.",
+      "arms_hands": "Both arms stay near straight, hands sliding down the fronts of the thighs toward the knees, fingers together.",
+      "legs_feet": "Heels together, toes slightly apart, knees straight but unlocked.",
+      "balance": "Weight even through both flat soles."
+    },
+    {
+      "id": "judo_kumikata",
+      "name": "Grip (kumikata)",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Left side leads toward the empty space of a standing opponent.",
+      "torso": "Spine neutral with torso inclined slightly forward from the hips.",
+      "head": "Head in line with spine, eyes into the opponent's chest-height space.",
+      "arms_hands": "Left elbow bent, left fingers curved around the implied forearm at elbow height, thumb opposed; right hand open at chest height, fingers curved around an implied upper arm, wrist straight.",
+      "legs_feet": "Left foot ahead of right, knees bent about twenty degrees, heels grounded.",
+      "balance": "Weight even across both feet."
+    },
+    {
+      "id": "judo_kuzushi",
+      "name": "Off-balancing pull (kuzushi)",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Left foot leads while the torso withdraws from a standing opponent's space.",
+      "torso": "Spine neutral and slightly extended at the chest; shoulders draw back without collapsing.",
+      "head": "Head follows spine, gaze into the raised arm space.",
+      "arms_hands": "Left hand curls around an implied forearm and pulls outward; right hand cups an implied upper arm and lifts, elbows bent near ninety degrees, thumbs opposed.",
+      "legs_feet": "Right foot steps back flat, left knee bent about thirty degrees, left heel grounded.",
+      "balance": "Weight shifts onto the right foot while the left stays planted."
+    },
+    {
+      "id": "judo_seoi_entry",
+      "name": "Seoi-nage entry",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Back turns into a standing opponent's space, shoulder below the implied chest.",
+      "torso": "Spine neutral with a hip hinge about forty-five degrees; hips lower than the implied opponent's hips.",
+      "head": "Head follows the hinged spine, chin tucked slightly.",
+      "arms_hands": "Right elbow bends tightly across the chest to catch an implied upper arm; left hand pulls an implied forearm across the front, fingers curled, wrists straight.",
+      "legs_feet": "Feet parallel and shoulder-width, knees bent about ninety degrees, heels flat.",
+      "balance": "Weight shared across both flat feet beneath the implied load."
+    },
+    {
+      "id": "judo_ogoshi",
+      "name": "Hip throw mid-lift (o-goshi)",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Back and right hip enter an opponent's standing space.",
+      "torso": "Spine neutral and hinged forward about thirty degrees; right hip sits below the implied waist.",
+      "head": "Head follows the hinged spine and turns slightly left.",
+      "arms_hands": "Right arm curves around empty waist-height space, palm inward; left hand draws an implied forearm across the chest, fingers curled, thumbs opposed.",
+      "legs_feet": "Feet shoulder-width, knees bend about seventy degrees then begin extending, heels grounded.",
+      "balance": "Weight shared across both feet; hips carry the implied load."
+    },
+    {
+      "id": "judo_uchimata",
+      "name": "Inner thigh reap (uchi-mata)",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Balancing on the left foot, hips turned into an opponent's standing space.",
+      "torso": "Spine neutral in a forward hip hinge, chest angled down without rounding.",
+      "head": "Head follows the hinged spine, gaze toward the floor ahead.",
+      "arms_hands": "Left hand pulls an implied forearm across; right hand lifts at implied upper-arm height, fingers curled and wrists straight.",
+      "legs_feet": "Left knee bent about thirty degrees, left sole flat; right leg sweeps backward and upward between the implied opponent's thighs, knee nearly straight.",
+      "balance": "All weight bears through the left foot; sweeping leg stays free."
+    },
+    {
+      "id": "judo_osotogari",
+      "name": "Major outer reap (osoto-gari)",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Left side presses into an opponent's standing space.",
+      "torso": "Spine neutral with torso inclined forward from the hips.",
+      "head": "Head follows the forward torso, gaze ahead.",
+      "arms_hands": "Left hand draws an implied forearm down; right hand presses an implied upper arm backward, fingers curled and thumbs opposed.",
+      "legs_feet": "Left knee bends about thirty degrees, left foot flat beside an implied foot; right leg extends behind that space, knee nearly straight, heel sweeping back.",
+      "balance": "All weight bears through the left foot while right leg reaps."
+    },
+    {
+      "id": "judo_tai_otoshi",
+      "name": "Body drop (tai-otoshi)",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Body turns side-on in front of an opponent's standing space.",
+      "torso": "Spine neutral, rotated to pull over the extended right leg without loading the opponent onto the hip.",
+      "head": "Head turns with the shoulders, gaze toward the throwing direction.",
+      "arms_hands": "Left hand draws an implied forearm across; right hand lifts an implied upper arm, elbows bent and wrists straight.",
+      "legs_feet": "Left knee bent about sixty degrees and foot flat; right leg extends across the opponent's path with knee nearly straight and foot flat.",
+      "balance": "Weight shared across both feet, about sixty percent left and forty right; neither leg is lifted."
+    },
+    {
+      "id": "judo_side_ukemi",
+      "name": "Side breakfall",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Falling onto the left side, torso diagonal to the viewer.",
+      "torso": "Spine flexed into a rounded side landing, left shoulder and side approaching the floor.",
+      "head": "Crown points away from the landing shoulder; face turns toward the viewer, chin tucked, neck rounded with the spine and head clear of the floor.",
+      "arms_hands": "Left arm swings about forty-five degrees from the torso, open palm slapping flat; right forearm crosses the chest with fingers open.",
+      "legs_feet": "Left leg extends diagonally, right knee bent about ninety degrees with right sole ready to meet the floor.",
+      "balance": "Impact spreads across left arm, side and right sole, never the head."
+    },
+    {
+      "id": "judo_forward_roll",
+      "name": "Forward roll breakfall",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Rolling diagonally over the right shoulder.",
+      "torso": "Spine rounded into flexion from shoulder through back.",
+      "head": "Crown points toward the floor ahead of the right shoulder; face turns left away from contact, seen in profile by the viewer, chin tucked, neck rounded with the spine.",
+      "arms_hands": "Right arm curves forward, palm edge pressing into the floor with fingers together; left arm bends across the chest, hand open.",
+      "legs_feet": "Right knee tucked below the chest, left leg bent behind with toes pushing off the floor.",
+      "balance": "Weight transfers from the right shoulder across the rounded back to the hips."
+    },
+    {
+      "id": "judo_kesa_gatame",
+      "name": "Scarf hold (kesa-gatame)",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Seated beside the empty space of a supine opponent, chest turned across it.",
+      "torso": "Spine neutral with a slight forward lean over the implied chest.",
+      "head": "Head follows the forward-leaning spine, gaze toward the implied shoulder.",
+      "arms_hands": "Right arm curves around implied neck space; left hand cups an implied forearm close to the ribs, fingers curled, elbows tight.",
+      "legs_feet": "Right leg extends diagonally forward; left knee bends about ninety degrees behind, both feet grounded.",
+      "balance": "Weight spreads across the right hip and both feet, with chest pressure toward the empty space."
+    },
+    {
+      "id": "judo_zarei",
+      "name": "Kneeling bow (zarei)",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Kneeling toward the viewer in a formal bow.",
+      "torso": "Spine neutral with hips hinging forward about thirty degrees.",
+      "head": "Head follows the inclined spine, gaze down between the hands.",
+      "arms_hands": "Both hands flat on the floor ahead of the knees, fingers together and angled inward, elbows softly bent.",
+      "legs_feet": "Knees spaced about two fists apart, shins and tops of both feet on the floor, hips resting on heels.",
+      "balance": "Weight shared by shins, feet and hands as the torso inclines."
+    },
+    {
+      "id": "ma_judo_ready",
+      "name": "Judo ready stance (shizen-hontai)",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing square to the viewer in a natural stance.",
+      "torso": "Spine neutral and upright over the pelvis.",
+      "head": "Head stacked over spine, gaze level.",
+      "arms_hands": "Arms hang slightly forward, elbows bent about twenty degrees, hands open with fingers relaxed and thumbs free, wrists neutral.",
+      "legs_feet": "Feet shoulder-width apart, knees softly bent about ten degrees, both soles flat.",
+      "balance": "Weight even across both feet."
+    }
+  ]
+}

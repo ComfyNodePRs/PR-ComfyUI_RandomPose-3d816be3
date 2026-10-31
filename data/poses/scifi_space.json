@@ -1,0 +1,203 @@
+{
+  "id": "scifi_space",
+  "name": "Sci-fi and space",
+  "group": "cinematic",
+  "poses": [
+    {
+      "id": "sf_zero_g",
+      "name": "Zero-g neutral body posture",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Floating without external contact.",
+      "torso": "Spine follows a relaxed C curve with mild hip flexion.",
+      "head": "Head and neck angle slightly forward relative to the curved upper spine.",
+      "arms_hands": "Upper arms float about 40 degrees forward of the torso, elbows flexed about 120 degrees, forearms and open hands forward, fingers loosely curved.",
+      "legs_feet": "Hips and knees flex loosely, roughly 125 and 130 degrees; feet drift below and slightly apart with relaxed ankles.",
+      "balance": "No support contact in microgravity; limbs remain relaxed around the torso."
+    },
+    {
+      "id": "sf_spacewalk_rail",
+      "name": "Spacewalk gripping a handrail",
+      "framing": "full_body",
+      "props": [
+        "handrail"
+      ],
+      "orientation": "Floating.",
+      "torso": "Spine neutral.",
+      "head": "Head turned; neck follows the spinal curve.",
+      "arms_hands": "Near hand wraps the handrail with four fingers and opposing thumb, wrist straight; far arm extends toward another hold with fingers open.",
+      "legs_feet": "Hips and knees bend loosely, feet float behind at different heights.",
+      "balance": "Near hand anchors the body to the handrail; feet carry no load."
+    },
+    {
+      "id": "sf_tumbling",
+      "name": "Tumbling head over heels",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Rotating.",
+      "torso": "Spine flexed.",
+      "head": "As the body rolls head over heels, the crown points toward the feet; face turns toward the knees, briefly upside down to the viewer, chin tucked and neck following the rounded spine.",
+      "arms_hands": "Both elbows bend about 90 degrees, palms near the chest, fingers open.",
+      "legs_feet": "Both hips and knees flex about 90 degrees, feet clear of any surface.",
+      "balance": "No contact in microgravity; tucked limbs reduce rotational inertia."
+    },
+    {
+      "id": "sf_push_off",
+      "name": "Pushing off a wall to glide",
+      "framing": "full_body",
+      "props": [
+        "wall"
+      ],
+      "orientation": "Horizontal.",
+      "torso": "Spine neutral.",
+      "head": "Crown points ahead along the horizontal body; face points forward in profile to the viewer, chin neutral and neck aligned with the spine.",
+      "arms_hands": "Both palms open ahead of the head, elbows soft, fingers spread.",
+      "legs_feet": "Both feet press a vertical surface with knees bent about 90 degrees, then extend together and leave it.",
+      "balance": "Feet supply the brief push; body glides without contact afterward."
+    },
+    {
+      "id": "sf_plant_flag",
+      "name": "Planting a flag",
+      "framing": "full_body",
+      "props": [
+        "flag"
+      ],
+      "orientation": "Standing.",
+      "torso": "Spine flexed.",
+      "head": "Head down; neck follows the spinal curve.",
+      "arms_hands": "Upper hand wraps the flag pole near chest height and lower hand wraps near the waist, thumbs opposing, wrists straight; pole nearly vertical.",
+      "legs_feet": "Feet wide, knees bent 40 degrees, soles flat.",
+      "balance": "Both feet bear weight and resist the downward push through the flag pole."
+    },
+    {
+      "id": "sf_low_g_leap",
+      "name": "Low-gravity bounding leap",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Airborne.",
+      "torso": "Spine neutral.",
+      "head": "Head forward; neck follows the spinal curve.",
+      "arms_hands": "Lead arm reaches forward, rear arm back, elbows soft and palms open.",
+      "legs_feet": "Lead leg reaches forward with knee bent 40 degrees; rear leg trails, toes down.",
+      "balance": "Airborne after rear-foot push; no contact until the lead-foot landing."
+    },
+    {
+      "id": "sf_console",
+      "name": "Piloting at a console",
+      "framing": "upper_body",
+      "props": [
+        "console"
+      ],
+      "orientation": "Seated.",
+      "torso": "Spine flexed.",
+      "head": "Eyes forward; neck follows the spinal curve.",
+      "arms_hands": "Both hands rest on separate console controls, fingers curved over their edges, thumbs opposing, wrists straight; elbows bent 90 degrees.",
+      "legs_feet": "",
+      "balance": "Seat supports the torso; shoulders lean forward over the controls."
+    },
+    {
+      "id": "sf_hologram",
+      "name": "Swiping an unseen display",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head turns to track the near fingertips; neck rotates above the neutral spine.",
+      "arms_hands": "Near hand sweeps across empty space at chest height, index and middle fingers extended, other fingers curled; far hand rests near the ribs.",
+      "legs_feet": "",
+      "balance": "Shoulders stay level as the near arm crosses the body."
+    },
+    {
+      "id": "sf_blaster",
+      "name": "Aiming a blaster two-handed",
+      "framing": "upper_body",
+      "props": [
+        "blaster"
+      ],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Eye over the sights; neck follows the spinal curve.",
+      "arms_hands": "Firing hand wraps the blaster grip with index straight along the frame outside the guard; support fingers wrap the firing hand, thumbs forward, wrists straight, muzzle level.",
+      "legs_feet": "",
+      "balance": "Shoulders align behind the two-handed hold."
+    },
+    {
+      "id": "sf_scanning",
+      "name": "Crouched scanning terrain",
+      "framing": "full_body",
+      "props": [
+        "handheld scanner"
+      ],
+      "orientation": "Crouched.",
+      "torso": "Spine flexed.",
+      "head": "Eyes on the device; neck follows the spinal curve.",
+      "arms_hands": "Working hand wraps the handheld scanner with fingers and opposing thumb, wrist straight; free hand rests open on the front thigh.",
+      "legs_feet": "Rear knee and shin on floor; lead foot flat with knee bent 90 degrees.",
+      "balance": "Rear shin and lead foot bear weight; free hand adds light support on the thigh."
+    },
+    {
+      "id": "sf_cryo",
+      "name": "Cryo-sleep upright",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing.",
+      "torso": "Spine neutral, ribs stacked over the pelvis and shoulders settled back.",
+      "head": "Eyes closed; neck follows the spinal curve.",
+      "arms_hands": "Forearms cross over the chest, hands resting open on opposite shoulders, elbows close.",
+      "legs_feet": "Feet hip-width apart, knees soft, soles flat.",
+      "balance": "Both feet bear weight beneath the pelvis."
+    },
+    {
+      "id": "sf_cryo_wake",
+      "name": "Waking from cryo, stumbling",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Stumbling forward.",
+      "torso": "Spine flexed.",
+      "head": "Head down; neck follows the spinal curve.",
+      "arms_hands": "Both arms reach ahead, elbows bent about 30 degrees, palms open.",
+      "legs_feet": "One foot stumbles forward flat, knee bending 60 degrees; rear toes drag behind.",
+      "balance": "Lead foot briefly catches weight while rear toes provide a second contact."
+    },
+    {
+      "id": "sf_viewport",
+      "name": "Gazing out a viewport",
+      "framing": "upper_body",
+      "props": [
+        "viewport"
+      ],
+      "orientation": "Facing out.",
+      "torso": "Spine neutral.",
+      "head": "Head level; neck follows the spinal curve.",
+      "arms_hands": "Near palm rests flat on the viewport, fingers spread and wrist extended; far hand hangs open.",
+      "legs_feet": "",
+      "balance": "Shoulders lean gently toward the palm, with no weight borne by the glass."
+    },
+    {
+      "id": "sf_bridge_salute",
+      "name": "Starship bridge fist-to-chest salute",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head level; neck follows the spinal curve.",
+      "arms_hands": "Right fist touches the upper chest, thumb outside the curled fingers, elbow bent 90 degrees; left arm hangs open at the side.",
+      "legs_feet": "",
+      "balance": "Shoulders remain level and square to the viewer."
+    },
+    {
+      "id": "sf_energy_sword",
+      "name": "Energy sword guard",
+      "framing": "full_body",
+      "props": [
+        "energy sword"
+      ],
+      "orientation": "Stance.",
+      "torso": "Spine neutral.",
+      "head": "Eyes forward; neck follows the spinal curve.",
+      "arms_hands": "Front hand wraps the energy sword hilt near the guard, rear hand wraps beneath it, thumbs opposing fingers, wrists straight; blade angled up across the body.",
+      "legs_feet": "Front foot flat with knee bent 50 degrees; rear foot back flat with knee soft.",
+      "balance": "Both feet carry weight, slightly more over the front foot."
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "mood_confident",
+  "name": "Mood: confident",
+  "group": "mood",
+  "poses": [
+    {
+      "id": "emo_confident_hands_behind",
+      "name": "Confident, hands behind the back",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, facing the viewer.",
+      "torso": "Spine extended slightly, chest out.",
+      "head": "Chin raised, gaze direct.",
+      "arms_hands": "Hands clasped behind the back at the waist.",
+      "legs_feet": "Feet apart.",
+      "balance": "Weight even."
+    },
+    {
+      "id": "conf_hands_on_hips",
+      "name": "Hands on hips, chin up",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, facing the viewer.",
+      "torso": "Spine extended, chest out.",
+      "head": "Chin raised, gaze direct.",
+      "arms_hands": "Both hands on the hips, elbows out.",
+      "legs_feet": "Feet shoulder-width apart.",
+      "balance": "Weight even."
+    },
+    {
+      "id": "conf_lean_back_crossed",
+      "name": "Leaning back, arms crossed, smirk",
+      "framing": "full_body",
+      "props": [
+        "wall"
+      ],
+      "orientation": "Back against a wall, facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head tilted, half smile.",
+      "arms_hands": "Arms crossed loosely.",
+      "legs_feet": "One foot crossed over the other.",
+      "balance": "Weight on the wall."
+    },
+    {
+      "id": "conf_striding",
+      "name": "Striding forward",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Walking toward the viewer.",
+      "torso": "Spine extended, shoulders back.",
+      "head": "Chin up, gaze forward.",
+      "arms_hands": "Arms swinging fully.",
+      "legs_feet": "Long stride.",
+      "balance": "Weight forward."
+    },
+    {
+      "id": "conf_steepled_fingers",
+      "name": "Confident steeple",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Seated, facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head level, gaze direct.",
+      "arms_hands": "Fingertips of both hands touching in a steeple at chest height.",
+      "legs_feet": "",
+      "balance": "Shoulders relaxed."
+    },
+    {
+      "id": "conf_wide_seated",
+      "name": "Seated wide, arm over the chair",
+      "framing": "full_body",
+      "props": [
+        "chair"
+      ],
+      "orientation": "Seated, facing the viewer.",
+      "torso": "Spine extended, leaning back.",
+      "head": "Chin up.",
+      "arms_hands": "One arm draped over the chair back.",
+      "legs_feet": "Knees apart, one ankle on the other knee.",
+      "balance": "Weight back."
+    },
+    {
+      "id": "conf_thumbs_in_hips",
+      "name": "Standing tall, thumbs at the hips",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, facing the viewer.",
+      "torso": "Spine extended.",
+      "head": "Chin up.",
+      "arms_hands": "Thumbs hooked at the front of the hips, fingers pointing down.",
+      "legs_feet": "Feet apart.",
+      "balance": "Weight even."
+    },
+    {
+      "id": "conf_chin_up_profile",
+      "name": "Chin-up profile",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Profile to the viewer.",
+      "torso": "Spine extended.",
+      "head": "Chin raised, eyes forward.",
+      "arms_hands": "Arms relaxed at the sides.",
+      "legs_feet": "",
+      "balance": "Shoulders back."
+    }
+  ]
+}

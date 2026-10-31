@@ -1,0 +1,171 @@
+{
+  "id": "lying_reclining",
+  "name": "Lying and reclining",
+  "poses": [
+    {
+      "id": "supine_one_knee_bent",
+      "name": "Lying on the back, one knee bent",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Lying supine, body side-on to the viewer.",
+      "torso": "Spine neutral; back flat on the floor.",
+      "head": "Crown points away along the floor; face angles up in profile to the viewer, chin neutral, neck aligned with the spine, eyes closed.",
+      "arms_hands": "Arms relaxed at the sides, palms up.",
+      "legs_feet": "One leg straight; the other knee bent with that foot flat beside the straight knee.",
+      "balance": "Whole body resting on the back."
+    },
+    {
+      "id": "supine_hands_behind_head",
+      "name": "Lying on the back, hands behind the head",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Lying supine, body side-on to the viewer.",
+      "torso": "Spine neutral; back flat, chest open.",
+      "head": "Crown points away along the floor; face angles up in profile to the viewer, chin neutral, neck aligned with the spine and cradled in the hands.",
+      "arms_hands": "Fingers interlaced behind the head, elbows open wide on the floor.",
+      "legs_feet": "Legs straight, ankles crossed.",
+      "balance": "Whole body resting on the back."
+    },
+    {
+      "id": "supine_sprawled",
+      "name": "Sprawled on the back, limbs spread",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Lying supine, viewed from above.",
+      "torso": "Spine rotated; back flat, torso slightly twisted.",
+      "head": "Crown points away along the floor; face turns toward the viewer from the twisted torso, chin neutral, neck gently rotated from the spine, eyes closed.",
+      "arms_hands": "Arms flung out wide, one above the shoulder and one at waist level, palms up.",
+      "legs_feet": "Legs spread apart, one knee bent and fallen outward.",
+      "balance": "Whole body slack, resting flat."
+    },
+    {
+      "id": "supine_starfish",
+      "name": "Starfish, arms and legs spread evenly",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Lying supine, viewed from directly above.",
+      "torso": "Spine neutral; back flat, torso straight.",
+      "head": "Crown points away along the floor; face points up toward the viewer above, chin neutral, neck aligned with the straight spine, eyes closed.",
+      "arms_hands": "Arms spread out in a wide V above shoulder height, palms up.",
+      "legs_feet": "Legs spread in a wide V, toes falling outward.",
+      "balance": "Whole body resting flat and symmetric."
+    },
+    {
+      "id": "side_lying_head_propped",
+      "name": "Side-lying, head propped on a hand",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Lying on one side, body side-on to the viewer, front facing the viewer.",
+      "torso": "Spine neutral; torso straight along the floor, hips stacked.",
+      "head": "Crown points away along the floor; face turns toward the viewer, chin neutral, neck aligned with the side-lying spine and supported at the temple.",
+      "arms_hands": "Lower elbow on the floor, forearm vertical, palm supporting the temple; upper hand on the floor in front of the chest.",
+      "legs_feet": "Legs extended and stacked, top knee bent slightly forward.",
+      "balance": "Weight on the lower hip and elbow."
+    },
+    {
+      "id": "side_lying_fetal",
+      "name": "Fetal curl on the side",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Lying on one side, body side-on to the viewer.",
+      "torso": "Spine curled forward into a C.",
+      "head": "Crown points toward the drawn knees; face angles down in profile to the viewer, chin tucked, neck rounded with the spine, eyes closed.",
+      "arms_hands": "Arms folded against the chest, hands tucked under the chin.",
+      "legs_feet": "Knees drawn up toward the chest, feet together.",
+      "balance": "Weight on the lower side."
+    },
+    {
+      "id": "side_lying_arm_pillow",
+      "name": "Side-lying with the lower arm as a pillow",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Lying on one side, front facing the viewer.",
+      "torso": "Spine neutral; torso relaxed, slightly rolled forward.",
+      "head": "Crown points along the extended lower arm; face turns toward the viewer with cheek on the arm, chin neutral, neck aligned with the spine, eyes closed.",
+      "arms_hands": "Lower arm extended along the floor above the head; upper hand resting on the floor in front of the waist.",
+      "legs_feet": "Lower leg straight; upper knee bent and resting forward on the floor.",
+      "balance": "Weight on the lower side and upper knee."
+    },
+    {
+      "id": "prone_reading_book",
+      "name": "Lying on the stomach reading",
+      "framing": "full_body",
+      "props": [
+        "open book"
+      ],
+      "orientation": "Lying prone, body side-on to the viewer.",
+      "torso": "Spine extended; chest raised on the elbows, back gently arched.",
+      "head": "Crown points forward along the raised chest; face angles down toward the book in profile to the viewer, chin slightly tucked, neck following the back arch.",
+      "arms_hands": "Elbows on the floor either side of an open book, one hand holding a page.",
+      "legs_feet": "Knees bent, lower legs raised and swaying, feet relaxed.",
+      "balance": "Weight on the hips and elbows."
+    },
+    {
+      "id": "legs_up_wall",
+      "name": "Lying with legs up a wall",
+      "framing": "full_body",
+      "props": [
+        "wall"
+      ],
+      "orientation": "Lying supine, body side-on to the viewer, hips at the base of a wall.",
+      "torso": "Spine neutral; back flat on the floor.",
+      "head": "Crown points away along the floor beneath the raised legs; face angles up in profile to the viewer, chin neutral, neck aligned with the spine, eyes closed.",
+      "arms_hands": "Arms open to the sides, palms up.",
+      "legs_feet": "Legs straight and together, resting vertically up the wall, heels against it.",
+      "balance": "Weight on the back and hips."
+    },
+    {
+      "id": "sofa_recline_head_on_armrest",
+      "name": "Reclining along a sofa",
+      "framing": "full_body",
+      "props": [
+        "sofa"
+      ],
+      "orientation": "Lying lengthwise on a sofa, body side-on to the viewer.",
+      "torso": "Spine neutral; back resting against the cushions, torso half reclined.",
+      "head": "Crown points toward the sofa armrest; face turns toward the viewer, chin neutral, neck aligned with the reclined spine.",
+      "arms_hands": "One arm draped over the edge, hand dangling; the other hand resting on the chest.",
+      "legs_feet": "Legs extended along the seat, one knee bent up.",
+      "balance": "Weight sunk into the cushions."
+    },
+    {
+      "id": "bed_lying_on_back_pillow",
+      "name": "Lying on a bed, head on the pillow",
+      "framing": "full_body",
+      "props": [
+        "bed",
+        "pillow"
+      ],
+      "orientation": "Lying supine on a bed, body side-on to the viewer.",
+      "torso": "Spine neutral; back flat on the mattress.",
+      "head": "Crown points away along the mattress; face turns slightly toward the viewer, chin neutral, neck aligned with the spine on the pillow, eyes open.",
+      "arms_hands": "One arm bent above the head on the pillow; the other arm resting across the stomach.",
+      "legs_feet": "Legs straight, slightly apart.",
+      "balance": "Weight sunk into the mattress."
+    },
+    {
+      "id": "sunbathing_on_back",
+      "name": "Sunbathing on the back",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Lying supine, body side-on to the viewer.",
+      "torso": "Spine neutral; back flat, chest open.",
+      "head": "Crown points away along the ground; face angles up in profile to the viewer, chin slightly lifted, neck aligned with the spine, eyes closed.",
+      "arms_hands": "Arms resting along the sides, palms down.",
+      "legs_feet": "Legs straight, one knee raised slightly.",
+      "balance": "Whole body at rest."
+    },
+    {
+      "id": "supine_propped_on_elbows",
+      "name": "Reclining on the back, propped on elbows",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Lying supine, body side-on to the viewer.",
+      "torso": "Spine neutral; upper back raised off the floor on the elbows.",
+      "head": "Crown points up from the raised upper back; face angles down the body in profile to the viewer, chin slightly tucked, neck aligned with the spine.",
+      "arms_hands": "Elbows on the floor under the shoulders, forearms flat, hands pointing forward.",
+      "legs_feet": "Legs straight, ankles crossed.",
+      "balance": "Weight on the elbows and hips."
+    }
+  ]
+}

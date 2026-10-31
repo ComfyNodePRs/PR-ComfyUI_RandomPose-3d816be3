@@ -1,0 +1,705 @@
+[
+  {
+    "id": "g_pointing_forward",
+    "name": "Pointing forward",
+    "tone": "neutral",
+    "hand": "right",
+    "framings": [
+      "upper_body",
+      "full_body",
+      "hands"
+    ],
+    "text": "Right arm extended, palm facing down, index finger straight and pointing forward, middle, ring, and little fingers curled into the palm, thumb resting over the middle finger, wrist straight."
+  },
+  {
+    "id": "g_pointing_up",
+    "name": "Pointing up",
+    "tone": "neutral",
+    "hand": "right",
+    "framings": [
+      "upper_body",
+      "full_body",
+      "hands"
+    ],
+    "text": "Right hand raised beside the head, palm facing forward, index finger straight up, middle, ring, and little fingers curled, thumb over the middle finger, wrist straight."
+  },
+  {
+    "id": "g_pointing_at_viewer",
+    "name": "Pointing at the viewer",
+    "tone": "neutral",
+    "hand": "right",
+    "framings": [
+      "upper_body",
+      "full_body",
+      "hands"
+    ],
+    "text": "Right arm extended toward the viewer, index finger aimed straight at the viewer, middle, ring, and little fingers curled, thumb tucked over the middle finger, palm facing down."
+  },
+  {
+    "id": "g_open_palms_forward",
+    "name": "Open palms forward",
+    "tone": "neutral",
+    "hand": "both",
+    "framings": [
+      "upper_body",
+      "full_body"
+    ],
+    "text": "Both hands raised to chest height, palms facing the viewer, all five fingers of each hand extended and slightly spread, thumbs out to the sides, wrists straight."
+  },
+  {
+    "id": "g_fists_clenched",
+    "name": "Fists clenched",
+    "tone": "neutral",
+    "hand": "both",
+    "framings": [
+      "upper_body",
+      "full_body",
+      "hands"
+    ],
+    "text": "Both hands closed into fists, four fingers curled tightly into each palm, thumbs wrapped across the outside of the index and middle fingers, wrists straight."
+  },
+  {
+    "id": "g_anjali_mudra",
+    "name": "Prayer hands (anjali mudra)",
+    "tone": "neutral",
+    "hand": "both",
+    "framings": [
+      "upper_body",
+      "full_body",
+      "hands"
+    ],
+    "text": "Palms pressed flat together at the center of the chest, all ten fingers straight and touching their pairs, fingertips pointing up, thumbs resting against the sternum."
+  },
+  {
+    "id": "g_hand_framing_face",
+    "name": "Hand framing the face",
+    "tone": "neutral",
+    "hand": "right",
+    "framings": [
+      "upper_body"
+    ],
+    "text": "Right hand raised beside the face, palm toward the cheek, thumb under the jaw, index finger along the cheekbone, middle, ring, and little fingers loosely curved, wrist bent back slightly."
+  },
+  {
+    "id": "g_thumbs_up",
+    "name": "Thumbs up",
+    "tone": "friendly",
+    "hand": "right",
+    "framings": [
+      "upper_body",
+      "full_body",
+      "hands"
+    ],
+    "text": "Right fist at chest height, thumb extended straight up, index, middle, ring, and little fingers curled into the palm, knuckles facing sideways."
+  },
+  {
+    "id": "g_thumbs_down",
+    "name": "Thumbs down",
+    "tone": "neutral",
+    "hand": "right",
+    "framings": [
+      "upper_body",
+      "full_body",
+      "hands"
+    ],
+    "text": "Right fist at chest height, thumb extended straight down, index, middle, ring, and little fingers curled into the palm, knuckles facing sideways."
+  },
+  {
+    "id": "g_peace_v",
+    "name": "Peace sign (V)",
+    "tone": "friendly",
+    "hand": "right",
+    "framings": [
+      "upper_body",
+      "full_body",
+      "hands"
+    ],
+    "text": "Right hand raised, palm facing the viewer, index and middle fingers extended and spread in a V, ring and little fingers curled, thumb holding them down."
+  },
+  {
+    "id": "g_ok_sign",
+    "name": "OK sign",
+    "tone": "friendly",
+    "hand": "right",
+    "framings": [
+      "upper_body",
+      "full_body",
+      "hands"
+    ],
+    "text": "Right hand raised, palm facing the viewer, thumb tip touching the index fingertip in a circle, middle, ring, and little fingers extended and slightly spread."
+  },
+  {
+    "id": "g_count_0",
+    "name": "Count zero",
+    "tone": "neutral",
+    "hand": "right",
+    "framings": [
+      "upper_body",
+      "hands"
+    ],
+    "text": "Right hand raised, all four fingertips curved to meet the thumb tip forming an O, palm facing sideways."
+  },
+  {
+    "id": "g_count_1",
+    "name": "Count one",
+    "tone": "neutral",
+    "hand": "right",
+    "framings": [
+      "upper_body",
+      "hands"
+    ],
+    "text": "Right hand raised, palm facing the viewer, index finger extended up, middle, ring, and little fingers curled, thumb folded over them."
+  },
+  {
+    "id": "g_count_2",
+    "name": "Count two",
+    "tone": "neutral",
+    "hand": "right",
+    "framings": [
+      "upper_body",
+      "hands"
+    ],
+    "text": "Right hand raised, palm facing the viewer, index and middle fingers extended up, ring and little fingers curled, thumb folded over them."
+  },
+  {
+    "id": "g_count_3",
+    "name": "Count three",
+    "tone": "neutral",
+    "hand": "right",
+    "framings": [
+      "upper_body",
+      "hands"
+    ],
+    "text": "Right hand raised, palm facing the viewer, index, middle, and ring fingers extended up, little finger curled under the thumb."
+  },
+  {
+    "id": "g_count_4",
+    "name": "Count four",
+    "tone": "neutral",
+    "hand": "right",
+    "framings": [
+      "upper_body",
+      "hands"
+    ],
+    "text": "Right hand raised, palm facing the viewer, index, middle, ring, and little fingers extended up, thumb folded across the palm."
+  },
+  {
+    "id": "g_count_5",
+    "name": "Count five",
+    "tone": "neutral",
+    "hand": "right",
+    "framings": [
+      "upper_body",
+      "hands"
+    ],
+    "text": "Right hand raised, palm facing the viewer, all five fingers extended and spread, thumb out to the side."
+  },
+  {
+    "id": "g_count_6",
+    "name": "Count six",
+    "tone": "neutral",
+    "hand": "both",
+    "framings": [
+      "upper_body",
+      "hands"
+    ],
+    "text": "Right hand open with all five fingers spread; left hand beside it with only the index finger extended, other left fingers curled, thumb over them; both palms facing the viewer."
+  },
+  {
+    "id": "g_count_7",
+    "name": "Count seven",
+    "tone": "neutral",
+    "hand": "both",
+    "framings": [
+      "upper_body",
+      "hands"
+    ],
+    "text": "Right hand open with all five fingers spread; left hand with index and middle fingers extended, ring and little fingers curled, thumb over them; both palms facing the viewer."
+  },
+  {
+    "id": "g_count_8",
+    "name": "Count eight",
+    "tone": "neutral",
+    "hand": "both",
+    "framings": [
+      "upper_body",
+      "hands"
+    ],
+    "text": "Right hand open with all five fingers spread; left hand with index, middle, and ring fingers extended, little finger curled under the thumb; both palms facing the viewer."
+  },
+  {
+    "id": "g_count_9",
+    "name": "Count nine",
+    "tone": "neutral",
+    "hand": "both",
+    "framings": [
+      "upper_body",
+      "hands"
+    ],
+    "text": "Right hand open with all five fingers spread; left hand with four fingers extended and the thumb folded across the palm; both palms facing the viewer."
+  },
+  {
+    "id": "g_count_10",
+    "name": "Count ten",
+    "tone": "neutral",
+    "hand": "both",
+    "framings": [
+      "upper_body",
+      "hands"
+    ],
+    "text": "Both hands raised side by side, palms facing the viewer, all ten fingers extended and spread."
+  },
+  {
+    "id": "g_fist",
+    "name": "Single fist",
+    "tone": "neutral",
+    "hand": "right",
+    "framings": [
+      "upper_body",
+      "hands"
+    ],
+    "text": "Right hand closed, four fingers curled into the palm, thumb across the middle phalanges of the index and middle fingers, wrist straight."
+  },
+  {
+    "id": "g_open_wave",
+    "name": "Open wave",
+    "tone": "friendly",
+    "hand": "right",
+    "framings": [
+      "upper_body",
+      "full_body"
+    ],
+    "text": "Right arm raised, elbow bent ninety degrees, palm facing the viewer, all five fingers extended and spread, wrist tilted mid-wave."
+  },
+  {
+    "id": "g_pinch",
+    "name": "Pinch",
+    "tone": "neutral",
+    "hand": "right",
+    "framings": [
+      "upper_body",
+      "hands"
+    ],
+    "text": "Right thumb tip and index fingertip pressed together, middle, ring, and little fingers loosely curled, palm facing sideways."
+  },
+  {
+    "id": "g_finger_gun",
+    "name": "Finger gun",
+    "tone": "friendly",
+    "hand": "right",
+    "framings": [
+      "upper_body",
+      "hands"
+    ],
+    "text": "Right index finger extended forward, thumb pointing straight up, middle, ring, and little fingers curled into the palm, palm facing sideways."
+  },
+  {
+    "id": "g_rock_horns",
+    "name": "Rock horns",
+    "tone": "neutral",
+    "hand": "right",
+    "framings": [
+      "upper_body",
+      "full_body",
+      "hands"
+    ],
+    "text": "Right hand raised, palm facing away from the viewer, index and little fingers extended up, middle and ring fingers curled down and held by the thumb."
+  },
+  {
+    "id": "g_heart_hands",
+    "name": "Heart hands",
+    "tone": "friendly",
+    "hand": "both",
+    "framings": [
+      "upper_body",
+      "hands"
+    ],
+    "text": "Both hands at chest height, index fingers curved and touching at the top, other curled fingers following them, thumbs touching at the bottom tips, forming a heart shape."
+  },
+  {
+    "id": "g_finger_heart",
+    "name": "Finger heart",
+    "tone": "friendly",
+    "hand": "right",
+    "framings": [
+      "upper_body",
+      "hands"
+    ],
+    "text": "Right thumb and index finger crossed at the tips to form a small heart, middle, ring, and little fingers curled into the palm, palm facing the viewer."
+  },
+  {
+    "id": "g_shush",
+    "name": "Shushing",
+    "tone": "neutral",
+    "hand": "right",
+    "framings": [
+      "upper_body"
+    ],
+    "text": "Right index finger pressed vertically against the closed lips, middle, ring, and little fingers curled, thumb tucked under the chin."
+  },
+  {
+    "id": "g_hand_on_chin",
+    "name": "Hand on the chin, thinking",
+    "tone": "neutral",
+    "hand": "right",
+    "framings": [
+      "upper_body"
+    ],
+    "text": "Right thumb under the jaw, index finger curled along the cheek, middle, ring, and little fingers curled under the chin, elbow supported."
+  },
+  {
+    "id": "g_crossed_fingers",
+    "name": "Crossed fingers",
+    "tone": "friendly",
+    "hand": "right",
+    "framings": [
+      "upper_body",
+      "hands"
+    ],
+    "text": "Right hand raised, middle finger crossed over the back of the index finger, ring and little fingers curled, thumb holding them, palm facing the viewer."
+  },
+  {
+    "id": "g_salute",
+    "name": "Salute",
+    "tone": "neutral",
+    "hand": "right",
+    "framings": [
+      "upper_body",
+      "full_body"
+    ],
+    "text": "Right hand at the brow, all fingers and thumb straight and joined, palm facing down, fingertip touching just above the outer eye, wrist straight."
+  },
+  {
+    "id": "g_beckon",
+    "name": "Beckoning",
+    "tone": "friendly",
+    "hand": "right",
+    "framings": [
+      "upper_body",
+      "hands"
+    ],
+    "text": "Right hand forward, palm up, index finger curling toward the palm in a come-here motion, other fingers curled, thumb relaxed."
+  },
+  {
+    "id": "g_gyan_mudra",
+    "name": "Gyan mudra",
+    "tone": "neutral",
+    "hand": "both",
+    "framings": [
+      "upper_body",
+      "full_body",
+      "hands"
+    ],
+    "text": "Each hand resting palm up on the knee, thumb tip touching the index fingertip in a circle, middle, ring, and little fingers extended and relaxed."
+  },
+  {
+    "id": "g_chin_mudra",
+    "name": "Chin mudra",
+    "tone": "neutral",
+    "hand": "both",
+    "framings": [
+      "upper_body",
+      "full_body",
+      "hands"
+    ],
+    "text": "Each hand resting palm down on the knee, thumb tip touching the index fingertip, middle, ring, and little fingers extended."
+  },
+  {
+    "id": "g_dhyana_mudra",
+    "name": "Dhyana mudra",
+    "tone": "neutral",
+    "hand": "both",
+    "framings": [
+      "upper_body",
+      "full_body",
+      "hands"
+    ],
+    "text": "Hands resting in the lap palm up, right hand on top of the left, fingers extended, thumb tips touching to form a triangle."
+  },
+  {
+    "id": "g_shaka",
+    "name": "Shaka (hang loose)",
+    "tone": "friendly",
+    "hand": "right",
+    "framings": [
+      "upper_body",
+      "hands"
+    ],
+    "text": "Right hand raised, thumb and little finger extended out, index, middle, and ring fingers curled into the palm, palm facing the viewer, wrist rocking."
+  },
+  {
+    "id": "g_vulcan_salute",
+    "name": "Split-finger salute",
+    "tone": "friendly",
+    "hand": "right",
+    "framings": [
+      "upper_body",
+      "hands"
+    ],
+    "text": "Right hand raised, palm facing the viewer, fingers extended, index and middle fingers held together, ring and little fingers held together, a gap between the middle and ring fingers, thumb out."
+  },
+  {
+    "id": "g_pinky_promise",
+    "name": "Pinky promise offered",
+    "tone": "friendly",
+    "hand": "right",
+    "framings": [
+      "upper_body",
+      "hands"
+    ],
+    "text": "Right hand forward, little finger extended and hooked, index, middle, and ring fingers curled, thumb over them."
+  },
+  {
+    "id": "g_steeple",
+    "name": "Steepled fingers",
+    "tone": "neutral",
+    "hand": "both",
+    "framings": [
+      "upper_body",
+      "hands"
+    ],
+    "text": "Fingertips of both hands touching in pairs, palms apart, fingers straight, thumbs touching, forming a steeple at chest height."
+  },
+  {
+    "id": "g_interlaced",
+    "name": "Hands clasped, fingers interlaced",
+    "tone": "neutral",
+    "hand": "both",
+    "framings": [
+      "upper_body",
+      "hands"
+    ],
+    "text": "All ten fingers interlaced, palms together, thumbs crossed on top, hands at waist height."
+  },
+  {
+    "id": "g_fist_bump",
+    "name": "Fist bump extended",
+    "tone": "friendly",
+    "hand": "right",
+    "framings": [
+      "upper_body"
+    ],
+    "text": "Right fist pushed forward at chest height, knuckles facing the viewer, thumb wrapped across the fingers."
+  },
+  {
+    "id": "g_high_five",
+    "name": "High-five open palm",
+    "tone": "friendly",
+    "hand": "right",
+    "framings": [
+      "upper_body",
+      "full_body"
+    ],
+    "text": "Right arm raised above the shoulder, palm facing forward, all five fingers extended and spread."
+  },
+  {
+    "id": "g_stop_palm",
+    "name": "Stop, palm out",
+    "tone": "neutral",
+    "hand": "right",
+    "framings": [
+      "upper_body",
+      "full_body"
+    ],
+    "text": "Right arm extended straight forward, wrist bent back ninety degrees, palm facing the viewer, all five fingers together and straight."
+  },
+  {
+    "id": "g_finger_snap",
+    "name": "Finger snap",
+    "tone": "neutral",
+    "hand": "right",
+    "framings": [
+      "upper_body",
+      "hands"
+    ],
+    "text": "Right middle finger just snapped off the thumb into the base of the palm, index finger relaxed, ring and little fingers curled."
+  },
+  {
+    "id": "g_finger_frame",
+    "name": "Finger frame rectangle",
+    "tone": "neutral",
+    "hand": "both",
+    "framings": [
+      "upper_body",
+      "hands"
+    ],
+    "text": "Right thumb pointing down and index finger pointing sideways, left thumb up and index sideways, the two L shapes forming a rectangle, other fingers curled."
+  },
+  {
+    "id": "g_air_quotes",
+    "name": "Air quotes",
+    "tone": "neutral",
+    "hand": "both",
+    "framings": [
+      "upper_body"
+    ],
+    "text": "Both hands raised beside the head, index and middle fingers extended and bent at the tips, ring and little fingers curled under the thumbs, palms facing the viewer."
+  },
+  {
+    "id": "g_counting_off",
+    "name": "Counting off on fingers",
+    "tone": "neutral",
+    "hand": "both",
+    "framings": [
+      "upper_body",
+      "hands"
+    ],
+    "text": "Right index finger touching the tip of the left index finger, left hand open with fingers spread, palm facing the body."
+  },
+  {
+    "id": "g_thumbs_hooked",
+    "name": "Thumbs hooked together",
+    "tone": "neutral",
+    "hand": "both",
+    "framings": [
+      "upper_body",
+      "hands"
+    ],
+    "text": "Both hands palm facing the body, thumbs hooked around each other, fingers extended and spread like wings."
+  },
+  {
+    "id": "g_hands_on_cheeks",
+    "name": "Hands on the cheeks",
+    "tone": "neutral",
+    "hand": "both",
+    "framings": [
+      "upper_body"
+    ],
+    "text": "Both palms flat on the cheeks, fingers extended up along the temples, thumbs along the jaw."
+  },
+  {
+    "id": "g_knuckles_chin",
+    "name": "Knuckles under the chin",
+    "tone": "neutral",
+    "hand": "right",
+    "framings": [
+      "upper_body"
+    ],
+    "text": "Right hand in a loose fist, backs of the middle finger knuckles resting under the chin, elbow supported."
+  },
+  {
+    "id": "g_fingers_through_hair",
+    "name": "Fingers through hair",
+    "tone": "neutral",
+    "hand": "right",
+    "framings": [
+      "upper_body"
+    ],
+    "text": "Right hand raised to the forehead, fingers spread and combing back through the hair, thumb behind the ear."
+  },
+  {
+    "id": "g_nail_check",
+    "name": "Nail check",
+    "tone": "neutral",
+    "hand": "right",
+    "framings": [
+      "upper_body",
+      "hands"
+    ],
+    "text": "Right hand held in front of the chest, palm facing the body, fingers curled toward the palm so the nails face the eyes, thumb relaxed."
+  },
+  {
+    "id": "g_hand_on_heart",
+    "name": "Hand on the heart",
+    "tone": "friendly",
+    "hand": "right",
+    "framings": [
+      "upper_body"
+    ],
+    "text": "Right palm flat over the left side of the chest, fingers together and straight, thumb alongside."
+  },
+  {
+    "id": "g_clap",
+    "name": "Clapping",
+    "tone": "friendly",
+    "hand": "both",
+    "framings": [
+      "upper_body"
+    ],
+    "text": "Palms meeting in front of the chest, fingers extended and pointing up and slightly forward."
+  },
+  {
+    "id": "g_middle_finger",
+    "name": "Middle finger",
+    "tone": "rude",
+    "hand": "right",
+    "framings": [
+      "upper_body",
+      "full_body",
+      "hands"
+    ],
+    "text": "Right fist raised, back of the hand facing the viewer, middle finger extended straight up, index, ring, and little fingers curled, thumb holding them."
+  },
+  {
+    "id": "g_reversed_v",
+    "name": "Reversed V-sign",
+    "tone": "rude",
+    "hand": "right",
+    "framings": [
+      "upper_body",
+      "hands"
+    ],
+    "text": "Right hand raised, palm facing the body, index and middle fingers extended in a V, ring and little fingers curled under the thumb."
+  },
+  {
+    "id": "g_loser_l",
+    "name": "Loser L",
+    "tone": "rude",
+    "hand": "right",
+    "framings": [
+      "upper_body"
+    ],
+    "text": "Right thumb and index finger extended in an L shape against the forehead, middle, ring, and little fingers curled, palm facing out."
+  },
+  {
+    "id": "g_talk_to_hand",
+    "name": "Talk to the hand",
+    "tone": "rude",
+    "hand": "right",
+    "framings": [
+      "upper_body",
+      "full_body"
+    ],
+    "text": "Right arm straight out, palm flat toward the viewer, all five fingers together and straight."
+  },
+  {
+    "id": "g_throat_slash",
+    "name": "Thumb across the throat",
+    "tone": "rude",
+    "hand": "right",
+    "framings": [
+      "upper_body"
+    ],
+    "text": "Right thumb extended and drawn across the throat, four fingers curled into the palm."
+  },
+  {
+    "id": "g_chin_flick",
+    "name": "Chin flick",
+    "tone": "rude",
+    "hand": "right",
+    "framings": [
+      "upper_body"
+    ],
+    "text": "Backs of the right fingertips under the chin, flicking forward, thumb relaxed."
+  },
+  {
+    "id": "g_cocking_snook",
+    "name": "Thumb to nose",
+    "tone": "rude",
+    "hand": "right",
+    "framings": [
+      "upper_body"
+    ],
+    "text": "Right thumb on the nose tip, four fingers spread and extended upward, palm facing sideways."
+  },
+  {
+    "id": "g_yapping_hand",
+    "name": "Yapping hand",
+    "tone": "rude",
+    "hand": "right",
+    "framings": [
+      "upper_body"
+    ],
+    "text": "Right hand held sideways, four fingers straight together, thumb opening and closing against them like a mouth."
+  }
+]

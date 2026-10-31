@@ -1,0 +1,239 @@
+{
+  "id": "medical",
+  "name": "Medical and healthcare",
+  "group": "work",
+  "poses": [
+    {
+      "id": "med_stethoscope",
+      "name": "Listening with a stethoscope",
+      "framing": "upper_body",
+      "props": [
+        "stethoscope"
+      ],
+      "orientation": "Three-quarter to the viewer, near shoulder advanced.",
+      "torso": "Spine neutral, hinged slightly at the hips.",
+      "head": "Head tipped toward the chest piece, neck aligned with the spine.",
+      "arms_hands": "Earpieces seated; right thumb and index finger pinch the stethoscope chest piece, middle finger steadies its rim, ring and little fingers curled. Left hand rests below the working hand.",
+      "legs_feet": "",
+      "balance": "Shoulders level, elbows near the ribs."
+    },
+    {
+      "id": "med_pulse",
+      "name": "Checking a pulse",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Three-quarter to the viewer, arms at waist height.",
+      "torso": "Spine neutral with a small hip hinge.",
+      "head": "Head inclined in line with the spine, eyes on the working fingertips.",
+      "arms_hands": "Right index and middle fingertips press lightly against an implied wrist; thumb stays lifted, ring and little fingers curled. Left hand supports the implied forearm from below.",
+      "legs_feet": "",
+      "balance": "Shoulders level and relaxed."
+    },
+    {
+      "id": "med_surgeon_scrubbed",
+      "name": "Surgeon hands raised, scrubbed",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer, elbows in front of the ribs.",
+      "torso": "Spine neutral and upright.",
+      "head": "Head level with the spine, gaze forward.",
+      "arms_hands": "Both elbows bent about ninety degrees; forearms vertical, hands above elbow height. Fingers separated and pointed upward, palms facing inward, wrists straight, hands held clear of the torso.",
+      "legs_feet": "",
+      "balance": "Shoulders level and relaxed."
+    },
+    {
+      "id": "med_surgeon_leaning",
+      "name": "Surgeon leaning over a table",
+      "framing": "upper_body",
+      "props": [
+        "surgical instrument"
+      ],
+      "orientation": "Three-quarter to the viewer, working side forward.",
+      "torso": "Spine neutral with a hinge at the hips, without rounding the back.",
+      "head": "Head angled down in line with the spine, gaze on the instrument tip.",
+      "arms_hands": "Right thumb and index finger pinch the surgical instrument near its working end; middle finger supports beneath, ring and little fingers curled. Left hand hovers nearby with fingers gently spread; both elbows bent.",
+      "legs_feet": "",
+      "balance": "Shoulders level, forearms steady."
+    },
+    {
+      "id": "med_iv_bag",
+      "name": "Adjusting an IV bag",
+      "framing": "upper_body",
+      "props": [
+        "IV bag"
+      ],
+      "orientation": "Three-quarter to the viewer, working arm raised.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head tipped up slightly from the neck, gaze on the raised hand.",
+      "arms_hands": "Right arm reaches overhead with elbow nearly straight; thumb opposes curled fingers around the IV bag top loop. Left elbow bends about ninety degrees, thumb and index finger pinching the bag outlet while other fingers support it.",
+      "legs_feet": "",
+      "balance": "Shoulders uneven only from the overhead reach."
+    },
+    {
+      "id": "med_wheelchair",
+      "name": "Pushing a wheelchair",
+      "framing": "full_body",
+      "props": [
+        "wheelchair"
+      ],
+      "orientation": "Walking behind the wheelchair, body square to its direction.",
+      "torso": "Spine neutral, hinged forward about ten degrees from the ankles.",
+      "head": "Head level with the spine, gaze ahead.",
+      "arms_hands": "Both elbows bent about thirty degrees; each hand wraps a wheelchair push handle with thumb opposed, wrists straight and fingers curled.",
+      "legs_feet": "One foot ahead, both feet flat at mid-stride; knees softly bent and hips aligned with the feet.",
+      "balance": "Weight transfers from rear foot to front foot; hands guide, feet carry the body."
+    },
+    {
+      "id": "med_clipboard",
+      "name": "Writing on a clipboard",
+      "framing": "upper_body",
+      "props": [
+        "clipboard",
+        "pen"
+      ],
+      "orientation": "Three-quarter to the viewer, clipboard angled across the torso.",
+      "torso": "Spine neutral, slight hinge at the hips.",
+      "head": "Head inclined in line with the spine, gaze on the clipboard.",
+      "arms_hands": "Left forearm supports the clipboard from beneath, fingers curled around its near edge and thumb across the face. Right thumb and index finger pinch the pen, middle finger supports its shaft, ring and little fingers rest on the board; right wrist nearly straight.",
+      "legs_feet": "",
+      "balance": "Shoulders level, elbows close to the torso."
+    },
+    {
+      "id": "med_cpr",
+      "name": "Solo CPR hand-position mime",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Kneeling beside an empty space, shoulders directly above the hands.",
+      "torso": "Spine neutral, torso hinged forward from the hips.",
+      "head": "Head in line with the spine, gaze down between the hands.",
+      "arms_hands": "Heel of right hand stacked over the left hand in front of the knees; fingers interlaced and lifted clear. Both elbows straight, wrists extended, shoulders directly over the hands.",
+      "legs_feet": "Both knees on the floor about hip-width apart; shins and tops of both feet grounded.",
+      "balance": "Knees and shins support the body; hands hover over empty space without contact."
+    },
+    {
+      "id": "med_paramedic",
+      "name": "Paramedic kneeling",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Half-kneeling beside an implied casualty, front knee toward the working side.",
+      "torso": "Spine neutral, hinged forward from the hips.",
+      "head": "Head aligned with the spine, gaze on the pressure point.",
+      "arms_hands": "Right heel of palm applies steady downward pressure to an implied contact point, fingers together and lifted; left hand braces nearby with open palm and fingers spread.",
+      "legs_feet": "One knee and shin grounded, other foot flat ahead with knee bent about ninety degrees; both feet clear of the hands.",
+      "balance": "Grounded knee, shin, and front foot support the body; the working hand bears pressure only."
+    },
+    {
+      "id": "med_pharmacist",
+      "name": "Reaching for a shelf",
+      "framing": "upper_body",
+      "props": [
+        "shelf"
+      ],
+      "orientation": "Three-quarter to the viewer, right side reaching.",
+      "torso": "Spine neutral, torso upright.",
+      "head": "Head tipped up slightly, gaze following the raised fingertips.",
+      "arms_hands": "Right shoulder lifted, elbow nearly straight, thumb and index finger pinching the shelf edge; other fingers curled loosely. Left forearm rests across the waist, palm up and fingers relaxed.",
+      "legs_feet": "",
+      "balance": "Shoulders unequal from the reach, torso steady."
+    },
+    {
+      "id": "med_physio",
+      "name": "Physiotherapist guiding a limb",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Three-quarter to the viewer, hands working in front.",
+      "torso": "Spine neutral with a small hip hinge.",
+      "head": "Head inclined with the spine, gaze between the hands.",
+      "arms_hands": "Both elbows bent about ninety degrees. Right palm cups an implied joint from below, fingers spread; left palm supports farther along the implied limb, thumb opposing the fingers. Wrists straight and pressure gentle.",
+      "legs_feet": "",
+      "balance": "Shoulders level, elbows close to the torso."
+    },
+    {
+      "id": "med_scan_board",
+      "name": "Reviewing a scan on a light board",
+      "framing": "upper_body",
+      "props": [
+        "light board",
+        "scan"
+      ],
+      "orientation": "Three-quarter to the viewer, facing the light board.",
+      "torso": "Spine neutral and upright.",
+      "head": "Head turned slightly toward the light board, neck long.",
+      "arms_hands": "Right elbow bent, index finger extended to indicate a point on the scan fixed to the light board; thumb lifted, remaining fingers curled. Left arm hangs relaxed with open hand.",
+      "legs_feet": "",
+      "balance": "Shoulders level and relaxed."
+    },
+    {
+      "id": "med_dentist",
+      "name": "Dentist leaning over",
+      "framing": "upper_body",
+      "props": [
+        "dental mirror",
+        "probe"
+      ],
+      "orientation": "Three-quarter to the viewer, both hands forward.",
+      "torso": "Spine neutral with a small hinge at the hips.",
+      "head": "Head tipped down in line with the spine, gaze between the tools.",
+      "arms_hands": "Left thumb and index finger pinch the dental mirror handle, middle finger supporting beneath; right thumb and index finger hold the probe similarly. Ring fingers brace lightly against an implied contact point, little fingers curled, wrists straight.",
+      "legs_feet": "",
+      "balance": "Shoulders level, elbows near the ribs."
+    },
+    {
+      "id": "med_vet",
+      "name": "Vet examining a dog",
+      "framing": "upper_body",
+      "props": [
+        "dog",
+        "exam table"
+      ],
+      "orientation": "Three-quarter to the viewer, standing close to the exam table.",
+      "torso": "Spine neutral with a slight hinge at the hips.",
+      "head": "Head angled down in line with the spine, gaze on the hands.",
+      "arms_hands": "Left palm rests lightly on the dog at exam table height, fingers spread. Right hand makes a gentle two-finger contact nearby, thumb clear, ring and little fingers curled; elbows bent and wrists straight.",
+      "legs_feet": "",
+      "balance": "Shoulders level, upper arms near the ribs."
+    },
+    {
+      "id": "med_pipetting",
+      "name": "Lab pipetting",
+      "framing": "upper_body",
+      "props": [
+        "pipette"
+      ],
+      "orientation": "Seated three-quarter to the viewer, forearms in front.",
+      "torso": "Spine neutral with a slight hip hinge.",
+      "head": "Head inclined in line with the spine, gaze on the pipette tip.",
+      "arms_hands": "Right thumb rests on the pipette plunger, index and middle fingers curve around the barrel, ring and little fingers tucked; wrist straight and tip vertical. Left forearm rests below with open hand steadying the working position.",
+      "legs_feet": "",
+      "balance": "Shoulders level, elbows supported near the torso."
+    },
+    {
+      "id": "med_penlight",
+      "name": "Penlight eye check",
+      "framing": "upper_body",
+      "props": [
+        "penlight"
+      ],
+      "orientation": "Three-quarter to the viewer, working hand at eye height.",
+      "torso": "Spine neutral with a slight hip hinge.",
+      "head": "Head inclined with the spine, gaze following the light.",
+      "arms_hands": "Right thumb and index finger pinch the penlight barrel, middle finger supports it, ring and little fingers curled; wrist straight, penlight horizontal. Left hand remains open below the working hand, elbow bent.",
+      "legs_feet": "",
+      "balance": "Shoulders level and relaxed."
+    },
+    {
+      "id": "med_microscope",
+      "name": "Looking into a microscope",
+      "framing": "upper_body",
+      "props": [
+        "microscope"
+      ],
+      "orientation": "Seated three-quarter to the viewer, eyes at the microscope.",
+      "torso": "Spine neutral, slight hinge at the hips.",
+      "head": "Head inclined in line with the spine, eyes close to the eyepieces.",
+      "arms_hands": "Right thumb and index finger rest on the microscope focus knob, other fingers curled loosely; left hand steadies the base with open fingers. Elbows bent and kept near the torso.",
+      "legs_feet": "",
+      "balance": "Shoulders level and relaxed."
+    }
+  ]
+}

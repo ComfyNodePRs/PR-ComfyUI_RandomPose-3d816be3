@@ -1,0 +1,105 @@
+{
+  "id": "mood_scared",
+  "name": "Mood: scared",
+  "group": "mood",
+  "poses": [
+    {
+      "id": "scared_backing_away",
+      "name": "Backing away, hands raised",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Stepping back, facing the viewer.",
+      "torso": "Spine extended back, leaning away.",
+      "head": "Head pulled back, eyes wide.",
+      "arms_hands": "Both hands raised palms out in front of the chest, fingers spread.",
+      "legs_feet": "One foot stepping back, front knee bent.",
+      "balance": "Weight on the back foot."
+    },
+    {
+      "id": "scared_arms_shielding",
+      "name": "Arms shielding the face",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer, turning away.",
+      "torso": "Spine flexed, shoulders hunched.",
+      "head": "Head turned away, eyes squeezed shut.",
+      "arms_hands": "Both forearms raised in front of the face.",
+      "legs_feet": "",
+      "balance": "Shoulders raised."
+    },
+    {
+      "id": "scared_frozen_hands_mouth",
+      "name": "Frozen, hands over the mouth",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, facing the viewer.",
+      "torso": "Spine neutral, rigid.",
+      "head": "Head still, eyes wide.",
+      "arms_hands": "Both hands pressed over the mouth.",
+      "legs_feet": "Feet together, knees locked.",
+      "balance": "Weight rigid."
+    },
+    {
+      "id": "scared_crouched_hugging",
+      "name": "Crouched, hugging oneself",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Crouched, facing the viewer.",
+      "torso": "Spine flexed.",
+      "head": "Head ducked, eyes darting up.",
+      "arms_hands": "Arms wrapped around the torso.",
+      "legs_feet": "Knees fully bent, heels raised.",
+      "balance": "Weight on the balls of the feet."
+    },
+    {
+      "id": "scared_pressed_to_wall",
+      "name": "Pressed back against a wall",
+      "framing": "full_body",
+      "props": [
+        "wall"
+      ],
+      "orientation": "Standing against a wall, facing the viewer.",
+      "torso": "Spine extended, back flattened to the wall.",
+      "head": "Head pressed back, eyes wide.",
+      "arms_hands": "Palms flat against the wall beside the hips.",
+      "legs_feet": "Feet together, heels touching the wall.",
+      "balance": "Weight pressed back."
+    },
+    {
+      "id": "scared_looking_over_shoulder",
+      "name": "Looking fearfully over the shoulder",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Turning away, three-quarter to the viewer.",
+      "torso": "Spine rotated, shoulders raised.",
+      "head": "Head whipped around, eyes wide.",
+      "arms_hands": "Hands clutched at the chest.",
+      "legs_feet": "",
+      "balance": "Shoulders hunched."
+    },
+    {
+      "id": "scared_peeking_through_fingers",
+      "name": "Peeking through the fingers",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine flexed, shoulders raised.",
+      "head": "Head tucked, eyes peeking between spread fingers.",
+      "arms_hands": "Both hands over the face, fingers parted.",
+      "legs_feet": "",
+      "balance": "Shoulders raised."
+    },
+    {
+      "id": "scared_fleeing",
+      "name": "Fleeing",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Running away, side-on to the viewer.",
+      "torso": "Spine flexed forward.",
+      "head": "Head turned back over the shoulder.",
+      "arms_hands": "Arms pumping wildly.",
+      "legs_feet": "Long stride, rear foot pushing off.",
+      "balance": "Weight driving forward."
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "id": "theater",
+  "name": "Theater and stage",
+  "group": "performance",
+  "poses": [
+    {
+      "id": "th_skull_soliloquy",
+      "name": "Holding a skull at arm length",
+      "framing": "upper_body",
+      "props": [
+        "skull"
+      ],
+      "orientation": "Three-quarter to the audience.",
+      "torso": "Spine neutral.",
+      "head": "Eyes on the skull; neck follows the spinal curve.",
+      "arms_hands": "Near palm supports skull beneath the jaw, fingers curved around the base and thumb bracing the side; far hand rests open at the waist.",
+      "legs_feet": "",
+      "balance": "Shoulders stay level while the raised elbow supports the skull."
+    },
+    {
+      "id": "th_declamation",
+      "name": "Declamation, arm sweeping",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Open to the audience.",
+      "torso": "Spine extended.",
+      "head": "Head up; neck follows the spinal curve.",
+      "arms_hands": "Upstage arm sweeps outward to 45 degrees, elbow soft, palm up, fingers together; downstage hand rests flat on the chest.",
+      "legs_feet": "Upstage foot plants forward flat, knee soft; downstage foot back with heel down.",
+      "balance": "Both feet bear weight, pelvis turned three-quarter toward the audience."
+    },
+    {
+      "id": "th_cheated_out",
+      "name": "Open stance cheated out",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Three-quarter to the audience.",
+      "torso": "Spine neutral.",
+      "head": "Head turned; neck follows the spinal curve.",
+      "arms_hands": "Downstage arm rests at the side, fingers open; upstage arm bends loosely near the waist.",
+      "legs_feet": "Downstage foot steps back a half stride, upstage foot forward, knees soft.",
+      "balance": "Weight shared over both feet while chest stays three-quarter toward the audience."
+    },
+    {
+      "id": "th_death_collapse",
+      "name": "Dramatic death collapse",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Falling.",
+      "torso": "Spine flexed.",
+      "head": "Head lolling; neck follows the spinal curve.",
+      "arms_hands": "Both arms fall outward with elbows soft, palms open to brace.",
+      "legs_feet": "One knee bends toward the floor while the other foot stays flat, hip lowering sideways.",
+      "balance": "Planted foot and descending knee bear weight before the side of the hip touches down."
+    },
+    {
+      "id": "th_kneeling_plea",
+      "name": "Kneeling plea",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Kneeling.",
+      "torso": "Spine extended.",
+      "head": "Head up; neck follows the spinal curve.",
+      "arms_hands": "Palms press together above chest height, fingers aligned, thumbs touching, elbows bent about 80 degrees.",
+      "legs_feet": "Both knees and shins rest on floor, insteps down, hips above heels.",
+      "balance": "Both shins and knees bear weight, torso centered over them."
+    },
+    {
+      "id": "th_aside",
+      "name": "Aside to the audience",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the audience.",
+      "torso": "Spine neutral.",
+      "head": "Head turned; neck follows the spinal curve.",
+      "arms_hands": "Near hand cups the side of the mouth, fingers together and wrist neutral; far arm hangs loose.",
+      "legs_feet": "",
+      "balance": "Shoulders rotate slightly toward the audience while head turns further."
+    },
+    {
+      "id": "th_curtain_call",
+      "name": "Curtain-call bow",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Bowing.",
+      "torso": "Spine flexed.",
+      "head": "Crown points down toward the floor through the hip hinge; face angles down in profile to the audience, chin tucked and neck following the forward fold.",
+      "arms_hands": "Near arm sweeps low to the side, palm up, fingers together; far arm rests across the abdomen.",
+      "legs_feet": "Feet hip-width apart, knees soft and heels flat.",
+      "balance": "Both feet carry weight as the torso hinges at the hips."
+    },
+    {
+      "id": "th_ensemble_bow",
+      "name": "Ensemble bow",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Bowing.",
+      "torso": "Spine flexed.",
+      "head": "Crown points down toward the floor through the hip hinge; face angles down in profile to the audience, chin tucked and neck following the forward fold.",
+      "arms_hands": "Both arms extend sideways with elbows soft and hands open, without contact with another person.",
+      "legs_feet": "Feet hip-width apart, knees soft, soles flat.",
+      "balance": "Both feet share weight; shoulders remain broad through the hip hinge."
+    },
+    {
+      "id": "th_mime_box",
+      "name": "Mime trapped in a box",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Eyes wide; neck follows the spinal curve.",
+      "arms_hands": "Both palms press separate imaginary planes, fingers spread and wrists extended, elbows bent about 30 degrees.",
+      "legs_feet": "",
+      "balance": "Shoulders stay squared behind the palms, which bear no weight."
+    },
+    {
+      "id": "th_mime_rope",
+      "name": "Mime pulling a rope",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Leaning back.",
+      "torso": "Spine extended.",
+      "head": "Head forward; neck follows the spinal curve.",
+      "arms_hands": "Both hands close into offset fists as if around a rope, thumbs opposing fingers, wrists straight, elbows bent 90 degrees.",
+      "legs_feet": "Front foot flat with knee bent 60 degrees; rear foot flat behind, knee soft.",
+      "balance": "Rear foot resists the backward lean, front foot steadies it."
+    },
+    {
+      "id": "th_commedia",
+      "name": "Commedia stylized lean",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Leaning.",
+      "torso": "Spine flexed.",
+      "head": "Head forward; neck follows the spinal curve.",
+      "arms_hands": "One hand splays beside the face, palm out; other rests at the hip, elbow flared.",
+      "legs_feet": "Feet wide, knees bent 50 degrees, heels down.",
+      "balance": "Weight shifts over the lead foot, rear foot remains planted."
+    },
+    {
+      "id": "th_melodrama_swoon",
+      "name": "Melodrama swoon",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Falling back.",
+      "torso": "Spine extended.",
+      "head": "Head back; neck follows the spinal curve.",
+      "arms_hands": "Near hand rests back-of-hand on forehead, elbow wide; far arm reaches sideways, palm open.",
+      "legs_feet": "Rear foot steps back flat, knee bent 60 degrees; front knee softens.",
+      "balance": "Rear foot takes the descent; front foot keeps a second support point."
+    },
+    {
+      "id": "th_villain",
+      "name": "Villain fingertips at the upper lip",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine flexed.",
+      "head": "Eyes narrowed; neck follows the spinal curve.",
+      "arms_hands": "Near thumb and index fingertips pinch at the upper lip, other fingers curled; far hand rests against the ribs.",
+      "legs_feet": "",
+      "balance": "Shoulders round forward beneath the dipped head."
+    },
+    {
+      "id": "th_jazz_finale",
+      "name": "Jazz hands finale",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Facing the audience.",
+      "torso": "Spine extended.",
+      "head": "Head up; neck follows the spinal curve.",
+      "arms_hands": "Both arms reach high and wide, elbows nearly straight, palms forward, all fingers spread.",
+      "legs_feet": "Feet wider than hips, knees soft, heels flat.",
+      "balance": "Both feet bear weight under an upright chest."
+    }
+  ]
+}

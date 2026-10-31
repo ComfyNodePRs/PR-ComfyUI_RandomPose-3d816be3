@@ -1,0 +1,150 @@
+{
+  "id": "gestures_rude",
+  "name": "Gestures: rude",
+  "poses": [
+    {
+      "id": "gr_middle_finger",
+      "name": "Middle finger raised",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head tilted, chin up.",
+      "arms_hands": "Right fist raised, back of the hand to the viewer, middle finger extended, other fingers and thumb curled.",
+      "legs_feet": "",
+      "balance": "Shoulders level."
+    },
+    {
+      "id": "gr_double_middle",
+      "name": "Double middle fingers",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine extended.",
+      "head": "Chin up.",
+      "arms_hands": "Both fists raised, middle fingers extended.",
+      "legs_feet": "",
+      "balance": "Shoulders raised."
+    },
+    {
+      "id": "gr_reversed_v",
+      "name": "Reversed V-sign pose",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Chin up.",
+      "arms_hands": "Right hand raised, palm facing the body, index and middle fingers extended in a V, others curled.",
+      "legs_feet": "",
+      "balance": "Shoulders level."
+    },
+    {
+      "id": "gr_bras_dhonneur",
+      "name": "Forearm jerk (bras d'honneur)",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Chin up.",
+      "arms_hands": "Right forearm jerked up with a fist; left hand slapping the right biceps.",
+      "legs_feet": "",
+      "balance": "Shoulders squared."
+    },
+    {
+      "id": "gr_cocking_snook",
+      "name": "Thumb on the nose, fingers wiggling",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Tongue out.",
+      "arms_hands": "Right thumb on the nose tip, four fingers spread and wiggling.",
+      "legs_feet": "",
+      "balance": "Shoulders level."
+    },
+    {
+      "id": "gr_tongue_thumbs_ears",
+      "name": "Tongue out, thumbs in the ears",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Tongue out, eyes crossed.",
+      "arms_hands": "Both thumbs in the ears, fingers spread and waving.",
+      "legs_feet": "",
+      "balance": "Shoulders raised."
+    },
+    {
+      "id": "gr_chin_flick",
+      "name": "Chin-flick pose",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Chin up.",
+      "arms_hands": "Backs of the right fingertips flicking forward from under the chin.",
+      "legs_feet": "",
+      "balance": "Shoulders level."
+    },
+    {
+      "id": "gr_loser_l",
+      "name": "Loser L on the forehead",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head tilted, smirking.",
+      "arms_hands": "Right thumb and index finger forming an L against the forehead, palm facing out.",
+      "legs_feet": "",
+      "balance": "Shoulders level."
+    },
+    {
+      "id": "gr_talk_to_hand",
+      "name": "Talk-to-the-hand pose",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Turned partly away.",
+      "torso": "Spine rotated.",
+      "head": "Head turned away.",
+      "arms_hands": "Right arm straight out, palm flat toward the viewer.",
+      "legs_feet": "",
+      "balance": "Shoulders squared."
+    },
+    {
+      "id": "gr_eye_roll_wave",
+      "name": "Eye roll with a dismissive wave",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Eyes rolled up.",
+      "arms_hands": "Right hand flicking backward at the wrist, fingers loose.",
+      "legs_feet": "",
+      "balance": "Shoulders level."
+    },
+    {
+      "id": "gr_yapping_hand",
+      "name": "Mocking yapping hand",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Eyes rolled.",
+      "arms_hands": "Right hand opening and closing, thumb against four straight fingers like a mouth.",
+      "legs_feet": "",
+      "balance": "Shoulders level."
+    },
+    {
+      "id": "gr_throat_slash",
+      "name": "Throat-slash pose",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Chin up, glaring.",
+      "arms_hands": "Right thumb drawn across the throat, fingers curled.",
+      "legs_feet": "",
+      "balance": "Shoulders squared."
+    }
+  ]
+}

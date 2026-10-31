@@ -1,0 +1,181 @@
+{
+  "id": "rugby",
+  "name": "Rugby",
+  "group": "sports",
+  "poses": [
+    {
+      "id": "rug_two_hand_carry",
+      "name": "Running with the ball in two hands",
+      "framing": "full_body",
+      "props": [
+        "rugby ball"
+      ],
+      "orientation": "Running toward the viewer.",
+      "torso": "Spine flexed slightly, torso inclined forward about fifteen degrees.",
+      "head": "Head up in line with the spine, eyes forward.",
+      "arms_hands": "Ball held in both hands at chest height, hands on either side of it, fingers spread over the panels, thumbs on top, elbows bent and away from the ribs.",
+      "legs_feet": "Mid-stride: drive knee lifted to hip height, bent about ninety degrees; rear leg extending behind, pushing off the ball of the foot.",
+      "balance": "Weight forward over the stance foot."
+    },
+    {
+      "id": "rug_hand_off",
+      "name": "Hand-off",
+      "framing": "full_body",
+      "props": [
+        "rugby ball"
+      ],
+      "orientation": "Running, side-on to the viewer, fending an implied tackler.",
+      "torso": "Spine flexed forward about twenty degrees, turned slightly toward the fending arm.",
+      "head": "Head up, eyes forward past the fending hand.",
+      "arms_hands": "Ball tucked under the far arm, hand over its front point, forearm pressing it to the ribs; fending arm locked straight out at shoulder height, palm flat and pushing, fingers spread and pointing up.",
+      "legs_feet": "Mid-stride: drive knee lifted about hip height; rear leg extended, pushing off the ball of the foot.",
+      "balance": "Weight forward over the stance foot."
+    },
+    {
+      "id": "rug_spin_pass",
+      "name": "Spin pass release",
+      "framing": "full_body",
+      "props": [
+        "rugby ball"
+      ],
+      "orientation": "Facing the viewer, passing to one side.",
+      "torso": "Spine rotated toward the target, torso inclined forward slightly.",
+      "head": "Head turned toward the target, eyes on it.",
+      "arms_hands": "Both arms swept across the body at chest height toward the target, extending; rear hand behind the ball pushing through, fingers spread, wrist snapping to spin it; front hand on the ball's side guiding, fingers pointing forward.",
+      "legs_feet": "Feet wider than shoulder-width, knees bent about thirty degrees, foot nearer the target turned toward it.",
+      "balance": "Weight shifting onto the foot nearer the target."
+    },
+    {
+      "id": "rug_place_kick",
+      "name": "Place kick strike",
+      "framing": "full_body",
+      "props": [
+        "rugby ball"
+      ],
+      "orientation": "Side-on to the viewer, at the moment of strike.",
+      "torso": "Spine flexed slightly forward, torso over the ball, hips square to the target.",
+      "head": "Head down, eyes on the point of contact.",
+      "arms_hands": "Arm opposite the kicking leg extended out to the side at shoulder height, hand open; kicking-side arm swinging back across the body, elbow bent.",
+      "legs_feet": "Plant foot flat beside and slightly behind the rugby ball, knee bent about thirty degrees; kicking leg swinging through, knee straightening, ankle locked, toe pointing down, instep striking.",
+      "balance": "Weight on the plant foot."
+    },
+    {
+      "id": "rug_drop_kick",
+      "name": "Drop kick",
+      "framing": "full_body",
+      "props": [
+        "rugby ball"
+      ],
+      "orientation": "Side-on to the viewer, at contact.",
+      "torso": "Spine flexed slightly, torso over the ball.",
+      "head": "Head down, eyes on the ball.",
+      "arms_hands": "Both arms extended forward and down at waist height after the drop, hands open, fingers spread, palms facing each other.",
+      "legs_feet": "Plant foot flat beside the bounce point, knee bent about thirty degrees; kicking leg swinging through, foot meeting the ball just as it rises off the ground, ankle locked.",
+      "balance": "Weight on the plant foot."
+    },
+    {
+      "id": "rug_grubber",
+      "name": "Grubber kick",
+      "framing": "full_body",
+      "props": [
+        "rugby ball"
+      ],
+      "orientation": "Side-on to the viewer, at contact.",
+      "torso": "Spine flexed over the ball, torso inclined forward about thirty degrees.",
+      "head": "Head down, eyes on the ball.",
+      "arms_hands": "Arms lowered after the drop, hands open at knee height in front, fingers spread.",
+      "legs_feet": "Plant foot beside the drop point, knee bent about forty-five degrees; kicking leg swinging short from the knee, toe pointing down, foot punching the ball downward into the ground just ahead of the plant foot.",
+      "balance": "Weight forward over the plant foot."
+    },
+    {
+      "id": "rug_lineout_jump",
+      "name": "Lineout jumper",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Lifted high, facing the viewer, body vertical.",
+      "torso": "Spine extended, torso vertical, core braced.",
+      "head": "Head up, eyes on the hands.",
+      "arms_hands": "Both arms fully extended overhead, hands open a ball's width apart, fingers spread, palms facing each other.",
+      "legs_feet": "Legs straight and together, toes pointed down, thighs held from below.",
+      "balance": "Body raised by implied lifters gripping the thighs."
+    },
+    {
+      "id": "rug_box_kick",
+      "name": "Scrum-half box kick",
+      "framing": "full_body",
+      "props": [
+        "rugby ball"
+      ],
+      "orientation": "Side-on to the viewer, back half-turned toward the kick direction.",
+      "torso": "Spine flexed slightly, torso upright, turned to send the ball up and back over the shoulder.",
+      "head": "Head up, eyes following the ball upward.",
+      "arms_hands": "Both arms extended forward and down at waist height after releasing the ball, hands open, fingers spread.",
+      "legs_feet": "Plant foot flat, knee bent slightly; kicking leg swung up in front past hip height, knee nearly straight, ankle locked.",
+      "balance": "Weight on the plant foot, rising onto its ball."
+    },
+    {
+      "id": "rug_scrum_bind",
+      "name": "Scrum bind posture",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Crouched in a scrum stance, side-on to the viewer.",
+      "torso": "Spine neutral, back flat, shoulders level with or above the hips.",
+      "head": "Head up, neck in line with the spine, eyes forward.",
+      "arms_hands": "Arms reaching forward at shoulder height to implied binds, elbows slightly bent, hands closed in a grip.",
+      "legs_feet": "Feet shoulder-width apart on the balls of the feet, heels raised, knees bent about ninety to one hundred twenty degrees.",
+      "balance": "Weight driving forward through the shoulders, pushed from the feet."
+    },
+    {
+      "id": "rug_try_dive",
+      "name": "Diving try",
+      "framing": "full_body",
+      "props": [
+        "rugby ball"
+      ],
+      "orientation": "Horizontal, sliding, side-on to the viewer.",
+      "torso": "Spine extended slightly, chest touching the ground.",
+      "head": "Crown points forward along the low body; face lifts from the ground in profile to the viewer, chin slightly raised and neck following the extended spine, eyes on the ball.",
+      "arms_hands": "Both arms extended forward, both palms pressing down on top of the ball against the ground, fingers spread.",
+      "legs_feet": "Legs extended behind and slightly apart, knees nearly straight, toes trailing on the ground.",
+      "balance": "Weight on the chest, forearms, and the ball."
+    },
+    {
+      "id": "rug_tackle",
+      "name": "Low shoulder tackle drive",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Low drive, side-on to the viewer, contacting an implied ball carrier.",
+      "torso": "Spine neutral, back flat, inclined forward about forty-five degrees, shoulders above the hips.",
+      "head": "Head up and to one side of the contact, neck in line with the spine, eyes open.",
+      "arms_hands": "Lead shoulder making contact at waist height; both arms wrapping forward around the implied carrier, elbows bent, hands gripping behind at thigh level.",
+      "legs_feet": "Front foot planted close to the target, knee bent about ninety degrees; rear leg driving behind on the ball of the foot.",
+      "balance": "Weight forward through the lead shoulder."
+    },
+    {
+      "id": "rug_sidestep",
+      "name": "Sidestep cut",
+      "framing": "full_body",
+      "props": [
+        "rugby ball"
+      ],
+      "orientation": "Running toward the viewer, cutting to one side.",
+      "torso": "Spine side-bent toward the new direction, torso leaning away from the planted foot.",
+      "head": "Head up, eyes forward.",
+      "arms_hands": "Ball held in both hands at chest height, fingers spread on either side, elbows bent and away from the ribs.",
+      "legs_feet": "Outside foot planted wide to the side, knee bent about sixty degrees, inside edge gripping; other leg stepping across onto the new line, knee lifted.",
+      "balance": "Weight on the planted foot, pushing off sideways."
+    },
+    {
+      "id": "rug_conversion_stance",
+      "name": "Conversion stance, hand on hip",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing a few paces behind the implied ball, side-on to the viewer, angled toward a target.",
+      "torso": "Spine neutral, torso upright, chest lifted on a breath.",
+      "head": "Head up, eyes forward.",
+      "arms_hands": "One hand on the hip, fingers forward, thumb back, elbow out; other arm hanging straight beside the thigh, fingers loosely curled.",
+      "legs_feet": "Feet together, knees soft.",
+      "balance": "Weight even on both feet."
+    }
+  ]
+}

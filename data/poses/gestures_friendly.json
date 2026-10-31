@@ -1,0 +1,150 @@
+{
+  "id": "gestures_friendly",
+  "name": "Gestures: friendly",
+  "poses": [
+    {
+      "id": "gf_wave",
+      "name": "Friendly wave",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head tilted, smiling.",
+      "arms_hands": "Right arm raised, elbow bent ninety degrees, palm facing the viewer, all five fingers extended and spread.",
+      "legs_feet": "",
+      "balance": "Shoulders level."
+    },
+    {
+      "id": "gf_thumbs_up",
+      "name": "Smiling thumbs-up pose",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head level, smiling.",
+      "arms_hands": "Right fist at chest height, thumb extended straight up, four fingers curled into the palm.",
+      "legs_feet": "",
+      "balance": "Shoulders level."
+    },
+    {
+      "id": "gf_double_thumbs",
+      "name": "Double thumbs up",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head tilted, grinning.",
+      "arms_hands": "Both fists forward at chest height, thumbs up, fingers curled.",
+      "legs_feet": "",
+      "balance": "Shoulders raised."
+    },
+    {
+      "id": "gf_open_arms_welcome",
+      "name": "Open-arms welcome",
+      "framing": "full_body",
+      "props": [],
+      "orientation": "Standing, facing the viewer.",
+      "torso": "Spine extended, chest open.",
+      "head": "Head tilted, smiling.",
+      "arms_hands": "Arms open wide at waist height, palms up.",
+      "legs_feet": "Feet apart.",
+      "balance": "Weight even."
+    },
+    {
+      "id": "gf_heart_hands",
+      "name": "Heart-hands pose",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head tilted.",
+      "arms_hands": "Both hands at the chest, index fingers curved to touch at the top, thumbs touching at the bottom, forming a heart.",
+      "legs_feet": "",
+      "balance": "Shoulders level."
+    },
+    {
+      "id": "gf_salute",
+      "name": "Friendly salute",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head level.",
+      "arms_hands": "Right hand at the brow, fingers together and straight, palm down.",
+      "legs_feet": "",
+      "balance": "Shoulders level."
+    },
+    {
+      "id": "gf_finger_guns",
+      "name": "Finger guns with a wink",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "One eye closed in a wink.",
+      "arms_hands": "Both hands forward, index fingers pointing, thumbs up, other fingers curled.",
+      "legs_feet": "",
+      "balance": "Shoulders level."
+    },
+    {
+      "id": "gf_high_five_offer",
+      "name": "High-five offered",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head up, grinning.",
+      "arms_hands": "Right arm raised, palm facing forward, fingers spread.",
+      "legs_feet": "",
+      "balance": "Shoulders raised."
+    },
+    {
+      "id": "gf_hand_on_heart",
+      "name": "Hand-on-heart pose",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head tilted.",
+      "arms_hands": "Right palm flat over the heart, fingers together.",
+      "legs_feet": "",
+      "balance": "Shoulders relaxed."
+    },
+    {
+      "id": "gf_clapping",
+      "name": "Applauding pose",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head level, warm smile, eyes on the viewer.",
+      "arms_hands": "Palms meeting in front of the chest, fingers up.",
+      "legs_feet": "",
+      "balance": "Shoulders raised."
+    },
+    {
+      "id": "gf_fist_bump_offer",
+      "name": "Fist bump offered",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head level.",
+      "arms_hands": "Right fist extended forward at chest height, knuckles toward the viewer.",
+      "legs_feet": "",
+      "balance": "Weight forward."
+    },
+    {
+      "id": "gf_ok_sign",
+      "name": "OK-sign pose",
+      "framing": "upper_body",
+      "props": [],
+      "orientation": "Facing the viewer.",
+      "torso": "Spine neutral.",
+      "head": "Head tilted.",
+      "arms_hands": "Right thumb and index fingertips touching in a circle, middle, ring, and little fingers extended.",
+      "legs_feet": "",
+      "balance": "Shoulders level."
+    }
+  ]
+}
